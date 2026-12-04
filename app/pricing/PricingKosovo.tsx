@@ -23,28 +23,31 @@ export default function PricingPage() {
   const isEnterprise = locations >= 10;
 
   return (
-    <div className="relative min-h-screen text-slate-900 overflow-hidden">
+    <div className="relative min-h-screen overflow-hidden bg-white text-slate-900">
 
       <Header />
       {/* HERO */}
-      <section className="text-center px-4 sm:px-6 pt-24 sm:pt-28 lg:pt-32 pb-20">
+      <section className="relative px-4 pb-20 pt-24 text-center sm:px-6 sm:pb-24 sm:pt-32">
+        <div className="pointer-events-none absolute left-1/2 top-20 -z-0 h-64 w-[min(90vw,900px)] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(136,210,26,0.09),transparent_68%)]" />
+        <div className="relative mx-auto max-w-5xl">
         
-        <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
-  Pricing for your region
+        <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.25em] text-slate-500 shadow-sm sm:text-xs">
+  <span className="h-1.5 w-1.5 rounded-full bg-[#88d21a]" />
+  Pricing · Built for Gastronomy
 </div>
 
-<h1 className="mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.05]">
+<h1 className="mt-7 text-4xl font-semibold leading-[1.04] tracking-[-0.045em] sm:text-5xl md:text-6xl lg:text-7xl">
   One platform.
   <span className="block text-slate-500">
     Pricing that scales with you.
   </span>
 </h1>
 
-<p className="mt-4 text-sm sm:text-base text-slate-500 max-w-2xl mx-auto">
+<p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-500 sm:text-lg sm:leading-8">
   Transparent pricing for gastronomy businesses — from independent restaurants
   to growing restaurant groups — with the HOXXES platform ecosystem included.
 </p>
-<div className="mt-12 flex flex-col justify-center gap-3 sm:flex-row">
+<div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
   
   <Link
     href="#pricing-calculator"
@@ -53,18 +56,26 @@ export default function PricingPage() {
     Calculate Pricing
   </Link>
 </div>
+<div className="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-medium text-slate-400">
+  <span>One connected ecosystem</span>
+  <span className="hidden h-1 w-1 rounded-full bg-slate-300 sm:block" />
+  <span>For independent restaurants and groups</span>
+  <span className="hidden h-1 w-1 rounded-full bg-slate-300 sm:block" />
+  <span>Annual licensing</span>
+</div>
+</div>
 </section>
       
       
         {/* PRICING MODELS */}
-<section className="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+<section className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
   <div className="text-center">
 
-    <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
+    <div className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#6da916]">
 Deployment Types
 </div>
 
-<h2 className="mt-4 text-3xl sm:text-4xl font-semibold">
+<h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
 Pricing aligned with your operations.
 </h2>
 
@@ -74,10 +85,10 @@ Choose the deployment model that best matches your operational requirements.
 
   </div>
 
-  <div className="grid lg:grid-cols-3 gap-6 mt-14">
+  <div className="mt-12 grid gap-5 lg:grid-cols-3">
 
     {/* RESTAURANT */}
-    <div className="p-8 rounded-3xl border border-slate-200 bg-white hover:border-emerald-300 hover:shadow-xl transition-all duration-300">
+    <div className="group rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-[0_8px_30px_rgba(15,23,42,0.035)] transition duration-300 hover:-translate-y-1 hover:border-[#b8df83] hover:shadow-[0_18px_45px_rgba(15,23,42,0.08)] sm:p-8">
       <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
         Restaurant
       </div>
@@ -86,7 +97,7 @@ Choose the deployment model that best matches your operational requirements.
         Restaurant Operations
       </h3>
 
-      <ul className="mt-6 space-y-2 text-sm text-slate-600">
+      <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-6 text-slate-600">
         <li>✓ POS</li>
         <li>✓ QR Ordering</li>
         <li>✓ Kitchen Display System</li>
@@ -96,16 +107,19 @@ Choose the deployment model that best matches your operational requirements.
     </div>
 
     {/* GROWING RESTAURANTS */}
-    <div className="p-8 rounded-3xl border border-slate-200 bg-white hover:shadow-xl transition">
-      <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
-        Growing Restaurants
+    <div className="group relative rounded-[1.75rem] border border-[#c9e5a6] bg-[#fbfef7] p-7 shadow-[0_12px_36px_rgba(136,210,26,0.08)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(136,210,26,0.13)] sm:p-8">
+      <div className="flex items-center justify-between gap-3">
+        <div className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6da916]">
+          Growing Restaurants
+        </div>
+        <span className="rounded-full border border-[#d7e9c1] bg-white px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#648f2c]">Flexible growth</span>
       </div>
 
       <h3 className="mt-4 text-2xl font-semibold">
         Connected Restaurant Operations
       </h3>
 
-      <ul className="mt-6 space-y-2 text-sm text-slate-600">
+      <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-6 text-slate-600">
         <li>✓ POS & Ordering Channels</li>
         <li>✓ Inventory Management</li>
         <li>✓ Back Office</li>
@@ -115,7 +129,7 @@ Choose the deployment model that best matches your operational requirements.
     </div>
 
     {/* ENTERPRISE */}
-    <div className="p-8 rounded-3xl border border-slate-200 bg-white hover:shadow-xl transition">
+    <div className="group rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-[0_8px_30px_rgba(15,23,42,0.035)] transition duration-300 hover:-translate-y-1 hover:border-[#b8df83] hover:shadow-[0_18px_45px_rgba(15,23,42,0.08)] sm:p-8">
       <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
         Enterprise
       </div>
@@ -124,7 +138,7 @@ Choose the deployment model that best matches your operational requirements.
         Restaurant Group Management
       </h3>
 
-      <ul className="mt-6 space-y-2 text-sm text-slate-600">
+      <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-6 text-slate-600">
         <li>✓ HQ Control Center</li>
         <li>✓ Stock Transfers</li>
         <li>✓ Central Reporting</li>
@@ -136,10 +150,10 @@ Choose the deployment model that best matches your operational requirements.
   </div>
 </section>
 {/* INCLUDED WITH EVERY SUBSCRIPTION */}
-<section className="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
+<section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
 
   <div className="text-center">
-    <h2 className="text-2xl sm:text-3xl font-semibold">
+    <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
       Everything included from day one.  
     </h2>
     <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
@@ -147,7 +161,7 @@ Core platform capabilities are included with every subscription.
 </p>
   </div>
 
-  <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+  <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
 
     {[
   "Cloud Platform",
@@ -161,15 +175,17 @@ Core platform capabilities are included with every subscription.
       <div
   key={item}
   className="
-    p-6
     rounded-2xl
     border
     border-slate-200
     bg-white
-    hover:border-emerald-300
-    hover:shadow-lg
+    p-6
+    shadow-[0_5px_20px_rgba(15,23,42,0.025)]
     transition-all
     duration-300
+    hover:-translate-y-0.5
+    hover:border-[#b8df83]
+    hover:shadow-[0_12px_28px_rgba(15,23,42,0.06)]
     flex
     items-center
     justify-center
@@ -190,16 +206,16 @@ Core platform capabilities are included with every subscription.
       {/* CALCULATOR SECTION */}
 <section
   id="pricing-calculator"
-  className="max-w-6xl mx-auto px-4 sm:px-6 pb-12 sm:pb-20"
+  className="mx-auto max-w-6xl scroll-mt-24 px-4 pb-24 sm:px-6"
 >
 
   {/* HEADER */}
 <div className="mb-12 text-center">
-  <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
+  <div className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#6da916]">
     Pricing Calculator
   </div>
 
-  <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
+  <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
     Estimate your infrastructure licensing cost.
   </h2>
 
@@ -210,15 +226,15 @@ Core platform capabilities are included with every subscription.
 </div>
 
 {/* CONTENT */}
-<div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-12">
+<div className="grid grid-cols-1 items-stretch gap-5 rounded-[2rem] border border-slate-200 bg-slate-50/70 p-4 sm:p-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8 lg:p-8">
   {/* LEFT */}
-  <div className="space-y-6">
+  <div className="flex flex-col justify-center space-y-7 rounded-3xl bg-white p-6 sm:p-8">
     <div>
       <div className="text-sm text-slate-500">
         Number of locations
       </div>
 
-      <div className="mt-2 text-3xl font-semibold sm:text-4xl">
+      <div className="mt-3 text-5xl font-semibold tracking-tight tabular-nums sm:text-6xl">
         {locations}
       </div>
     </div>
@@ -242,7 +258,7 @@ Core platform capabilities are included with every subscription.
     key={locations}
     initial={{ opacity: 0, y: 12 }}
     animate={{ opacity: 1, y: 0 }}
-    className="rounded-3xl border bg-white p-5 shadow-sm sm:p-8"
+    className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_14px_45px_rgba(15,23,42,0.07)] sm:p-8"
   >
     {isEnterprise && (
       <div className="mb-2 text-xs uppercase text-emerald-600">
@@ -255,7 +271,7 @@ Core platform capabilities are included with every subscription.
     </div>
  
 
-      <div className="mt-3 text-3xl sm:text-4xl font-semibold">
+      <div className="mt-3 text-4xl font-semibold tracking-tight tabular-nums sm:text-5xl">
         €{price}
         <span className="text-sm text-slate-400">
           {" "} / year / location
@@ -265,7 +281,7 @@ Core platform capabilities are included with every subscription.
   Unlimited computers & users
 </div>
 
-      <div className="mt-4 text-2xl font-semibold">
+      <div className="mt-6 text-3xl font-semibold tracking-tight tabular-nums">
         €{total.toLocaleString()}
       </div>
 
@@ -306,25 +322,25 @@ Core platform capabilities are included with every subscription.
 </section>
 
       {/* TIER GRID */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-14">
-  <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 text-center">
+      <section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
+  <div className="grid grid-cols-2 gap-3 text-center lg:grid-cols-4 lg:gap-4">
 
-    <div className="border rounded-2xl p-5">
+    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_5px_20px_rgba(15,23,42,0.025)]">
       <div className="font-medium">1–2 Locations</div>
       <div className="text-sm text-slate-500">€499 / year</div>
     </div>
 
-    <div className="border rounded-2xl p-5">
+    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_5px_20px_rgba(15,23,42,0.025)]">
       <div className="font-medium">3–5 Locations</div>
       <div className="text-sm text-slate-500">€449 / year</div>
     </div>
 
-    <div className="border rounded-2xl p-5">
+    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_5px_20px_rgba(15,23,42,0.025)]">
       <div className="font-medium">6–9 Locations</div>
       <div className="text-sm text-slate-500">€399 / year</div>
     </div>
 
-    <div className="relative border border-[#88d21a] rounded-2xl p-5">
+    <div className="relative rounded-2xl border border-[#b8df83] bg-[#fbfef7] p-5 shadow-[0_8px_28px_rgba(136,210,26,0.09)]">
   <span className="absolute -top-3 right-4 rounded-full bg-[#88d21a] px-3 py-1 text-xs font-semibold text-[#17210c]">
     Best Price
   </span>
@@ -336,14 +352,14 @@ Core platform capabilities are included with every subscription.
   </div>
 </section>
       {/* OPTIONAL INFRASTRUCTURE */}
-<section className="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
+<section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
 
   <div className="text-center">
     <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
       Included platform modules
     </div>
 
-    <h2 className="mt-4 text-3xl font-semibold">
+    <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
       The modules you need are included.
     </h2>
 
@@ -353,7 +369,7 @@ Core platform capabilities are included with every subscription.
     </p>
   </div>
 
-  <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12 max-w-5xl mx-auto">
+  <div className="mx-auto mt-12 grid max-w-5xl grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
 
   {[
     "Kitchen Display System",
@@ -363,7 +379,7 @@ Core platform capabilities are included with every subscription.
   ].map((item) => (
     <div
       key={item}
-      className="rounded-2xl border border-slate-200 p-5 bg-slate-50 min-h-[120px] flex flex-col items-center justify-center text-center"
+      className="flex min-h-[130px] flex-col items-center justify-center rounded-2xl border border-slate-200 bg-white p-5 text-center shadow-[0_5px_20px_rgba(15,23,42,0.025)] transition duration-300 hover:-translate-y-1 hover:border-[#b8df83] hover:shadow-lg"
     >
       <div className="text-sm font-medium">
         {item}
@@ -377,13 +393,13 @@ Core platform capabilities are included with every subscription.
       
 
       {/* ADDITIONAL SERVICES */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+      <section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
         <div className="mb-12 text-center">
           <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
             Additional services
           </div>
 
-          <h2 className="mt-4 text-3xl font-semibold">
+          <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
             Extra support when you need it.
           </h2>
 
@@ -393,10 +409,10 @@ Core platform capabilities are included with every subscription.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
 
           {/* SUPPORT */}
-          <div className="border rounded-3xl p-6 sm:p-8 bg-slate-50 text-center">
+          <div className="rounded-[1.75rem] border border-slate-200 bg-slate-50/70 p-7 text-center sm:p-9">
             <h3 className="text-lg font-semibold">
               Additional Assistance
             </h3>
@@ -418,7 +434,7 @@ Core platform capabilities are included with every subscription.
           </div>
 
           {/* BANK POS INTEGRATION */}
-          <div className="border rounded-3xl p-6 sm:p-8 text-center">
+          <div className="rounded-[1.75rem] border border-slate-200 bg-white p-7 text-center shadow-[0_8px_30px_rgba(15,23,42,0.035)] sm:p-9">
             
 
             <h3 className="mt-3 text-lg font-semibold">
@@ -449,9 +465,9 @@ Core platform capabilities are included with every subscription.
         {/* import button from "react" */}
       </section>
 {/* FINAL CTA */}
-<section className="py-20 sm:py-28 text-center">
+<section className="mx-4 mb-8 rounded-[2rem] border border-slate-200 bg-slate-50/70 px-5 py-20 text-center sm:mx-6 sm:mb-12 sm:py-24">
 
-  <h2 className="text-3xl sm:text-4xl font-semibold">
+  <h2 className="text-3xl font-semibold tracking-tight sm:text-5xl">
   Ready to scale with HOXXES?
 </h2>
 
