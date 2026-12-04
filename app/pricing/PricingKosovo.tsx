@@ -3,10 +3,8 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-
 import Header from "@/components/Header";
 
-/* PRICING LOGIC */
 function getPricePerLocation(locations: number) {
   if (locations <= 2) return 499;
   if (locations <= 5) return 449;
@@ -14,483 +12,383 @@ function getPricePerLocation(locations: number) {
   return 349;
 }
 
+const capabilities = [
+  ["01", "Cloud platform", "Your operations connected in one central environment."],
+  ["02", "Real-time synchronization", "Keep locations, teams and workflows aligned."],
+  ["03", "Automatic updates", "Stay current without managing manual updates."],
+  ["04", "Fiscalization support", "Support for your restaurant fiscal workflows."],
+  ["05", "Technical support", "Help when your operation needs it."],
+  ["06", "Advanced reporting", "Understand performance with operational insights."],
+  ["07", "User permissions", "Manage access across your team and locations."],
+];
+
+const modules = [
+  ["KDS", "Kitchen Display System"],
+  ["ODS", "Order Display System"],
+  ["KIOSK", "Self-Service Kiosk"],
+  ["CALL", "Caller ID"],
+];
+
 export default function PricingPage() {
   const [locations, setLocations] = useState(5);
-
   const price = useMemo(() => getPricePerLocation(locations), [locations]);
   const total = useMemo(() => price * locations, [price, locations]);
-
   const isEnterprise = locations >= 10;
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-white text-slate-900">
-
+    <main className="min-h-screen overflow-hidden bg-[#f4f5f1] text-[#141914]">
       <Header />
-      {/* HERO */}
-      <section className="relative px-4 pb-20 pt-24 text-center sm:px-6 sm:pb-24 sm:pt-32">
-        <div className="pointer-events-none absolute left-1/2 top-20 -z-0 h-64 w-[min(90vw,900px)] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(136,210,26,0.09),transparent_68%)]" />
-        <div className="relative mx-auto max-w-5xl">
-        
-        <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.25em] text-slate-500 shadow-sm sm:text-xs">
-  <span className="h-1.5 w-1.5 rounded-full bg-[#88d21a]" />
-  Pricing · Built for Gastronomy
-</div>
 
-<h1 className="mt-7 text-4xl font-semibold leading-[1.04] tracking-[-0.045em] sm:text-5xl md:text-6xl lg:text-7xl">
-  <span className="text-[#111713]">One platform.</span>
-  <span className="block text-slate-500">
-    Pricing that scales with you.
-  </span>
-</h1>
-
-<p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-500 sm:text-lg sm:leading-8">
-  Transparent pricing for gastronomy businesses — from independent restaurants
-  to growing restaurant groups — with the HOXXES platform ecosystem included.
-</p>
-<div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-  
-  <Link
-    href="#pricing-calculator"
-    className="rounded-full border border-[#88d21a] px-6 py-3 text-center text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Calculate Pricing
-  </Link>
-</div>
-<div className="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-medium text-slate-400">
-  <span>One connected ecosystem</span>
-  <span className="hidden h-1 w-1 rounded-full bg-slate-300 sm:block" />
-  <span>For independent restaurants and groups</span>
-  <span className="hidden h-1 w-1 rounded-full bg-slate-300 sm:block" />
-  <span>Annual licensing</span>
-</div>
-</div>
-</section>
-      
-      
-        {/* PRICING MODELS */}
-<section className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
-  <div className="text-center">
-
-    <div className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#6da916]">
-Deployment Types
-</div>
-
-<h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-Pricing aligned with your operations.
-</h2>
-
-<p className="mt-5 text-slate-500 max-w-3xl mx-auto">
-Choose the deployment model that best matches your operational requirements.
-</p>
-
-  </div>
-
-  <div className="mt-12 grid gap-5 lg:grid-cols-3">
-
-    {/* RESTAURANT */}
-    <div className="group rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-[0_8px_30px_rgba(15,23,42,0.035)] transition duration-300 hover:-translate-y-1 hover:border-[#b8df83] hover:shadow-[0_18px_45px_rgba(15,23,42,0.08)] sm:p-8">
-      <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
-        Restaurant
-      </div>
-
-      <h3 className="mt-4 text-2xl font-semibold">
-        Restaurant Operations
-      </h3>
-
-      <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-6 text-slate-600">
-        <li>✓ POS</li>
-        <li>✓ QR Ordering</li>
-        <li>✓ Kitchen Display System</li>
-        <li>✓ Kiosk Support</li>
-        <li>✓ Delivery & Pickup</li>
-      </ul>
-    </div>
-
-    {/* GROWING RESTAURANTS */}
-    <div className="group relative rounded-[1.75rem] border border-[#c9e5a6] bg-[#fbfef7] p-7 shadow-[0_12px_36px_rgba(136,210,26,0.08)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(136,210,26,0.13)] sm:p-8">
-      <div className="flex items-center justify-between gap-3">
-        <div className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6da916]">
-          Growing Restaurants
-        </div>
-        <span className="rounded-full border border-[#d7e9c1] bg-white px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#648f2c]">Flexible growth</span>
-      </div>
-
-      <h3 className="mt-4 text-2xl font-semibold">
-        Connected Restaurant Operations
-      </h3>
-
-      <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-6 text-slate-600">
-        <li>✓ POS & Ordering Channels</li>
-        <li>✓ Inventory Management</li>
-        <li>✓ Back Office</li>
-        <li>✓ Fiscalization Support</li>
-        <li>✓ Reporting & Analytics</li>
-      </ul>
-    </div>
-
-    {/* ENTERPRISE */}
-    <div className="group rounded-[1.75rem] border border-[#202820] bg-[#111713] p-7 text-white shadow-[0_14px_40px_rgba(15,23,42,0.16)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_22px_55px_rgba(15,23,42,0.22)] sm:p-8">
-      <div className="text-xs font-semibold uppercase tracking-[0.25em] text-[#a8dc69]">
-        Enterprise
-      </div>
-
-      <h3 className="mt-4 text-2xl font-semibold text-white">
-        Restaurant Group Management
-      </h3>
-
-      <ul className="mt-7 space-y-3 border-t border-white/15 pt-6 text-sm leading-6 text-slate-300">
-        <li>✓ HQ Control Center</li>
-        <li>✓ Stock Transfers</li>
-        <li>✓ Central Reporting</li>
-        <li>✓ User Permissions</li>
-        <li>✓ Priority Technical Support</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-{/* INCLUDED WITH EVERY SUBSCRIPTION */}
-<section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
-
-  <div className="text-center">
-    <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-      Everything included from day one.  
-    </h2>
-    <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-Core platform capabilities are included with every subscription.
-</p>
-  </div>
-
-  <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-
-    {[
-  "Cloud Platform",
-  "Real-Time Synchronization",
-  "Automatic Updates",
-  "Fiscalization Support",
-  "Technical Support",
-  "Advanced Reporting",
-  "User Permissions",
-].map((item) => (
-      <div
-  key={item}
-  className="
-    rounded-2xl
-    border
-    border-slate-200
-    bg-white
-    p-6
-    shadow-[0_5px_20px_rgba(15,23,42,0.025)]
-    transition-all
-    duration-300
-    hover:-translate-y-0.5
-    hover:border-[#b8df83]
-    hover:shadow-[0_12px_28px_rgba(15,23,42,0.06)]
-    flex
-    items-center
-    justify-center
-    text-center
-    min-h-[88px]
-    font-medium
-  "
->
-  ✓ {item}
-</div>
-    ))}
-
-  </div>
-
-</section>
-
-
-      {/* CALCULATOR SECTION */}
-<section
-  id="pricing-calculator"
-  className="mx-auto max-w-6xl scroll-mt-24 px-4 pb-24 sm:px-6"
->
-
-  {/* HEADER */}
-<div className="mb-12 text-center">
-  <div className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#6da916]">
-    Pricing Calculator
-  </div>
-
-  <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-    Estimate your infrastructure licensing cost.
-  </h2>
-
-  <p className="mx-auto mt-4 max-w-2xl text-slate-500">
-    Adjust the number of locations and instantly calculate your annual
-    licensing cost.
-  </p>
-</div>
-
-{/* CONTENT */}
-<div className="grid grid-cols-1 items-stretch gap-5 rounded-[2rem] border border-slate-200 bg-slate-50/70 p-4 sm:p-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8 lg:p-8">
-  {/* LEFT */}
-  <div className="flex flex-col justify-center space-y-7 rounded-3xl bg-white p-6 sm:p-8">
-    <div>
-      <div className="text-sm text-slate-500">
-        Number of locations
-      </div>
-
-      <div className="mt-3 text-5xl font-semibold tracking-tight tabular-nums sm:text-6xl">
-        {locations}
-      </div>
-    </div>
-
-    <input
-      type="range"
-      min="1"
-      max="20"
-      value={locations}
-      onChange={(e) => setLocations(Number(e.target.value))}
-      className="w-full accent-[#88d21a]"
-    />
-
-    <div className="text-xs text-slate-400">
-      Drag to simulate your annual pricing instantly
-    </div>
-  </div>
-
-  {/* RIGHT CARD */}
-  <motion.div
-    key={locations}
-    initial={{ opacity: 0, y: 12 }}
-    animate={{ opacity: 1, y: 0 }}
-    className="rounded-3xl border border-[#202820] bg-[#111713] p-6 text-white shadow-[0_18px_50px_rgba(15,23,42,0.18)] sm:p-8"
-  >
-    {isEnterprise && (
-      <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#a8dc69]">
-        Enterprise Volume Pricing Active
-      </div>
-    )}
-
-    <div className="text-xs font-semibold uppercase tracking-widest text-slate-400">
-      Pricing Tier
-    </div>
- 
-
-      <div className="mt-3 text-4xl font-semibold tracking-tight tabular-nums sm:text-5xl">
-        €{price}
-        <span className="text-sm font-normal text-slate-400">
-          {" "} / year / location
-        </span>
-      </div>
-      <div className="mt-2 text-sm font-medium text-[#a8dc69]">
-  Unlimited computers & users
-</div>
-
-      <div className="mt-6 text-4xl font-semibold tracking-tight tabular-nums text-[#a8dc69]">
-        €{total.toLocaleString()}
-      </div>
-
-      <div className="text-sm text-slate-400">
-        Total yearly cost (excl. VAT)
-      </div>
-
-      <ul className="mt-6 space-y-2 text-sm text-slate-300">
-  <li>✔ Web POS & Android POS</li>
-  <li>✔ QR Ordering & Online Ordering</li>
-  <li>✔ Inventory & Back Office</li>
-  <li>✔ Reporting & HQ Management</li>
-  <li>✔ 30-Day Free Trial</li>
-
-  {isEnterprise && (
-    <>
-      <li>✔ Priority Technical Support</li>
-      <li>✔ Multi-location scaling tools</li>
-    </>
-  )}
-</ul>
-
-      <Link
-  href="/request-demo"
-  className="mt-6 block w-full rounded-full bg-[#88d21a] py-3 text-center font-semibold text-[#111713] shadow-sm transition hover:bg-[#9be52c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 focus-visible:ring-offset-[#111713]"
->
-  Start Deployment
-</Link>
-
-<p className="mt-3 text-center text-xs text-slate-500">
-  VAT applies depending on region
-</p>
-
-</motion.div>
-
-  </div>
-
-</section>
-
-      {/* TIER GRID */}
-      <section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
-  <div className="grid grid-cols-2 gap-3 text-center lg:grid-cols-4 lg:gap-4">
-
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_5px_20px_rgba(15,23,42,0.025)]">
-      <div className="font-medium">1–2 Locations</div>
-      <div className="text-sm text-slate-500">€499 / year</div>
-    </div>
-
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_5px_20px_rgba(15,23,42,0.025)]">
-      <div className="font-medium">3–5 Locations</div>
-      <div className="text-sm text-slate-500">€449 / year</div>
-    </div>
-
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_5px_20px_rgba(15,23,42,0.025)]">
-      <div className="font-medium">6–9 Locations</div>
-      <div className="text-sm text-slate-500">€399 / year</div>
-    </div>
-
-    <div className="relative rounded-2xl border border-[#b8df83] bg-[#fbfef7] p-5 shadow-[0_8px_28px_rgba(136,210,26,0.09)]">
-  <span className="absolute -top-3 right-4 rounded-full bg-[#88d21a] px-3 py-1 text-xs font-semibold text-[#17210c]">
-    Best Price
-  </span>
-
-  <div className="font-medium">10+ Locations</div>
-  <div className="text-sm text-slate-500">€349 / year</div>
-</div>
-
-  </div>
-</section>
-      {/* OPTIONAL INFRASTRUCTURE */}
-<section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
-
-  <div className="text-center">
-    <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
-      Included platform modules
-    </div>
-
-    <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-      The modules you need are included.
-    </h2>
-
-    <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-      The HOXXES modules shown below are included in your annual platform
-      license — no separate module subscription fees.
-    </p>
-  </div>
-
-  <div className="mx-auto mt-12 grid max-w-5xl grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
-
-  {[
-    "Kitchen Display System",
-    "Order Display System",
-    "Self-Service Kiosk",
-    "Caller ID",
-  ].map((item) => (
-    <div
-      key={item}
-      className="flex min-h-[130px] flex-col items-center justify-center rounded-2xl border border-slate-200 bg-white p-5 text-center shadow-[0_5px_20px_rgba(15,23,42,0.025)] transition duration-300 hover:-translate-y-1 hover:border-[#b8df83] hover:shadow-lg"
-    >
-      <div className="text-sm font-medium">
-        {item}
-    </div>
-  </div>
-))}
-
-  </div>
-
-</section>
-      
-
-      {/* ADDITIONAL SERVICES */}
-      <section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
-        <div className="mb-12 text-center">
-          <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
-            Additional services
-          </div>
-
-          <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-            Extra support when you need it.
-          </h2>
-
-          <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-            The platform modules are included in your license. Only the
-            additional services below are charged separately.
-          </p>
+      {/* EDITORIAL HERO */}
+      <section className="relative isolate bg-[#101611] text-white">
+        <div className="absolute inset-0 -z-10 overflow-hidden">
+          <div className="absolute -right-32 -top-40 h-[34rem] w-[34rem] rounded-full border border-white/[0.07]" />
+          <div className="absolute -right-8 -top-16 h-[26rem] w-[26rem] rounded-full border border-white/[0.08]" />
+          <div className="absolute right-20 top-16 h-64 w-64 rounded-full bg-[#88d21a]/10 blur-[90px]" />
+          <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-white/15 to-transparent" />
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
-
-          {/* SUPPORT */}
-          <div className="rounded-[1.75rem] border border-slate-200 bg-slate-50/70 p-7 text-center sm:p-9">
-            <h3 className="text-lg font-semibold">
-              Additional Assistance
-            </h3>
-
-            <p className="text-sm text-slate-500 mt-2">
-              Optional 5 hours of monthly operational support and training.
+        <div className="mx-auto grid max-w-7xl gap-14 px-5 pb-20 pt-24 sm:px-8 sm:pb-28 sm:pt-32 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-10 lg:px-12">
+          <div>
+            <div className="mb-8 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.32em] text-[#a9d978] sm:text-xs">
+              <span className="h-2 w-2 rounded-full bg-[#88d21a] shadow-[0_0_18px_#88d21a]" />
+              HOXXES / Pricing
+            </div>
+            <h1 className="max-w-4xl text-[clamp(3.2rem,7vw,6.8rem)] font-semibold leading-[0.94] tracking-[-0.065em]">
+              One industry.
+              <span className="block text-[#88d21a]">One platform.</span>
+              <span className="block text-white/55">A clearer way to scale.</span>
+            </h1>
+            <p className="mt-8 max-w-xl text-base leading-8 text-white/60 sm:text-lg">
+              A connected technology ecosystem for gastronomy — with a pricing
+              model that grows alongside your restaurant business.
             </p>
-
-            <div className="mt-4 text-xl font-semibold">
-  €150 / month
-</div>
-
-            <Link
-  href="/contact-sales"
-  className="mt-5 block w-full rounded-full bg-[#88d21a] py-2 text-center font-medium text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
->
-  Activate
-</Link>
+            <div className="mt-10 flex flex-wrap items-center gap-4">
+              <Link
+                href="#pricing-calculator"
+                className="inline-flex items-center gap-4 rounded-full bg-[#88d21a] px-7 py-4 text-sm font-semibold text-[#101611] transition hover:bg-[#a0ed35]"
+              >
+                Calculate your price <span aria-hidden="true">↗</span>
+              </Link>
+              <span className="text-xs tracking-wide text-white/40">Annual licensing · Excl. VAT</span>
+            </div>
           </div>
 
-          {/* BANK POS INTEGRATION */}
-          <div className="rounded-[1.75rem] border border-slate-200 bg-white p-7 text-center shadow-[0_8px_30px_rgba(15,23,42,0.035)] sm:p-9">
-            
+          <div className="relative lg:justify-self-end lg:pb-2">
+            <div className="max-w-sm border-l border-[#88d21a]/60 pl-7 sm:pl-9">
+              <div className="text-[10px] font-semibold uppercase tracking-[0.28em] text-white/40">
+                Designed around gastronomy
+              </div>
+              <p className="mt-5 text-2xl font-medium leading-snug tracking-tight sm:text-3xl">
+                From the first order to the last location.
+              </p>
+              <p className="mt-5 text-sm leading-7 text-white/50">
+                POS, ordering, kitchen operations and management — brought
+                together in one connected platform.
+              </p>
+            </div>
+            <div className="mt-12 flex gap-8 border-t border-white/10 pt-6">
+              <div>
+                <div className="text-2xl font-semibold tracking-tight text-white">01</div>
+                <div className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/40">Industry</div>
+              </div>
+              <div>
+                <div className="text-2xl font-semibold tracking-tight text-[#88d21a]">∞</div>
+                <div className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/40">Possibilities</div>
+              </div>
+              <div>
+                <div className="text-2xl font-semibold tracking-tight text-white">1</div>
+                <div className="mt-1 text-[10px] uppercase tracking-[0.2em] text-white/40">Ecosystem</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-            <h3 className="mt-3 text-lg font-semibold">
-              Bank POS Integration
-            </h3>
-
-            <p className="text-sm text-slate-500 mt-2">
-              Connect your bank POS terminal directly with the HOXXES platform.
+      {/* DEPLOYMENT MODELS — editorial rows, not repeated cards */}
+      <section className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
+        <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
+          <div className="lg:sticky lg:top-28 lg:self-start">
+            <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#689d24]">01 / Deployment models</div>
+            <h2 className="mt-5 max-w-md text-4xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-5xl">
+              Built around the way you operate.
+            </h2>
+            <p className="mt-6 max-w-sm text-sm leading-7 text-[#697168]">
+              Whether you run one restaurant or manage multiple locations, the
+              HOXXES ecosystem adapts to your operational structure.
             </p>
+          </div>
 
-            <div className="mt-4 text-sm font-semibold text-slate-800">
-              One-time implementation fee
+          <div className="border-t border-[#d9ddd4]">
+            <article className="grid gap-5 border-b border-[#d9ddd4] py-8 sm:grid-cols-[5rem_1fr_auto] sm:items-start sm:gap-8 sm:py-10">
+              <span className="text-xs font-semibold tracking-[0.2em] text-[#8b9387]">01</span>
+              <div>
+                <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#689d24]">Restaurant</div>
+                <h3 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Restaurant Operations</h3>
+                <p className="mt-3 max-w-lg text-sm leading-7 text-[#697168]">
+                  Essential tools to manage daily restaurant service and customer orders.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {["POS", "QR Ordering", "Kitchen Display", "Kiosk Support", "Delivery & Pickup"].map((x) => (
+                    <span key={x} className="rounded-full border border-[#d9ddd4] px-3 py-1.5 text-xs text-[#50594e]">{x}</span>
+                  ))}
+                </div>
+              </div>
+              <span className="hidden pt-1 text-2xl text-[#a4aca0] sm:block">↗</span>
+            </article>
+
+            <article className="relative grid gap-5 border-b border-[#d9ddd4] py-8 sm:grid-cols-[5rem_1fr_auto] sm:items-start sm:gap-8 sm:py-10">
+              <div className="absolute inset-y-0 left-[-1.25rem] w-[3px] bg-[#88d21a] sm:left-[-2rem]" />
+              <span className="text-xs font-semibold tracking-[0.2em] text-[#689d24]">02</span>
+              <div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#689d24]">Growing restaurants</div>
+                  <span className="rounded-full bg-[#e4f2d4] px-3 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-[#507b1d]">Flexible growth</span>
+                </div>
+                <h3 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Connected Restaurant Operations</h3>
+                <p className="mt-3 max-w-lg text-sm leading-7 text-[#697168]">
+                  Bring more of your business into one coordinated operational environment.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {["POS & Ordering", "Inventory", "Back Office", "Fiscalization", "Reporting & Analytics"].map((x) => (
+                    <span key={x} className="rounded-full border border-[#cbd8bd] bg-white px-3 py-1.5 text-xs text-[#50594e]">{x}</span>
+                  ))}
+                </div>
+              </div>
+              <span className="hidden pt-1 text-2xl text-[#689d24] sm:block">↗</span>
+            </article>
+
+            <article className="grid gap-5 py-8 sm:grid-cols-[5rem_1fr_auto] sm:items-start sm:gap-8 sm:py-10">
+              <span className="text-xs font-semibold tracking-[0.2em] text-[#8b9387]">03</span>
+              <div>
+                <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#689d24]">Enterprise</div>
+                <h3 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Restaurant Group Management</h3>
+                <p className="mt-3 max-w-lg text-sm leading-7 text-[#697168]">
+                  Central visibility and coordinated management for multi-location operations.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {["HQ Control Center", "Stock Transfers", "Central Reporting", "User Permissions", "Priority Support"].map((x) => (
+                    <span key={x} className="rounded-full border border-[#d9ddd4] px-3 py-1.5 text-xs text-[#50594e]">{x}</span>
+                  ))}
+                </div>
+              </div>
+              <span className="hidden pt-1 text-2xl text-[#a4aca0] sm:block">↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* INCLUDED CAPABILITIES — numbered editorial grid */}
+      <section className="bg-[#e9ece5] py-24 sm:py-28">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+            <div>
+              <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#689d24]">02 / Included as standard</div>
+              <h2 className="mt-5 max-w-md text-4xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-5xl">
+                The foundation is already included.
+              </h2>
+              <p className="mt-6 max-w-sm text-sm leading-7 text-[#697168]">
+                Core platform capabilities are part of every subscription, so
+                your team can focus on running the business.
+              </p>
+            </div>
+            <div className="grid gap-x-10 sm:grid-cols-2">
+              {capabilities.map(([number, title, description]) => (
+                <div key={number} className="border-t border-[#cbd1c5] py-6">
+                  <div className="flex items-start justify-between gap-4">
+                    <h3 className="text-lg font-semibold tracking-tight">{title}</h3>
+                    <span className="text-[10px] font-semibold tracking-[0.15em] text-[#8a9385]">{number}</span>
+                  </div>
+                  <p className="mt-2 text-sm leading-6 text-[#697168]">{description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PRICING CALCULATOR — bold black / lime interaction panel */}
+      <section id="pricing-calculator" className="scroll-mt-20 px-5 py-24 sm:px-8 sm:py-28 lg:px-12">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+            <div>
+              <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#689d24]">03 / Pricing calculator</div>
+              <h2 className="mt-5 max-w-2xl text-4xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-5xl">
+                Scale your locations. See your price.
+              </h2>
+            </div>
+            <p className="max-w-sm text-sm leading-7 text-[#697168]">
+              Adjust the number of locations to see your annual licensing estimate instantly.
+            </p>
+          </div>
+
+          <div className="grid overflow-hidden rounded-[2rem] bg-[#101611] text-white shadow-[0_28px_80px_rgba(16,22,17,0.18)] lg:grid-cols-[1fr_0.9fr]">
+            <div className="p-7 sm:p-10 lg:p-14">
+              <div className="text-[10px] font-bold uppercase tracking-[0.28em] text-white/45">Your restaurant locations</div>
+              <div className="mt-8 flex items-end gap-3">
+                <span className="text-7xl font-semibold leading-none tracking-[-0.07em] tabular-nums sm:text-8xl">{locations}</span>
+                <span className="pb-2 text-sm text-white/45">{locations === 1 ? "location" : "locations"}</span>
+              </div>
+              <input
+                aria-label="Number of restaurant locations"
+                type="range"
+                min="1"
+                max="20"
+                value={locations}
+                onChange={(e) => setLocations(Number(e.target.value))}
+                className="mt-10 w-full cursor-pointer accent-[#88d21a]"
+              />
+              <div className="mt-3 flex justify-between text-[10px] font-semibold uppercase tracking-[0.2em] text-white/35">
+                <span>1 location</span><span>20 locations</span>
+              </div>
+              <div className="mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-7">
+                <div>
+                  <div className="text-[10px] uppercase tracking-[0.2em] text-white/40">Price per location</div>
+                  <div className="mt-2 text-2xl font-semibold tabular-nums">€{price}<span className="ml-1 text-xs font-normal text-white/40">/ year</span></div>
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase tracking-[0.2em] text-white/40">Pricing level</div>
+                  <div className="mt-2 text-2xl font-semibold">{isEnterprise ? "Enterprise" : locations >= 3 ? "Growth" : "Core"}</div>
+                </div>
+              </div>
             </div>
 
-            <p className="mt-2 text-xs text-slate-400">
-              Pricing depends on the bank implementation model.
-            </p>
-
-            <Link
-  href="/contact-sales"
-  className="mt-5 block w-full rounded-full bg-[#88d21a] py-2 text-center font-medium text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
->
-  Request Setup
-</Link>
+            <motion.div
+              key={locations}
+              initial={{ opacity: 0.7, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="relative flex flex-col justify-between bg-[#88d21a] p-7 text-[#101611] sm:p-10 lg:p-14"
+            >
+              <div className="absolute right-0 top-0 h-48 w-48 rounded-full border border-black/10" />
+              <div className="absolute right-8 top-8 h-32 w-32 rounded-full border border-black/10" />
+              <div className="relative">
+                <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-black/55">Estimated annual total</div>
+                <div className="mt-5 text-6xl font-semibold leading-none tracking-[-0.07em] tabular-nums sm:text-7xl">
+                  €{total.toLocaleString("en-US")}
+                </div>
+                <div className="mt-3 text-sm text-black/60">Per year · Excluding VAT</div>
+              </div>
+              <div className="relative mt-12">
+                <div className="border-t border-black/15 pt-6 text-sm font-medium">Included with your license</div>
+                <ul className="mt-4 grid gap-3 text-sm text-black/75 sm:grid-cols-2">
+                  <li>✓ Unlimited computers & users</li>
+                  <li>✓ Web POS & Android POS</li>
+                  <li>✓ QR & Online Ordering</li>
+                  <li>✓ Inventory & Back Office</li>
+                  <li>✓ Reporting & HQ Management</li>
+                  <li>✓ 30-Day Free Trial</li>
+                  {isEnterprise && <li>✓ Priority Technical Support</li>}
+                  {isEnterprise && <li>✓ Multi-location tools</li>}
+                </ul>
+                <Link
+                  href="/request-demo"
+                  className="mt-8 inline-flex w-full items-center justify-between rounded-full bg-[#101611] px-6 py-4 text-sm font-semibold text-white transition hover:bg-[#263326]"
+                >
+                  Start deployment <span aria-hidden="true">↗</span>
+                </Link>
+                <p className="mt-3 text-center text-[10px] text-black/50">VAT applies depending on region</p>
+              </div>
+            </motion.div>
           </div>
-          
+
+          <div className="mt-5 grid grid-cols-2 overflow-hidden rounded-2xl border border-[#d9ddd4] bg-white sm:grid-cols-4">
+            {[
+              ["1–2", "€499", "per location / year"],
+              ["3–5", "€449", "per location / year"],
+              ["6–9", "€399", "per location / year"],
+              ["10+", "€349", "per location / year"],
+            ].map(([range, amount, note], index) => (
+              <div key={range} className={`p-5 sm:p-6 ${index !== 3 ? "border-r border-[#e4e7e0]" : ""} ${index === 3 ? "bg-[#f0f7e8]" : ""}`}>
+                <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#7b8477]">{range} locations</div>
+                <div className="mt-2 text-2xl font-semibold tracking-tight">{amount}</div>
+                <div className="mt-1 text-[10px] text-[#899186]">{note}</div>
+              </div>
+            ))}
+          </div>
         </div>
-        {/* import button from "react" */}
       </section>
-{/* FINAL CTA */}
-<section className="mx-4 mb-8 rounded-[2rem] border border-slate-200 bg-slate-50/70 px-5 py-20 text-center sm:mx-6 sm:mb-12 sm:py-24">
 
-  <h2 className="text-3xl font-semibold tracking-tight sm:text-5xl">
-  Ready to scale with HOXXES?
-</h2>
+      {/* MODULES */}
+      <section className="bg-white py-24 sm:py-28">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+          <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end lg:gap-20">
+            <div>
+              <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#689d24]">04 / Platform modules</div>
+              <h2 className="mt-5 max-w-md text-4xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-5xl">
+                More than a point of sale.
+              </h2>
+            </div>
+            <p className="max-w-xl text-sm leading-7 text-[#697168]">
+              The HOXXES modules shown below are included in your annual platform
+              license — no separate module subscription fees.
+            </p>
+          </div>
+          <div className="mt-12 grid border-l border-t border-[#dfe3db] sm:grid-cols-2 lg:grid-cols-4">
+            {modules.map(([short, name]) => (
+              <div key={short} className="group border-b border-r border-[#dfe3db] p-7 transition hover:bg-[#f3f7ed] sm:p-8">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#101611] text-[10px] font-bold tracking-[0.16em] text-[#a9df70] transition group-hover:bg-[#88d21a] group-hover:text-[#101611]">{short}</div>
+                <h3 className="mt-8 text-lg font-semibold tracking-tight">{name}</h3>
+                <div className="mt-5 text-xs font-semibold text-[#689d24]">Included in license <span aria-hidden="true">↗</span></div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
+      {/* ADDITIONAL SERVICES */}
+      <section className="mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-28 lg:px-12">
+        <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <div>
+            <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#689d24]">05 / Additional services</div>
+            <h2 className="mt-5 max-w-md text-4xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-5xl">
+              Extra support. When you need it.
+            </h2>
+            <p className="mt-6 max-w-sm text-sm leading-7 text-[#697168]">
+              Your platform license covers the modules. These services are available separately.
+            </p>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <article className="flex flex-col border-t-2 border-[#88d21a] bg-white p-6 sm:p-8">
+              <div className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#689d24]">Monthly service</div>
+              <h3 className="mt-5 text-xl font-semibold">Additional Assistance</h3>
+              <p className="mt-3 min-h-16 text-sm leading-6 text-[#697168]">Optional 5 hours of monthly operational support and training.</p>
+              <div className="mt-7 text-3xl font-semibold tracking-tight">€150 <span className="text-sm font-normal text-[#899186]">/ month</span></div>
+              <Link href="/contact-sales" className="mt-7 inline-flex items-center justify-between border-b border-[#cbd1c5] pb-3 text-sm font-semibold transition hover:border-[#88d21a]">
+                Activate service <span>↗</span>
+              </Link>
+            </article>
+            <article className="flex flex-col border-t-2 border-[#101611] bg-white p-6 sm:p-8">
+              <div className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#697168]">One-time integration</div>
+              <h3 className="mt-5 text-xl font-semibold">Bank POS Integration</h3>
+              <p className="mt-3 min-h-16 text-sm leading-6 text-[#697168]">Connect your bank POS terminal directly with the HOXXES platform.</p>
+              <div className="mt-7 text-lg font-semibold tracking-tight">One-time implementation fee</div>
+              <p className="mt-2 text-xs text-[#899186]">Pricing depends on the bank implementation model.</p>
+              <Link href="/contact-sales" className="mt-7 inline-flex items-center justify-between border-b border-[#cbd1c5] pb-3 text-sm font-semibold transition hover:border-[#88d21a]">
+                Request setup <span>↗</span>
+              </Link>
+            </article>
+          </div>
+        </div>
+      </section>
 
-<p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-  Bring your restaurant operations together with a connected
-  technology ecosystem built for gastronomy.
-</p>
-
- <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-  
-
-  <Link
-    href="/contact-sales"
-    className="inline-flex w-auto items-center justify-center rounded-full border border-[#88d21a] px-5 py-2 text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Contact Sales
-  </Link>
-</div>
-
-</section>
-    
-
-    </div>
+      {/* CLOSING BRAND MOMENT */}
+      <section className="relative mx-4 mb-4 overflow-hidden rounded-[2rem] bg-[#101611] px-6 py-20 text-white sm:mx-8 sm:px-12 sm:py-28 lg:mx-12">
+        <div className="absolute -right-20 -top-32 h-96 w-96 rounded-full border border-white/10" />
+        <div className="absolute -right-4 -top-16 h-64 w-64 rounded-full border border-[#88d21a]/25" />
+        <div className="absolute bottom-0 right-20 h-48 w-48 rounded-full bg-[#88d21a]/10 blur-[80px]" />
+        <div className="relative mx-auto max-w-5xl text-center">
+          <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a9d978]">HOXXES / Built for Gastronomy</div>
+          <h2 className="mx-auto mt-6 max-w-4xl text-4xl font-semibold leading-[1.02] tracking-[-0.055em] sm:text-6xl">
+            Ready for the next stage of your restaurant business?
+          </h2>
+          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/55 sm:text-base">
+            Bring your restaurant operations together with a connected technology ecosystem built for gastronomy.
+          </p>
+          <Link href="/contact-sales" className="mt-9 inline-flex items-center gap-5 rounded-full bg-[#88d21a] px-7 py-4 text-sm font-semibold text-[#101611] transition hover:bg-[#a0ed35]">
+            Talk to our team <span aria-hidden="true">↗</span>
+          </Link>
+        </div>
+      </section>
+    </main>
   );
 }
