@@ -96,12 +96,13 @@ const modules: SoftwareModule[] = [
     },
   ],
 },
+
 {
   id: "kiosk",
   eyebrow: "Self-Service Kiosk",
   title: "Let customers order independently.",
   description:
-    "Offer a branded self-service ordering experience on a dedicated Android kiosk, connected with HOXXES POS, Kitchen Display System and analytics. Allow customers to enter their name or phone number during checkout for easy order identification and pickup.",
+    "Offer a branded self-service ordering experience on a dedicated Android kiosk, connected with HOXXES POS, Kitchen Display System and analytics. Customers can use an assigned pickup number during checkout to identify their orders throughout the preparation and collection process.",
   image: "https://hoxxes.app/images/kiosk-ordering1.png",
   imageAlt: "HOXXES self-service kiosk",
   features: [
@@ -114,8 +115,8 @@ const modules: SoftwareModule[] = [
       description: "Increase order value with upselling suggestions, combo offers and promotional content throughout the kiosk ordering experience."
     },
     {
-      title: "Personalized order identification",
-      description: "Allow customers to enter their name or phone number during checkout. Link customer details to the order and display them on the connected HOXXES Order Display System (ODS). All kiosk orders are automatically routed into the connected POS and kitchen workflow."
+      title: "Pickup Number Assignment",
+      description: "Allow customers to enter their assigned pickup number during checkout. Link the number to their order and carry it through HOXXES POS, KDS and ODS for easy order identification and collection."
     },
   ],
   link: {
@@ -123,7 +124,7 @@ const modules: SoftwareModule[] = [
     href: "/hardware/kiosk-slim",
     style: "primary",
   },
-  },
+},
 
 {
     id: "qr-ordering",
@@ -189,6 +190,7 @@ const modules: SoftwareModule[] = [
   },
 
 
+
 {
   id: "kds",
   eyebrow: "Kitchen Display System",
@@ -214,7 +216,7 @@ const modules: SoftwareModule[] = [
     },
     {
       title: "Connected Kitchen Workflow",
-      description: "Receive orders from POS, Kiosk and supported digital ordering channels. Process Regular, Combo and Pizza Builder orders while synchronizing preparation status with the connected HOXXES Order Display System (ODS)."
+      description: "Receive orders from POS, Kiosk and supported digital ordering channels. Process Regular, Combo and Pizza Builder orders while keeping pickup number information associated with kiosk orders and synchronizing preparation status with the connected HOXXES Order Display System (ODS)."
     },
   ],
 
@@ -224,6 +226,7 @@ const modules: SoftwareModule[] = [
     style: "primary",
   },
 },
+
 {
   id: "kitchen-printer",
   eyebrow: "Kitchen Printer Integration",
@@ -252,12 +255,13 @@ const modules: SoftwareModule[] = [
 },
 
 
+
 {
   id: "ods",
   eyebrow: "Order Display System",
   title: "Keep customers informed at pickup.",
   description:
-    "Run the HOXXES Android Order Display System on a dedicated customer-facing screen to display order progress and ready-to-collect orders in real time. Fully connected with HOXXES KDS, it helps customers identify their orders by name or phone number and know exactly when to collect them.",
+    "Run the HOXXES Android Order Display System on a dedicated customer-facing screen to display order progress and ready-to-collect orders in real time. Connected with HOXXES KDS, it allows customers to track their orders using a pickup number assigned during the kiosk ordering process.",
 
   image: "https://hoxxes.app/images/order-display.png",
   imageAlt: "HOXXES Order Display System",
@@ -265,15 +269,15 @@ const modules: SoftwareModule[] = [
   features: [
     {
       title: "Real-Time Order Status",
-      description: "Display order progress and preparation statuses on a dedicated customer-facing screen, keeping customers informed throughout the ordering process."
+      description: "Display order progress and preparation statuses on a dedicated customer-facing screen."
     },
     {
       title: "Seamless KDS Integration",
-      description: "Receive preparation status updates directly from the connected HOXXES Kitchen Display System, synchronizing kitchen operations with customer-facing order displays."
+      description: "Receive preparation status updates directly from the connected HOXXES Kitchen Display System."
     },
     {
-      title: "Personalized Order Pickup",
-      description: "Display customer names or phone numbers entered during kiosk checkout, alongside order numbers, helping customers easily identify their orders when they are ready for collection."
+      title: "Pickup Number Identification",
+      description: "Allow customers to enter their assigned pickup number during kiosk checkout. Display that number on the ODS screen when their order is ready for collection."
     },
   ],
 
