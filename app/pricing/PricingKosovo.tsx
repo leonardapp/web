@@ -41,8 +41,8 @@ export default function PricingPage() {
 </h1>
 
 <p className="mt-4 text-sm sm:text-base text-slate-500 max-w-2xl mx-auto">
-  Transparent pricing for restaurants, retail businesses and
-  multi-location operations, with the full HOXXES platform included.
+  Transparent pricing for gastronomy businesses — from independent restaurants
+  to growing restaurant groups — with the HOXXES platform ecosystem included.
 </p>
 <div className="mt-12 flex flex-col justify-center gap-3 sm:flex-row">
   
@@ -83,7 +83,7 @@ Choose the deployment model that best matches your operational requirements.
       </div>
 
       <h3 className="mt-4 text-2xl font-semibold">
-        Hospitality Operations
+        Restaurant Operations
       </h3>
 
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
@@ -95,22 +95,22 @@ Choose the deployment model that best matches your operational requirements.
       </ul>
     </div>
 
-    {/* RETAIL */}
+    {/* GROWING RESTAURANTS */}
     <div className="p-8 rounded-3xl border border-slate-200 bg-white hover:shadow-xl transition">
       <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
-        Retail
+        Growing Restaurants
       </div>
 
       <h3 className="mt-4 text-2xl font-semibold">
-        Store Operations
+        Connected Restaurant Operations
       </h3>
 
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
-        <li>✓ POS Infrastructure</li>
+        <li>✓ POS & Ordering Channels</li>
         <li>✓ Inventory Management</li>
-        <li>✓ Workforce Management</li>
-        <li>✓ Fiscalization</li>
-        <li>✓ Analytics</li>
+        <li>✓ Back Office</li>
+        <li>✓ Fiscalization Support</li>
+        <li>✓ Reporting & Analytics</li>
       </ul>
     </div>
 
@@ -121,7 +121,7 @@ Choose the deployment model that best matches your operational requirements.
       </div>
 
       <h3 className="mt-4 text-2xl font-semibold">
-        Multi-Location Infrastructure
+        Restaurant Group Management
       </h3>
 
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
@@ -276,8 +276,8 @@ Core platform capabilities are included with every subscription.
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
   <li>✔ Web POS & Android POS</li>
   <li>✔ QR Ordering & Online Ordering</li>
-  <li>✔ Inventory & Workforce Management</li>
-  <li>✔ Analytics & HQ Control Center</li>
+  <li>✔ Inventory & Back Office</li>
+  <li>✔ Reporting & HQ Management</li>
   <li>✔ 30-Day Free Trial</li>
 
   {isEnterprise && (
@@ -357,7 +357,7 @@ Core platform capabilities are included with every subscription.
 
   {[
     "Kitchen Display System",
-    "Customer Display System",
+    "Order Display System",
     "Self-Service Kiosk",
     "Caller ID",
   ].map((item) => (
@@ -368,12 +368,6 @@ Core platform capabilities are included with every subscription.
       <div className="text-sm font-medium">
         {item}
     </div>
-
-    {item === "Payment Terminal Integration" && (
-      <div className="mt-2 text-[10px] uppercase tracking-wider text-emerald-600 font-medium">
-        Coming Soon
-      </div>
-    )}
   </div>
 ))}
 
@@ -463,8 +457,8 @@ Core platform capabilities are included with every subscription.
 
 
 <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-  Deploy the infrastructure layer powering
-modern hospitality and retail operations.
+  Bring your restaurant operations together with a connected
+  technology ecosystem built for gastronomy.
 </p>
 
  <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
