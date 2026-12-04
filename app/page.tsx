@@ -115,9 +115,10 @@ export default function HomePage() {
     >
       One ecosystem. Software. Hardware. Intelligence.
       <br />
-      POS, Self-Service Kiosk, QR & Online Ordering, Kitchen
-Display System, Inventory, Workforce and Multi-Location Management.
-    </motion.p>
+POS, Mobile Ordering, Self-Service Kiosk, QR & Online Ordering,
+Kitchen Display System, Order Display System, Inventory,
+Back Office and HQ Management.
+</motion.p>
 
    
 <motion.div
