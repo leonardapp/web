@@ -23,10 +23,19 @@ const capabilities = [
 ];
 
 const modules = [
+  ["POS", "HOXXES POS — Windows & Android"],
+  ["MOBILE", "HOXXES Mobile"],
+  ["QR", "QR Ordering"],
+  ["ONLINE", "Online Ordering"],
+  ["KIOSK", "Self-Service Kiosk"],
   ["KDS", "Kitchen Display System"],
   ["ODS", "Order Display System"],
-  ["KIOSK", "Self-Service Kiosk"],
-  ["CALL", "Caller ID"],
+  ["STOCK", "Inventory Management"],
+  ["OFFICE", "Back Office"],
+  ["HQ", "HQ Management"],
+  ["FISCAL", "HOXXES Fiscal Printer"],
+  ["DIGITAL", "HOXXES Digital Fiscal"],
+  ["BRIDGE", "HOXXES Payment Bridge"],
 ];
 
 export default function PricingPage() {
@@ -269,8 +278,9 @@ export default function PricingPage() {
                 <div className="mt-3 text-sm text-black/60">Per year · Excluding VAT</div>
               </div>
               <div className="relative mt-12">
-                <div className="border-t border-black/15 pt-6 text-sm font-medium">Included with your license</div>
+                <div className="border-t border-black/15 pt-6 text-sm font-semibold">Complete HOXXES platform included</div>
                 <ul className="mt-4 grid gap-3 text-sm text-black/75 sm:grid-cols-2">
+                  <li>✓ All HOXXES modules included</li>
                   <li>✓ Unlimited computers & users</li>
                   <li>✓ Web POS & Android POS</li>
                   <li>✓ QR & Online Ordering</li>
@@ -313,17 +323,24 @@ export default function PricingPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-end lg:gap-20">
             <div>
-              <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#689d24]">04 / Platform modules</div>
+              <div className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#689d24]">04 / Complete platform ecosystem</div>
               <h2 className="mt-5 max-w-md text-4xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-5xl">
-                More than a point of sale.
+                Every module. One subscription.
               </h2>
             </div>
-            <p className="max-w-xl text-sm leading-7 text-[#697168]">
-              The HOXXES modules shown below are included in your annual platform
-              license — no separate module subscription fees.
-            </p>
+            <div className="max-w-xl">
+              <p className="text-sm leading-7 text-[#697168]">
+                Every HOXXES platform module is included in your annual subscription.
+                You get the complete ecosystem without separate module subscription fees
+                or additional software licensing costs.
+              </p>
+              <div className="mt-5 inline-flex items-center gap-3 rounded-full bg-[#e5f2d7] px-4 py-2.5 text-xs font-semibold text-[#456d1b]">
+                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#88d21a] text-[#101611]">✓</span>
+                All modules included in the subscription price
+              </div>
+            </div>
           </div>
-          <div className="mt-12 grid border-l border-t border-[#dfe3db] sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid border-l border-t border-[#dfe3db] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {modules.map(([short, name]) => (
               <div key={short} className="group border-b border-r border-[#dfe3db] p-7 transition hover:bg-[#f3f7ed] sm:p-8">
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#101611] text-[10px] font-bold tracking-[0.16em] text-[#a9df70] transition group-hover:bg-[#88d21a] group-hover:text-[#101611]">{short}</div>
