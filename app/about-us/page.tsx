@@ -6,54 +6,66 @@ import Header from "@/components/Header";
 
 const principles = [
   {
-    title: "Reliability",
-    desc: "Technology designed for dependable daily operations, with offline capabilities and synchronization when connectivity is restored.",
+    title: "Gastronomy First",
+    desc: "Every product decision starts with the real needs, pace and challenges of food service businesses.",
   },
   {
-    title: "Enterprise Architecture",
-    desc: "A connected platform built to support independent businesses, growing teams and multi-location operations.",
+    title: "Connected Operations",
+    desc: "Ordering, payments, kitchen workflows and business management work together in one ecosystem.",
   },
   {
-    title: "Operational Intelligence",
-    desc: "Orders, payments and operational information connected across devices and locations in real time.",
+    title: "Built to Grow",
+    desc: "Flexible technology designed to support independent venues, growing teams and multi-location restaurant groups.",
   },
 ];
 
 const platformAreas = [
   {
     number: "01",
-    title: "Ordering & Commerce",
-    desc: "POS, QR Ordering, Self-Service Kiosks and online ordering in one connected experience.",
+    title: "Ordering & POS",
+    desc: "Windows POS, Android POS, Mobile Ordering, Self-Service Kiosk, QR Ordering and Online Ordering.",
   },
   {
     number: "02",
-    title: "Payments Infrastructure",
-    desc: "Integrated payment workflows connecting in-store and online business transactions.",
+    title: "Kitchen & Order Flow",
+    desc: "Kitchen Display System, Order Display System and connected kitchen workflows that keep orders moving.",
   },
   {
     number: "03",
-    title: "Operations & Analytics",
-    desc: "Centralized tools for managing daily operations, monitoring activity and accessing business insights.",
+    title: "Business Management",
+    desc: "Inventory, Back Office, reporting and the tools teams need to manage daily restaurant operations.",
   },
   {
     number: "04",
-    title: "Multi-Location Management",
-    desc: "A unified operational environment for businesses managing multiple locations and teams.",
+    title: "HQ & Multi-Location",
+    desc: "Centralized oversight for restaurant groups managing menus, products, teams and operations across locations.",
   },
 ];
 
-const industries = [
+const gastronomySegments = [
   {
-    title: "Restaurants",
-    desc: "POS, QR Ordering, self-service kiosks, kitchen operations and connected guest experiences.",
+    title: "Restaurants & Dining",
+    desc: "Connected ordering, POS and kitchen operations for full-service restaurants and dining venues.",
   },
   {
-    title: "Retail",
-    desc: "Point of sale, inventory management and centralized business operations.",
+    title: "Cafés & Coffee Shops",
+    desc: "Fast order taking, counter service and smooth workflows for cafés and coffee businesses.",
   },
   {
-    title: "Enterprise",
-    desc: "Connected infrastructure for organizations managing multiple locations and business units.",
+    title: "Fast Food & QSR",
+    desc: "Self-service kiosks, mobile ordering and efficient kitchen workflows for quick-service operations.",
+  },
+  {
+    title: "Bakeries & Patisseries",
+    desc: "Flexible sales and product management for bakeries, pastry shops and takeaway counters.",
+  },
+  {
+    title: "Hotels & Hospitality",
+    desc: "Connected food-service operations for hotel restaurants, bars and hospitality venues.",
+  },
+  {
+    title: "Restaurant Groups",
+    desc: "Centralized management for brands and restaurant groups operating across multiple locations.",
   },
 ];
 
@@ -62,47 +74,101 @@ export default function AboutPage() {
     <div className="min-h-screen bg-transparent text-slate-900 overflow-hidden">
       <Header />
 
-      {/* HERO */}
-      <section className="max-w-5xl mx-auto px-6 pt-24 sm:pt-28 lg:pt-32 pb-20 text-center">
+     
+{/* HERO */}
+<section className="mx-auto max-w-5xl px-6 pb-20 pt-24 text-center sm:pt-28 lg:pt-32">
+  <motion.div
+    initial={{ opacity: 0, y: 18 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.6, ease: "easeOut" }}
+  >
+    <div className="text-xs uppercase tracking-[0.35em] text-slate-400">
+      About HOXXES · Gastronomy Technology
+    </div>
+
+    <h1 className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-4xl md:text-6xl">
+      Technology built
+      <span className="block text-slate-500">
+        exclusively for gastronomy.
+      </span>
+    </h1>
+
+    <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-slate-500 sm:text-lg md:text-xl">
+      HOXXES is a brand dedicated exclusively to gastronomy.
+      We bring software, hardware and digital solutions together
+      in one connected ecosystem — helping restaurants simplify
+      operations, connect their teams and create better experiences.
+    </p>
+
+    <p className="mt-7 text-xs font-semibold uppercase tracking-[0.25em] text-[#719f27] sm:text-sm">
+      One Industry. One Focus. Endless Possibilities.
+    </p>
+
+    <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
+      <Link
+        href="/software"
+        className="rounded-full border border-[#88d21a] px-7 py-3 text-center text-sm font-medium text-[#26351a] transition duration-300 hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
+      >
+        Explore Platform
+      </Link>
+
+      <Link
+        href="/hardware"
+        className="rounded-full border border-[#88d21a] px-7 py-3 text-center text-sm font-medium text-[#26351a] transition duration-300 hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
+      >
+        Explore Hardware
+      </Link>
+    </div>
+  </motion.div>
+</section>
+
+
+      {/* OUR COMMITMENT */}
+      <section className="max-w-6xl mx-auto px-6 pb-10">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6 }}
+          className="relative overflow-hidden rounded-[32px] border border-[#88d21a]/20 bg-[#10190d] px-7 py-12 text-center shadow-[0_24px_80px_rgba(16,25,13,0.12)] sm:px-12 sm:py-14"
         >
-          <div className="text-xs tracking-[0.35em] uppercase text-slate-400">
-            About HOXXES
-          </div>
-
-          <h1 className="mt-6 text-3xl sm:text-4xl md:text-6xl font-semibold tracking-tight leading-tight">
-            Operating infrastructure
-            <span className="block text-slate-500">
-              for modern commerce.
-            </span>
-          </h1>
-
-          <p className="mt-6 text-base sm:text-lg md:text-xl text-slate-500 leading-relaxed max-w-3xl mx-auto">
-            HOXXES brings POS, QR Ordering, Self-Service Kiosks, Kitchen
-            Display Systems and business operations together in one connected
-            platform — helping restaurants, retailers and multi-location
-            businesses operate more efficiently.
-          </p>
-
-          <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-            
-
-            <Link
-              href="/software"
-              className="rounded-full border border-[#88d21a] px-6 py-3 text-center text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-            >
-              Explore Platform
-            </Link>
-
-            <Link
-              href="/hardware"
-              className="rounded-full border border-[#88d21a] px-6 py-3 text-center text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-            >
-              Shop Hardware
-            </Link>
+          <motion.div
+            aria-hidden="true"
+            className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-[#88d21a]/15 blur-[90px]"
+            animate={{ scale: [1, 1.25, 1], opacity: [0.35, 0.65, 0.35] }}
+            transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+          />
+          <div className="relative mx-auto flex max-w-4xl flex-col items-center gap-8 sm:flex-row sm:text-left">
+            <div className="relative h-36 w-36 shrink-0">
+              <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90">
+                <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="5" />
+                <motion.circle
+                  cx="60" cy="60" r="49" fill="none" stroke="#88d21a"
+                  strokeWidth="5" strokeLinecap="round"
+                  strokeDasharray="308"
+                  initial={{ strokeDashoffset: 308 }}
+                  whileInView={{ strokeDashoffset: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 1.8, ease: "easeOut", delay: 0.2 }}
+                />
+              </svg>
+              <div className="absolute inset-0 flex flex-col items-center justify-center">
+                <span className="text-4xl font-semibold tracking-tight text-white">100%</span>
+                <span className="mt-1 text-[9px] uppercase tracking-[0.2em] text-[#a8c88b]">Dedicated</span>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a8db6b]">
+                Our Commitment
+              </div>
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                100% focused on gastronomy.
+              </h2>
+              <p className="mt-4 max-w-2xl leading-relaxed text-slate-300">
+                Our investment, expertise and strategic focus are dedicated entirely to gastronomy.
+                The HOXXES ecosystem brings together solutions shaped around the people, processes and challenges of food-service businesses.
+              </p>
+            </div>
           </div>
         </motion.div>
       </section>
@@ -115,12 +181,12 @@ export default function AboutPage() {
           </div>
 
           <h2 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight">
-            Building the future on proven foundations.
+            We Understand Gastronomy. Built for Gastronomy.
           </h2>
 
           <p className="mt-5 text-slate-500 max-w-2xl mx-auto leading-relaxed">
-            Our journey is driven by one goal: making business technology
-            simpler, more connected and ready to grow.
+            Our journey is driven by one clear commitment: bringing together technology solutions that solve real challenges across the gastronomy
+            industry.
           </p>
         </div>
 
@@ -141,9 +207,9 @@ export default function AboutPage() {
               </div>
 
               <h3 className="mt-4 text-3xl sm:text-4xl font-semibold leading-tight">
-                One ecosystem.
+                One industry.
                 <br />
-                Simpler operations.
+                One dedicated ecosystem.
               </h3>
 
               <div className="mt-6 flex justify-center">
@@ -151,10 +217,10 @@ export default function AboutPage() {
               </div>
 
               <p className="mt-6 text-slate-600 leading-8">
-                We believe business technology should work as one. Our vision
-                is to connect ordering, payments, devices and operations into
-                a unified infrastructure that makes everyday business
-                management simpler.
+                We believe gastronomy deserves technology built specifically
+                for its pace, complexity and service standards. Our vision is
+                to connect every essential part of restaurant operations in
+                one integrated ecosystem.
               </p>
             </div>
           </motion.div>
@@ -162,22 +228,21 @@ export default function AboutPage() {
           {/* RIGHT TEXT */}
           <div className="text-left">
             <p className="text-lg text-slate-600 leading-9">
-              HOXXES was founded in 2024 with a mission to bring modern,
-              enterprise-grade commerce technology to businesses across the
-              region.
+              Founded in 2024, HOXXES was established with a clear purpose:
+              to bring together an integrated ecosystem built for the gastronomy industry.
             </p>
 
             <p className="mt-8 text-lg text-slate-600 leading-9">
-              Built on proven technology foundations, HOXXES has evolved into
-              a connected platform combining software, hardware and digital
-              business tools for restaurants, retail businesses and
-              multi-location operations.
+              We have dedicated our focus and resources to this
+              one industry. The HOXXES ecosystem — from POS and ordering
+              channels to kitchen systems and centralized management — brings
+              together solutions designed around food-service operations.
             </p>
 
             <p className="mt-8 text-lg text-slate-600 leading-9">
-              Our approach is focused on bringing essential business
-              operations into one ecosystem — reducing fragmented workflows
-              and creating a more connected way to manage daily activities.
+              HOXXES is not designed as a generic solution for every type of business.
+              We focus exclusively on gastronomy, bringing the technology
+              restaurants need into one connected platform.
             </p>
 
             <div className="mt-10 grid grid-cols-2 gap-5 border-t border-slate-200 pt-8">
@@ -195,7 +260,7 @@ export default function AboutPage() {
                   One Platform
                 </div>
                 <div className="mt-1 text-sm text-slate-500">
-                  Connected ecosystem
+                  Dedicated to gastronomy
                 </div>
               </div>
             </div>
@@ -203,25 +268,25 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* INDUSTRIES */}
+      {/* GASTRONOMY SEGMENTS */}
       <section className="max-w-6xl mx-auto px-6 py-20 sm:py-24">
         <div className="text-center">
           <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
-            Industries
+            One Industry. Complete Focus.
           </div>
 
           <h2 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight">
-            Built for different business models.
+            Built for every kind of food-service business.
           </h2>
 
           <p className="mt-5 text-slate-500 max-w-2xl mx-auto">
-            Flexible technology designed to support different operational
-            needs, from individual businesses to multi-location organizations.
+            From independent venues to growing restaurant groups, HOXXES is
+            designed around the way gastronomy businesses operate.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 mt-12">
-          {industries.map((item, i) => (
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+          {gastronomySegments.map((item, i) => (
             <motion.div
               key={item.title}
               initial={{ opacity: 0, y: 16 }}
@@ -229,8 +294,9 @@ export default function AboutPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
               whileHover={{ y: -5 }}
-              className="p-8 border border-slate-200 rounded-3xl bg-white shadow-sm hover:shadow-xl transition"
+              className="group relative overflow-hidden p-8 border border-slate-200 rounded-3xl bg-white shadow-[0_8px_30px_rgba(15,23,42,0.035)] hover:border-[#88d21a]/50 hover:shadow-[0_20px_55px_rgba(15,23,42,0.10)] transition-all duration-500"
             >
+              <div className="mb-5 h-1 w-10 rounded-full bg-[#88d21a] transition-all duration-500 group-hover:w-16" />
               <div className="text-xs font-semibold tracking-widest text-emerald-600">
                 0{i + 1}
               </div>
@@ -247,6 +313,77 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* CONNECTED ECOSYSTEM */}
+      <section className="relative overflow-hidden bg-[#f7faf4] py-20 sm:py-24">
+        <div className="pointer-events-none absolute left-1/2 top-0 h-72 w-[min(90%,900px)] -translate-x-1/2 rounded-full bg-[#88d21a]/10 blur-[100px]" />
+        <div className="relative mx-auto max-w-6xl px-6">
+        <div className="text-center">
+          <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
+            The HOXXES Ecosystem
+          </div>
+
+          <h2 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight">
+            Every part of your restaurant. Connected.
+          </h2>
+
+          <p className="mt-5 text-slate-500 max-w-2xl mx-auto leading-relaxed">
+            From the moment a guest places an order to the work happening
+            behind the scenes, HOXXES connects the essential workflows
+            of gastronomy in one platform.
+          </p>
+        </div>
+
+        <div className="mt-12 grid gap-4 md:grid-cols-4">
+          {[
+            {
+              step: "01",
+              title: "Guest Ordering",
+              detail: "QR, Online, Mobile Ordering and Self-Service Kiosk",
+            },
+            {
+              step: "02",
+              title: "Point of Sale",
+              detail: "Windows POS and Android POS",
+            },
+            {
+              step: "03",
+              title: "Kitchen Operations",
+              detail: "KDS, ODS and kitchen order workflows",
+            },
+            {
+              step: "04",
+              title: "Business Control",
+              detail: "Inventory, Back Office and HQ Management",
+            },
+          ].map((item, index) => (
+            <motion.div
+              key={item.step}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.45, delay: index * 0.08 }}
+              className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_8px_30px_rgba(15,23,42,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#88d21a]/50 hover:shadow-[0_18px_45px_rgba(15,23,42,0.09)]"
+            >
+              <div className="text-xs font-semibold tracking-widest text-emerald-600">
+                {item.step}
+              </div>
+              <h3 className="mt-5 text-lg font-semibold text-slate-900">
+                {item.title}
+              </h3>
+              <p className="mt-3 text-sm leading-7 text-slate-500">
+                {item.detail}
+              </p>
+              {index < 3 && (
+                <div className="hidden md:block absolute top-1/2 -right-3 z-10 h-6 w-6 -translate-y-1/2 rounded-full border border-[#88d21a]/40 bg-white text-center text-sm leading-6 text-emerald-700">
+                  →
+                </div>
+              )}
+            </motion.div>
+          ))}
+        </div>
+        </div>
+      </section>
+
       {/* CORE PRINCIPLES */}
       <section className="max-w-6xl mx-auto px-6 py-24 sm:py-32">
         <div className="text-center mb-12">
@@ -259,8 +396,7 @@ export default function AboutPage() {
           </h2>
 
           <p className="mt-5 text-slate-500 max-w-2xl mx-auto">
-            The principles behind how we build, connect and support business
-            technology.
+            The principles behind our commitment to providing an ecosystem dedicated exclusively to gastronomy.
           </p>
         </div>
 
@@ -273,7 +409,7 @@ export default function AboutPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
               whileHover={{ y: -6 }}
-              className="p-7 border border-slate-200 rounded-2xl bg-white shadow-sm hover:shadow-lg transition"
+              className="group relative overflow-hidden p-7 border border-slate-200 rounded-2xl bg-white shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-[#88d21a]/50 hover:shadow-[0_20px_50px_rgba(15,23,42,0.09)]"
             >
               <div className="text-xs font-semibold tracking-widest text-emerald-600">
                 0{i + 1}
@@ -299,12 +435,12 @@ export default function AboutPage() {
           </div>
 
           <h2 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight">
-            One infrastructure layer.
+            One platform. Connected restaurant operations.
           </h2>
 
           <p className="mt-5 text-slate-500 max-w-3xl mx-auto leading-relaxed">
-            HOXXES connects ordering, payments, business operations and
-            multi-location management into one unified platform.
+            One connected ecosystem for the complete restaurant journey —
+            from the first order to kitchen execution and business oversight.
           </p>
         </div>
 
@@ -317,7 +453,7 @@ export default function AboutPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
               whileHover={{ y: -5 }}
-              className="min-h-[220px] flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg transition"
+              className="group relative min-h-[220px] flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_8px_30px_rgba(15,23,42,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-[#88d21a]/50 hover:shadow-[0_22px_55px_rgba(15,23,42,0.10)]"
             >
               <div className="text-sm font-semibold text-emerald-600">
                 {item.number}
@@ -344,22 +480,48 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="relative bg-black text-white text-center py-24 sm:py-32 overflow-hidden">
-        <div className="absolute inset-0 bg-emerald-500/20 blur-3xl" />
+      {/* OUR VISION */}
+      <section className="max-w-5xl mx-auto px-6 py-16 sm:py-20 text-center">
+        <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
+          Our Vision
+        </div>
+        <h2 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight">
+          Advancing gastronomy through technology.
+        </h2>
+        <p className="mt-5 mx-auto max-w-2xl leading-relaxed text-slate-500">
+          We aim to make restaurant operations more connected, more efficient
+          and easier to manage by continuously advancing solutions for the industry we are dedicated to serving.
+        </p>
+      </section>
 
-        <div className="relative max-w-3xl mx-auto px-6">
+      {/* CTA */}
+      <section className="relative isolate overflow-hidden bg-[#0b1209] py-24 text-center text-white sm:py-32">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(136,210,26,0.18),transparent_62%)]" />
+        <motion.div
+          aria-hidden="true"
+          className="absolute -left-24 top-1/2 h-80 w-80 -translate-y-1/2 rounded-full bg-[#88d21a]/10 blur-[100px]"
+          animate={{ x: [0, 70, 0], opacity: [0.3, 0.65, 0.3] }}
+          transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
+        />
+        <div className="absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-[#88d21a]/60 to-transparent" />
+
+        <motion.div
+          initial={{ opacity: 0, y: 22 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="relative mx-auto max-w-3xl px-6">
           <div className="text-xs uppercase tracking-[0.35em] text-[#88d21a]">
             Let's Connect
           </div>
 
           <h2 className="mt-5 text-3xl md:text-4xl font-semibold tracking-tight">
-            Ready to modernize your operations?
+            Ready to move your gastronomy business forward?
           </h2>
 
           <p className="mt-4 text-slate-300 leading-relaxed">
-            One connected platform for ordering, payments and business
-            operations.
+            Discover a technology ecosystem built exclusively for the
+            gastronomy industry.
           </p>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -372,7 +534,7 @@ export default function AboutPage() {
 
           
           </div>
-        </div>
+        </motion.div>
       </section>
     </div>
   );
