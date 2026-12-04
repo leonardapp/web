@@ -115,9 +115,8 @@ export default function HomePage() {
     >
       One ecosystem. Software. Hardware. Intelligence.
       <br />
-      POS, Self-Service Kiosk, Kitchen Display System (KDS), QR Ordering,
-      Inventory Management and Analytics—all in one Restaurant & Retail
-      Operating System.
+      POS, Self-Service Kiosk, QR & Online Ordering, Kitchen
+Display System, Inventory, Workforce and Multi-Location Management.
     </motion.p>
 
    
@@ -366,11 +365,11 @@ export default function HomePage() {
                 <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full border-2 border-white bg-red-500" />
               </div>
               <div className="min-w-0 flex-1">
-                <h4 className="text-sm font-semibold text-[#17210c]">Order Again, Anytime</h4>
-                <p className="mt-1 text-xs leading-5 text-slate-500">
-                  Order again anytime. The counter gets a bell alert, and each order is added to the same table.
-                </p>
-              </div>
+  <h4 className="text-sm font-semibold text-[#17210c]">Order Again, Anytime</h4>
+  <p className="mt-1 text-xs leading-5 text-slate-500">
+    Instant alerts. Every order added to the same table.
+  </p>
+</div>
             </div>
 
             <div className="mt-3 flex items-center justify-between gap-3 rounded-xl bg-[#f8faf6] px-3 py-2.5">

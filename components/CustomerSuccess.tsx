@@ -120,8 +120,8 @@ export default function CustomerSuccess() {
         {/* CTA */}
         <div className="mt-12 text-center">
           <h3 className="text-xl font-medium">
-            Share your experience
-          </h3>
+  Share Your Story. Create an Experience.
+</h3>
 
           <p className="mx-auto mt-3 max-w-xl text-slate-500">
             Has HOXXES helped your business? We'd love to hear your story.
