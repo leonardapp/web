@@ -3,227 +3,236 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 
+const salesSolutions = [
+  {
+    number: "01",
+    title: "HOXXES Platform",
+    description:
+      "Explore the connected software ecosystem for managing restaurant operations across your business.",
+  },
+  {
+    number: "02",
+    title: "POS & Hardware",
+    description:
+      "Plan the right combination of POS devices, self-service kiosks and operational hardware.",
+  },
+  {
+    number: "03",
+    title: "Multi-location Operations",
+    description:
+      "Discuss a consistent setup for restaurant groups, multiple locations and growing operations.",
+  },
+  {
+    number: "04",
+    title: "Integrations",
+    description:
+      "Review your integration requirements and the workflows your business needs to connect.",
+  },
+];
+
 export default function ContactSalesPage() {
   return (
-    <div className="min-h-screen flex flex-col text-slate-900 overflow-x-hidden">
-
-      {/* HEADER */}
+    <div className="min-h-screen overflow-x-hidden bg-[#f5f6f3] text-[#20251f]">
       <Header />
 
-      {/* MAIN */}
-      <main className="flex-1">
-
+      <main>
         {/* HERO */}
-        <section className="w-full px-6 pt-24 sm:pt-28 lg:pt-32 pb-20 text-center">
+        <section className="relative isolate overflow-hidden bg-[#171b17] px-6 pb-20 pt-24 text-white sm:pb-28 sm:pt-32 lg:pb-32">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-32 top-0 h-[440px] w-[440px] rounded-full border border-white/[0.07] sm:h-[620px] sm:w-[620px]"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-16 top-16 h-[310px] w-[310px] rounded-full border border-white/[0.07] sm:h-[470px] sm:w-[470px]"
+          />
 
-          <div className="text-xs uppercase tracking-[0.3em] text-slate-400">
-            Contact Sales
-          </div>
+          <div className="relative mx-auto max-w-6xl">
+            <div className="max-w-4xl">
+              <div className="flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.28em] text-[#a7b39d]">
+                <span className="h-px w-8 bg-[#88d21a]" />
+                Contact Sales
+              </div>
 
-          <h1 className="mt-5 text-3xl sm:text-4xl md:text-6xl font-semibold tracking-tight leading-tight">
-            Talk to our sales team.
-          </h1>
+              <h1 className="mt-7 max-w-4xl text-4xl font-medium leading-[1.08] tracking-[-0.045em] sm:text-5xl md:text-6xl lg:text-7xl">
+                Let’s build the right
+                <span className="block text-[#a7b39d]">HOXXES setup for you.</span>
+              </h1>
 
-          <p className="mt-5 text-base sm:text-lg text-slate-500 max-w-2xl mx-auto leading-relaxed">
-            Discuss enterprise deployments, hardware packages,
-            multi-location rollouts, and custom integrations.
-          </p>
+              <div className="mt-8 grid gap-8 border-t border-white/15 pt-7 sm:grid-cols-[1fr_auto] sm:items-end">
+                <p className="max-w-2xl text-base leading-8 text-white/65 sm:text-lg">
+                  Talk with our team about your restaurant operations, technology
+                  requirements and plans for growth. We’ll help you identify the
+                  right combination of HOXXES solutions.
+                </p>
 
-        </section>
-
-        {/* CARD */}
-        <section className="w-full px-6 pb-16 sm:pb-24">
-
-          <div className="max-w-4xl mx-auto rounded-3xl border border-slate-200 bg-white/70 backdrop-blur-md p-6 sm:p-10 md:p-14 text-center shadow-sm">
-
-            <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold">
-              Enterprise consultation
-            </h2>
-
-            <p className="mt-4 text-slate-500 max-w-2xl mx-auto leading-relaxed">
-              Our team will design a full Hoxxes ecosystem setup for your business —
-              software, POS hardware, and automation workflows tailored for scale.
-            </p>
-
-            {/* CONTACT */}
-            <div className="mt-8 sm:mt-10 space-y-2 text-sm sm:text-base text-slate-600">
-
-              <div>
-                Email:{" "}
                 <a
                   href="mailto:info@hoxxes.com"
-                  className="font-medium text-black hover:underline"
+                  className="inline-flex w-fit items-center gap-3 border-b border-[#88d21a]/70 pb-2 text-sm font-medium text-white transition hover:border-[#88d21a] hover:text-[#c8e6a4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-4 focus-visible:ring-offset-[#171b17]"
                 >
-                  info@hoxxes.com
+                  Contact our sales team
+                  <span aria-hidden="true">↗</span>
                 </a>
               </div>
-
-              <div>
-                Phone:{" "}
-                <a
-                  href="tel:+38348106060"
-                  className="font-medium text-black hover:underline"
-                >
-                  +383 48 10 60 60
-                </a>
-              </div>
-
             </div>
-
-            {/* CTA */}
-            <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-  <a
-    href="mailto:info@hoxxes.com"
-    className="rounded-full bg-[#88d21a] px-6 py-3 text-sm font-medium text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Email Sales
-  </a>
-
-  <Link
-    href="/request-demo"
-    className="rounded-full border border-[#88d21a] px-6 py-3 text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Request Demo
-  </Link>
-</div>
-
           </div>
         </section>
-        {/* SALES CONTACT OPTIONS */}
-<section className="max-w-6xl mx-auto px-6 pb-24">
 
-  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {/* CONSULTATION + CONTACT */}
+        <section className="px-6 py-20 sm:py-28">
+          <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
+            <div className="max-w-2xl">
+              <div className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#71806a]">
+                Start a conversation
+              </div>
+              <h2 className="mt-5 text-3xl font-medium leading-tight tracking-[-0.035em] sm:text-4xl">
+                One conversation.
+                <br />
+                A clearer path forward.
+              </h2>
+              <p className="mt-6 text-base leading-8 text-[#687067]">
+                Whether you are opening a new restaurant, upgrading an existing
+                operation or coordinating several locations, our team can help
+                you plan your next step with HOXXES.
+              </p>
 
-    <div className="p-8 rounded-3xl border border-slate-200 bg-white shadow-sm hover:shadow-xl transition">
-      <div className="text-xs uppercase tracking-[0.3em] text-emerald-600">
-        Email
-      </div>
+              <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+                <a
+                  href="mailto:info@hoxxes.com"
+                  className="inline-flex w-full items-center justify-center rounded-full bg-[#88d21a] px-6 py-3 text-center text-sm font-medium text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 sm:w-auto"
+                >
+                  Email Sales
+                </a>
+                <Link
+                  href="/request-demo"
+                  className="inline-flex w-full items-center justify-center rounded-full border border-[#88d21a] px-6 py-3 text-center text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 sm:w-auto"
+                >
+                  Request Demo
+                </Link>
+              </div>
+            </div>
 
-      <h3 className="mt-4 text-xl font-semibold">
-        Sales Team
-      </h3>
+            <div className="border-t border-[#d9ded5] lg:border-l lg:border-t-0 lg:pl-12">
+              <div className="grid gap-8 py-8 lg:py-2">
+                <div>
+                  <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#879181]">
+                    Email
+                  </div>
+                  <a
+                    href="mailto:info@hoxxes.com"
+                    className="mt-3 inline-block text-xl font-medium tracking-tight text-[#20251f] transition hover:text-[#668d2b]"
+                  >
+                    info@hoxxes.com
+                  </a>
+                  <p className="mt-2 text-sm leading-6 text-[#778075]">
+                    For sales enquiries and business discussions.
+                  </p>
+                </div>
 
-      <p className="mt-3 text-slate-500">
-        Contact us regarding software, hardware and deployments.
-      </p>
+                <div className="h-px bg-[#dfe3dc]" />
 
-      <a
-        href="mailto:info@hoxxes.com"
-        className="inline-block mt-5 text-black font-medium"
-      >
-        info@hoxxes.com
-      </a>
-    </div>
+                <div>
+                  <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#879181]">
+                    Phone
+                  </div>
+                  <a
+                    href="tel:+38348106060"
+                    className="mt-3 inline-block text-xl font-medium tracking-tight text-[#20251f] transition hover:text-[#668d2b]"
+                  >
+                    +383 48 10 60 60
+                  </a>
+                  <p className="mt-2 text-sm leading-6 text-[#778075]">
+                    Speak directly with our team.
+                  </p>
+                </div>
 
-    <div className="p-8 rounded-3xl border border-slate-200 bg-white shadow-sm hover:shadow-xl transition">
-      <div className="text-xs uppercase tracking-[0.3em] text-emerald-600">
-        Phone
-      </div>
+                <div className="h-px bg-[#dfe3dc]" />
 
-      <h3 className="mt-4 text-xl font-semibold">
-        Direct Contact
-      </h3>
+                <div>
+                  <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#879181]">
+                    Product demonstration
+                  </div>
+                  <Link
+                    href="/request-demo"
+                    className="mt-3 inline-flex items-center gap-2 text-base font-medium text-[#20251f] transition hover:text-[#668d2b]"
+                  >
+                    Arrange a HOXXES demo
+                    <span aria-hidden="true">↗</span>
+                  </Link>
+                  <p className="mt-2 text-sm leading-6 text-[#778075]">
+                    See how the platform can support your restaurant.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
-      <p className="mt-3 text-slate-500">
-        Speak directly with our sales specialists.
-      </p>
+        {/* SALES TOPICS */}
+        <section className="border-y border-[#e1e5de] bg-white px-6 py-20 sm:py-24">
+          <div className="mx-auto max-w-6xl">
+            <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
+              <div>
+                <div className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#71806a]">
+                  What we can discuss
+                </div>
+                <h2 className="mt-5 max-w-sm text-3xl font-medium leading-tight tracking-[-0.035em] sm:text-4xl">
+                  Technology aligned with your operation.
+                </h2>
+              </div>
 
-      <a
-        href="tel:+38348106060"
-        className="inline-block mt-5 text-black font-medium"
-      >
-        +383 48 10 60 60
-      </a>
-    </div>
+              <div className="grid sm:grid-cols-2">
+                {salesSolutions.map((item, index) => (
+                  <article
+                    key={item.number}
+                    className={`border-t border-[#e1e5de] py-7 sm:px-6 ${
+                      index % 2 === 0 ? "sm:pl-0" : "sm:border-l"
+                    }`}
+                  >
+                    <div className="text-xs font-medium tabular-nums text-[#91a087]">
+                      {item.number}
+                    </div>
+                    <h3 className="mt-4 text-lg font-semibold tracking-tight">
+                      {item.title}
+                    </h3>
+                    <p className="mt-3 max-w-sm text-sm leading-7 text-[#737c70]">
+                      {item.description}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
 
-    <div className="p-8 rounded-3xl border border-slate-200 bg-white shadow-sm hover:shadow-xl transition">
-      <div className="text-xs uppercase tracking-[0.3em] text-emerald-600">
-        Enterprise
-      </div>
+        {/* CLOSING CTA */}
+        <section className="px-6 py-20 sm:py-28">
+          <div className="mx-auto flex max-w-6xl flex-col gap-8 border-b border-[#d9ded5] pb-12 sm:pb-16 md:flex-row md:items-end md:justify-between">
+            <div className="max-w-2xl">
+              <div className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#71806a]">
+                Your next step
+              </div>
+              <h2 className="mt-5 text-3xl font-medium leading-tight tracking-[-0.04em] sm:text-4xl md:text-5xl">
+                Ready to move your restaurant forward?
+              </h2>
+              <p className="mt-5 max-w-xl text-base leading-8 text-[#687067]">
+                Tell us about your business and what you want to achieve. Let’s
+                explore how HOXXES can fit into your operation.
+              </p>
+            </div>
 
-      <h3 className="mt-4 text-xl font-semibold">
-        Custom Deployments
-      </h3>
-
-      <p className="mt-3 text-slate-500">
-        Multi-location rollouts, integrations and partnerships.
-      </p>
-
-      <Link
-        href="/request-demo"
-        className="inline-block mt-5 text-black font-medium"
-      >
-        Request Consultation
-      </Link>
-    </div>
-
-  </div>
-
-</section>
-{/* SERVICES */}
-<section className="max-w-6xl mx-auto px-6 pb-24">
-
-  <div className="text-center mb-10">
-    <div className="text-xs uppercase tracking-[0.3em] text-emerald-600">
-      Solutions
-    </div>
-
-    <h2 className="mt-4 text-3xl font-semibold">
-      Everything you can deploy with HOXXES.
-    </h2>
-  </div>
-
-  <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">
-
-    {[
-      "Software Platform",
-      "Hardware Packages",
-      "Enterprise Infrastructure",
-      "Custom Integrations",
-    ].map((item) => (
-      <div
-        key={item}
-        className="p-6 rounded-2xl border border-slate-200 bg-white text-center shadow-sm hover:shadow-lg transition"
-      >
-        {item}
-      </div>
-    ))}
-
-  </div>
-
-</section>
-        <section className="py-24 sm:py-32 text-center px-6">
-
-  <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold">
-    Ready to deploy HOXXES?
-  </h2>
-
-  <p className="mt-4 text-slate-500">
-    Speak with our team about software, hardware and enterprise infrastructure.
-  </p>
-
-  <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-  <a
-    href="mailto:info@hoxxes.com"
-    className="rounded-full bg-[#88d21a] px-6 py-3 text-sm font-medium text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Email Sales
-  </a>
-
-  <Link
-    href="/request-demo"
-    className="rounded-full border border-[#88d21a] px-6 py-3 text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Request Demo
-  </Link>
-</div>
-
-</section>
-
+            <Link
+              href="/request-demo"
+              className="inline-flex w-fit shrink-0 items-center gap-4 border-b border-[#88d21a] pb-3 text-sm font-semibold text-[#20251f] transition hover:gap-6 hover:text-[#668d2b] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-4"
+            >
+              Request a consultation
+              <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
+        </section>
       </main>
 
       {/* GLOBAL FOOTER HANDLED IN LAYOUT */}
-
     </div>
   );
 }

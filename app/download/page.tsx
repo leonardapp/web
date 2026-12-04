@@ -5,42 +5,53 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import Header from "@/components/Header";
 import { FaWindows, FaAndroid, FaApple } from "react-icons/fa";
+import { ArrowUpRight, Check, MonitorDown } from "lucide-react";
+
 type Platform = "Windows" | "Android" | "iOS";
 
 const platforms = [
   {
     platform: "Windows" as Platform,
     icon: FaWindows,
-    title: "HOXXES POS (Web App)",
-    desc: "Instant access to the POS system. No installation required.",
+    title: "HOXXES POS",
+    subtitle: "Windows / Web",
+    description:
+      "Access the HOXXES POS environment directly from your browser. No local installation is required.",
     link: "https://pos.hoxxes.app/#/login",
-    badge: "Instant Access",
+    action: "Open HOXXES POS",
+    detail: "Browser access",
   },
   {
     platform: "Android" as Platform,
     icon: FaAndroid,
     title: "HOXXES Android Suite",
-    desc: "POS, KDS, Kiosk & Mobile apps built for Android ecosystem.",
+    subtitle: "Android applications",
+    description:
+      "Access the Android applications for POS, kitchen display, kiosk and mobile workflows.",
     link: "/apk",
-    badge: "All-in-One Suite",
+    action: "Browse Android apps",
+    detail: "Application downloads",
   },
   {
     platform: "iOS" as Platform,
     icon: FaApple,
     title: "HOXXES iOS POS",
-    desc: "Native POS experience for iPhone & iPad via App Store.",
+    subtitle: "iPhone / iPad",
+    description:
+      "Find the HOXXES POS app for supported Apple devices through the App Store.",
     link: "https://apps.apple.com/cn/app/cloudpos-us/id6746558380?l=en-GB",
-    badge: "App Store",
+    action: "View on App Store",
+    detail: "App Store",
   },
 ];
 
 function detectOS(): Platform {
   if (typeof window === "undefined") return "Windows";
 
-  const ua = navigator.userAgent;
+  const ua = window.navigator.userAgent;
 
   if (/android/i.test(ua)) return "Android";
-  if (/iPhone|iPad|iPod/.test(ua)) return "iOS";
+  if (/iPhone|iPad|iPod/i.test(ua)) return "iOS";
   return "Windows";
 }
 
@@ -52,152 +63,187 @@ export default function DownloadCenter() {
   }, []);
 
   return (
-    <div className="relative min-h-screen bg-transparent text-slate-900 overflow-hidden">
-
-      {/* HEADER */}
+    <main className="min-h-screen overflow-hidden bg-[#F7F8F5] text-slate-900">
       <div className="relative z-50">
         <Header />
       </div>
-   
-         
-      {/* HERO */}
-      <section className="max-w-4xl mx-auto px-6 pt-24 sm:pt-28 lg:pt-32 pb-20 text-center">
-        <motion.div
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-        >
-          <div className="text-xs uppercase tracking-[0.35em] text-slate-400">
-            Download Center
-          </div>
 
-          <h1 className="mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.05]">
-            Get HOXXES Apps
-          </h1>
-
-          <p className="mt-5 text-slate-500 text-base md:text-lg">
-            Automatically optimized for your device and operating system.
-          </p>
-
-          <div className="mt-6 flex items-center justify-center gap-3">
-
-  <div className="flex h-12 w-12 items-center justify-center">
-
-    {os === "Windows" && (
-      <FaWindows size={22} className="text-emerald-600" />
-    )}
-
-    {os === "Android" && (
-      <FaAndroid size={22} className="text-emerald-600" />
-    )}
-
-    {os === "iOS" && (
-      <FaApple size={22} className="text-emerald-600" />
-    )}
-
-  </div>
-
-  <span className="text-sm text-slate-500">
-    Optimized for your device
-  </span>
-
-</div>
-        </motion.div>
-      </section>
-
-      {/* CARDS */}
-      <section className="max-w-6xl mx-auto px-6 pb-20 sm:pb-28">
-        <div className="grid gap-6 md:grid-cols-3">
-
-          {platforms.map((p, i) => {
-  const Icon = p.icon;
-
-  return (
-    <Link
-      href={p.link}
-      key={i}
-      className="block"
-    >
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        whileHover={{ y: -8 }}
-        transition={{ type: "spring", stiffness: 200 }}
-        className="group relative cursor-pointer overflow-hidden rounded-3xl border border-slate-200 bg-white p-7 shadow-sm hover:shadow-xl"
-      >
-        {/* glow */}
-        <div className="absolute inset-0 opacity-0 bg-emerald-100/30 blur-2xl transition group-hover:opacity-100" />
-
-        <div className="relative">
-
-          <div className="mb-6 flex items-center justify-between">
-
-            <div className="flex h-14 w-14 items-center justify-center">
-              <Icon
-                size={28}
-                className="text-emerald-600"
-              />
+      {/* Intro */}
+      <section className="mx-auto max-w-7xl px-6 pb-14 pt-16 md:pb-20 md:pt-24">
+        <div className="grid gap-10 lg:grid-cols-[1.1fr_0.65fr] lg:items-end">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.55, ease: "easeOut" }}
+          >
+            <div className="mb-6 flex items-center gap-3">
+              <span className="h-px w-8 bg-[#88D21A]" />
+              <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+                HOXXES Download Center
+              </span>
             </div>
 
-            <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600">
-              {p.badge}
-            </span>
+            <h1 className="max-w-4xl text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
+              The right app
+              <br />
+              for every <span className="text-[#78B817]">device.</span>
+            </h1>
 
-          </div>
+            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-500 md:text-lg">
+              Access HOXXES applications for Windows, Android and Apple devices.
+              Choose your platform below to continue.
+            </p>
+          </motion.div>
 
-          <h2 className="mt-3 text-lg font-semibold">
-            {p.title}
-          </h2>
-
-          <p className="mt-2 text-sm leading-relaxed text-slate-500">
-            {p.desc}
-          </p>
-
-          <div className="mt-6 inline-flex items-center text-sm font-medium text-black group-hover:underline">
-            Open download →
-          </div>
-
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.55, delay: 0.12, ease: "easeOut" }}
+            className="border-l border-slate-200 pl-6 lg:mb-2"
+          >
+            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
+              Detected device
+            </p>
+            <div className="mt-4 flex items-center gap-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EAF4DC] text-[#5D9215]">
+                {os === "Windows" && <FaWindows size={23} />}
+                {os === "Android" && <FaAndroid size={23} />}
+                {os === "iOS" && <FaApple size={23} />}
+              </div>
+              <div>
+                <p className="text-lg font-semibold">{os}</p>
+                <p className="mt-0.5 text-xs text-slate-500">
+                  Your device platform
+                </p>
+              </div>
+              <span className="ml-auto inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wide text-[#5D9215] ring-1 ring-slate-200">
+                <Check size={12} />
+                Detected
+              </span>
+            </div>
+            <p className="mt-4 text-xs leading-5 text-slate-400">
+              Select the relevant platform below. Device detection is a guide;
+              availability depends on the application.
+            </p>
+          </motion.div>
         </div>
-      </motion.div>
-    </Link>
-  );
-})}
+      </section>
 
+      {/* Platform options */}
+      <section className="mx-auto max-w-7xl px-6 pb-20">
+        <div className="mb-8 flex flex-col justify-between gap-3 border-b border-slate-200 pb-6 sm:flex-row sm:items-end">
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#6DAA17]">
+              Available platforms
+            </p>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
+              Choose your platform.
+            </h2>
+          </div>
+          <p className="max-w-md text-sm leading-6 text-slate-500 sm:text-right">
+            Each option takes you to the relevant HOXXES application or download page.
+          </p>
+        </div>
+
+        <div className="grid gap-4 lg:grid-cols-3">
+          {platforms.map((item, index) => {
+            const Icon = item.icon;
+            const isExternal = item.link.startsWith("http");
+
+            const content = (
+              <>
+                <div className="flex items-start justify-between">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#F0F7E7] text-[#5D9215]">
+                    <Icon size={27} />
+                  </div>
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-400">
+                    {item.detail}
+                  </span>
+                </div>
+
+                <div className="mt-9">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#6DAA17]">
+                    {item.subtitle}
+                  </p>
+                  <h3 className="mt-3 text-xl font-semibold tracking-tight sm:text-2xl">
+                    {item.title}
+                  </h3>
+                  <p className="mt-3 min-h-[84px] text-sm leading-7 text-slate-500">
+                    {item.description}
+                  </p>
+                </div>
+
+                <div className="mt-8 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-semibold">
+                  <span>{item.action}</span>
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 transition group-hover:border-[#88D21A] group-hover:bg-[#88D21A]">
+                    <ArrowUpRight size={17} />
+                  </span>
+                </div>
+              </>
+            );
+
+            const className =
+              "group flex h-full min-h-[340px] flex-col rounded-[26px] border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#B7D994] hover:shadow-[0_18px_45px_rgba(15,23,42,0.07)] sm:p-8";
+
+            return (
+              <motion.article
+                key={item.platform}
+                initial={{ opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
+                className="h-full"
+              >
+                {isExternal ? (
+                  <a href={item.link} className={className}>
+                    {content}
+                  </a>
+                ) : (
+                  <Link href={item.link} className={className}>
+                    {content}
+                  </Link>
+                )}
+              </motion.article>
+            );
+          })}
         </div>
       </section>
 
-      {/* VALUE STRIP */}
-      <section className="py-20 sm:py-28 bg-black text-white text-center px-6 relative overflow-hidden">
-        <div className="absolute inset-0 bg-emerald-500/20 blur-3xl" />
+      {/* Closing section */}
+      <section className="mx-auto max-w-7xl px-6 pb-24">
+        <div className="grid overflow-hidden rounded-[28px] bg-[#151A12] text-white md:grid-cols-[1fr_auto] md:items-center">
+          <div className="p-8 sm:p-10 lg:p-14">
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#88D21A]/15 text-[#A9E65A]">
+              <MonitorDown size={21} strokeWidth={1.7} />
+            </div>
+            <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#A9E65A]">
+              One connected ecosystem
+            </p>
+            <h2 className="mt-3 max-w-2xl text-3xl font-semibold leading-tight tracking-[-0.04em] sm:text-4xl">
+              Everything your operation needs, connected.
+            </h2>
+            <p className="mt-4 max-w-xl text-sm leading-7 text-slate-300">
+              Explore the HOXXES software ecosystem and the hardware options
+              designed to support your gastronomy operation.
+            </p>
+          </div>
 
-        <div className="relative max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-semibold">
-            Enterprise-grade distribution system
-          </h2>
-
-          <p className="text-slate-300 mt-4">
-            HOXXES automatically delivers the correct application for each device,
-            ensuring zero friction deployment across your ecosystem.
-          </p>
-
-         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-  <Link
-    href="/software"
-    className="rounded-full bg-[#88d21a] px-6 py-3 text-center font-medium text-[#17210c] transition hover:scale-105 hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Explore Software
-  </Link>
-
-  <Link
-    href="/hardware"
-    className="rounded-full border border-[#88d21a] px-6 py-3 text-center text-white transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-  >
-    Shop Hardware
-  </Link>
-</div>
+          <div className="flex flex-col gap-4 border-t border-white/10 p-8 md:min-w-[260px] md:border-l md:border-t-0 sm:p-10">
+            <Link
+              href="/software"
+              className="inline-flex items-center justify-between gap-5 border-b border-[#88D21A] pb-3 text-sm font-semibold text-white transition hover:text-[#A9E65A]"
+            >
+              Explore software <ArrowUpRight size={17} />
+            </Link>
+            <Link
+              href="/hardware"
+              className="inline-flex items-center justify-between gap-5 border-b border-white/20 pb-3 text-sm font-semibold text-white transition hover:border-[#88D21A] hover:text-[#A9E65A]"
+            >
+              Explore hardware <ArrowUpRight size={17} />
+            </Link>
+          </div>
         </div>
       </section>
-    </div>
+    </main>
   );
 }
