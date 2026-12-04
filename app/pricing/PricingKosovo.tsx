@@ -37,7 +37,7 @@ export default function PricingPage() {
 </div>
 
 <h1 className="mt-7 text-4xl font-semibold leading-[1.04] tracking-[-0.045em] sm:text-5xl md:text-6xl lg:text-7xl">
-  One platform.
+  <span className="text-[#111713]">One platform.</span>
   <span className="block text-slate-500">
     Pricing that scales with you.
   </span>
@@ -129,16 +129,16 @@ Choose the deployment model that best matches your operational requirements.
     </div>
 
     {/* ENTERPRISE */}
-    <div className="group rounded-[1.75rem] border border-slate-200 bg-white p-7 shadow-[0_8px_30px_rgba(15,23,42,0.035)] transition duration-300 hover:-translate-y-1 hover:border-[#b8df83] hover:shadow-[0_18px_45px_rgba(15,23,42,0.08)] sm:p-8">
-      <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
+    <div className="group rounded-[1.75rem] border border-[#202820] bg-[#111713] p-7 text-white shadow-[0_14px_40px_rgba(15,23,42,0.16)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_22px_55px_rgba(15,23,42,0.22)] sm:p-8">
+      <div className="text-xs font-semibold uppercase tracking-[0.25em] text-[#a8dc69]">
         Enterprise
       </div>
 
-      <h3 className="mt-4 text-2xl font-semibold">
+      <h3 className="mt-4 text-2xl font-semibold text-white">
         Restaurant Group Management
       </h3>
 
-      <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-6 text-slate-600">
+      <ul className="mt-7 space-y-3 border-t border-white/15 pt-6 text-sm leading-6 text-slate-300">
         <li>✓ HQ Control Center</li>
         <li>✓ Stock Transfers</li>
         <li>✓ Central Reporting</li>
@@ -258,38 +258,38 @@ Core platform capabilities are included with every subscription.
     key={locations}
     initial={{ opacity: 0, y: 12 }}
     animate={{ opacity: 1, y: 0 }}
-    className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_14px_45px_rgba(15,23,42,0.07)] sm:p-8"
+    className="rounded-3xl border border-[#202820] bg-[#111713] p-6 text-white shadow-[0_18px_50px_rgba(15,23,42,0.18)] sm:p-8"
   >
     {isEnterprise && (
-      <div className="mb-2 text-xs uppercase text-emerald-600">
+      <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#a8dc69]">
         Enterprise Volume Pricing Active
       </div>
     )}
 
-    <div className="text-xs uppercase tracking-widest text-slate-400">
+    <div className="text-xs font-semibold uppercase tracking-widest text-slate-400">
       Pricing Tier
     </div>
  
 
       <div className="mt-3 text-4xl font-semibold tracking-tight tabular-nums sm:text-5xl">
         €{price}
-        <span className="text-sm text-slate-400">
+        <span className="text-sm font-normal text-slate-400">
           {" "} / year / location
         </span>
       </div>
-      <div className="mt-2 text-sm text-emerald-600 font-medium">
+      <div className="mt-2 text-sm font-medium text-[#a8dc69]">
   Unlimited computers & users
 </div>
 
-      <div className="mt-6 text-3xl font-semibold tracking-tight tabular-nums">
+      <div className="mt-6 text-4xl font-semibold tracking-tight tabular-nums text-[#a8dc69]">
         €{total.toLocaleString()}
       </div>
 
-      <div className="text-sm text-slate-500">
+      <div className="text-sm text-slate-400">
         Total yearly cost (excl. VAT)
       </div>
 
-      <ul className="mt-6 space-y-2 text-sm text-slate-600">
+      <ul className="mt-6 space-y-2 text-sm text-slate-300">
   <li>✔ Web POS & Android POS</li>
   <li>✔ QR Ordering & Online Ordering</li>
   <li>✔ Inventory & Back Office</li>
@@ -306,12 +306,12 @@ Core platform capabilities are included with every subscription.
 
       <Link
   href="/request-demo"
-  className="mt-6 block w-full rounded-full bg-[#88d21a] py-3 text-center font-medium text-[#17210c] shadow-sm transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
+  className="mt-6 block w-full rounded-full bg-[#88d21a] py-3 text-center font-semibold text-[#111713] shadow-sm transition hover:bg-[#9be52c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 focus-visible:ring-offset-[#111713]"
 >
   Start Deployment
 </Link>
 
-<p className="mt-3 text-center text-xs text-slate-400">
+<p className="mt-3 text-center text-xs text-slate-500">
   VAT applies depending on region
 </p>
 
