@@ -36,7 +36,6 @@ const modules = [
   ["HQ", "HQ Management"],
   ["FISCAL", "HOXXES Fiscal Printer"],
   ["DIGITAL", "HOXXES Digital Fiscal"],
-  ["BRIDGE", "HOXXES Payment Bridge"],
 ];
 
 const pricingTiers = [
