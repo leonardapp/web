@@ -30,19 +30,18 @@ export default function PricingPage() {
       <section className="text-center px-4 sm:px-6 pt-24 sm:pt-28 lg:pt-32 pb-20">
         
         <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
-  Pricing for your region
+  HOXXES pricing
 </div>
 
 <h1 className="mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.05]">
-  One platform.
+  One platform for your restaurant.
   <span className="block text-slate-500">
-    Pricing that scales with you.
+    Built to grow with your business.
   </span>
 </h1>
 
 <p className="mt-4 text-sm sm:text-base text-slate-500 max-w-2xl mx-auto">
-  Transparent pricing for restaurants, retail businesses and
-  multi-location operations, with the full HOXXES platform included.
+  Clear, predictable pricing for restaurants of every size. Get the complete HOXXES platform in one annual subscription, with the tools to manage daily operations and scale across locations.
 </p>
 <div className="mt-12 flex flex-col justify-center gap-3 sm:flex-row">
   
@@ -50,7 +49,7 @@ export default function PricingPage() {
     href="#pricing-calculator"
     className="rounded-full border border-[#88d21a] px-6 py-3 text-center text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
   >
-    Calculate Pricing
+    Calculate your price
   </Link>
 </div>
 </section>
@@ -61,15 +60,15 @@ export default function PricingPage() {
   <div className="text-center">
 
     <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
-Deployment Types
+Solutions for hospitality
 </div>
 
 <h2 className="mt-4 text-3xl sm:text-4xl font-semibold">
-Pricing aligned with your operations.
+One platform. Every part of your operation.
 </h2>
 
 <p className="mt-5 text-slate-500 max-w-3xl mx-auto">
-Choose the deployment model that best matches your operational requirements.
+From a single restaurant to a growing group, HOXXES brings your ordering, service, kitchen and management operations together.
 </p>
 
   </div>
@@ -79,38 +78,38 @@ Choose the deployment model that best matches your operational requirements.
     {/* RESTAURANT */}
     <div className="p-8 rounded-3xl border border-slate-200 bg-white hover:border-emerald-300 hover:shadow-xl transition-all duration-300">
       <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
-        Restaurant
+        Single Restaurant
       </div>
 
       <h3 className="mt-4 text-2xl font-semibold">
-        Hospitality Operations
+        Complete Restaurant Management
       </h3>
 
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
-        <li>✓ POS</li>
-        <li>✓ QR Ordering</li>
-        <li>✓ Kitchen Display System</li>
-        <li>✓ Kiosk Support</li>
-        <li>✓ Delivery & Pickup</li>
+        <li>✓ Web POS & Android POS</li>
+        <li>✓ QR & Online Ordering</li>
+        <li>✓ Kitchen Display System (KDS) (KDS)</li>
+        <li>✓ Self-Service Kiosk</li>
+        <li>✓ Dine-in, Takeaway & Delivery</li>
       </ul>
     </div>
 
     {/* RETAIL */}
     <div className="p-8 rounded-3xl border border-slate-200 bg-white hover:shadow-xl transition">
       <div className="text-xs uppercase tracking-[0.25em] text-emerald-600">
-        Retail
+        Multi-Location
       </div>
 
       <h3 className="mt-4 text-2xl font-semibold">
-        Store Operations
+        Centralized Restaurant Operations
       </h3>
 
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
-        <li>✓ POS Infrastructure</li>
-        <li>✓ Inventory Management</li>
-        <li>✓ Workforce Management</li>
-        <li>✓ Fiscalization</li>
-        <li>✓ Analytics</li>
+        <li>✓ Web POS & Android POS Infrastructure</li>
+        <li>✓ Inventory & Stock Control</li>
+        <li>✓ Staff & User Management</li>
+        <li>✓ Fiscalization Tools</li>
+        <li>✓ Performance Reports & Analytics</li>
       </ul>
     </div>
 
@@ -121,14 +120,14 @@ Choose the deployment model that best matches your operational requirements.
       </div>
 
       <h3 className="mt-4 text-2xl font-semibold">
-        Multi-Location Infrastructure
+        Group Management & Control
       </h3>
 
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
-        <li>✓ HQ Control Center</li>
-        <li>✓ Stock Transfers</li>
-        <li>✓ Central Reporting</li>
-        <li>✓ User Permissions</li>
+        <li>✓ Centralized HQ Control Center</li>
+        <li>✓ Stock Transfers Between Locations</li>
+        <li>✓ Consolidated Reporting</li>
+        <li>✓ Role-Based User Permissions</li>
         <li>✓ Priority Technical Support</li>
       </ul>
     </div>
@@ -140,10 +139,10 @@ Choose the deployment model that best matches your operational requirements.
 
   <div className="text-center">
     <h2 className="text-2xl sm:text-3xl font-semibold">
-      Everything included from day one.  
+      Everything your restaurant needs, included.  
     </h2>
     <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-Core platform capabilities are included with every subscription.
+Every subscription includes access to the HOXXES platform and its core restaurant management modules — without separate module subscription fees.
 </p>
   </div>
 
@@ -196,16 +195,15 @@ Core platform capabilities are included with every subscription.
   {/* HEADER */}
 <div className="mb-12 text-center">
   <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
-    Pricing Calculator
+    Restaurant pricing calculator
   </div>
 
   <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">
-    Estimate your infrastructure licensing cost.
+    Calculate your annual HOXXES subscription.
   </h2>
 
   <p className="mx-auto mt-4 max-w-2xl text-slate-500">
-    Adjust the number of locations and instantly calculate your annual
-    licensing cost.
+    Select how many restaurant locations you operate to see your annual subscription price instantly. The per-location rate decreases as your business grows.
   </p>
 </div>
 
@@ -215,7 +213,7 @@ Core platform capabilities are included with every subscription.
   <div className="space-y-6">
     <div>
       <div className="text-sm text-slate-500">
-        Number of locations
+        Restaurant locations
       </div>
 
       <div className="mt-2 text-3xl font-semibold sm:text-4xl">
@@ -233,7 +231,7 @@ Core platform capabilities are included with every subscription.
     />
 
     <div className="text-xs text-slate-400">
-      Drag to simulate your annual pricing instantly
+      Move the slider to calculate your annual subscription
     </div>
   </div>
 
@@ -246,12 +244,12 @@ Core platform capabilities are included with every subscription.
   >
     {isEnterprise && (
       <div className="mb-2 text-xs uppercase text-emerald-600">
-        Enterprise Volume Pricing Active
+        Multi-location pricing applied
       </div>
     )}
 
     <div className="text-xs uppercase tracking-widest text-slate-400">
-      Pricing Tier
+      Your subscription rate
     </div>
  
 
@@ -262,7 +260,7 @@ Core platform capabilities are included with every subscription.
         </span>
       </div>
       <div className="mt-2 text-sm text-emerald-600 font-medium">
-  Unlimited computers & users
+  Unlimited devices and users
 </div>
 
       <div className="mt-4 text-2xl font-semibold">
@@ -270,20 +268,20 @@ Core platform capabilities are included with every subscription.
       </div>
 
       <div className="text-sm text-slate-500">
-        Total yearly cost (excl. VAT)
+        Total annual subscription (excluding VAT)
       </div>
 
       <ul className="mt-6 space-y-2 text-sm text-slate-600">
-  <li>✔ Web POS & Android POS</li>
-  <li>✔ QR Ordering & Online Ordering</li>
-  <li>✔ Inventory & Workforce Management</li>
-  <li>✔ Analytics & HQ Control Center</li>
-  <li>✔ 30-Day Free Trial</li>
+  <li>✔ Web POS & Android POS for your team</li>
+  <li>✔ QR ordering, online orders & order management</li>
+  <li>✔ Inventory, staff & operational management</li>
+  <li>✔ Reporting, analytics & HQ management</li>
+  <li>✔ 30-day free trial</li>
 
   {isEnterprise && (
     <>
       <li>✔ Priority Technical Support</li>
-      <li>✔ Multi-location scaling tools</li>
+      <li>✔ Tools to manage and grow multiple locations</li>
     </>
   )}
 </ul>
@@ -292,11 +290,11 @@ Core platform capabilities are included with every subscription.
   href="/request-demo"
   className="mt-6 block w-full rounded-full bg-[#88d21a] py-3 text-center font-medium text-[#17210c] shadow-sm transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
 >
-  Start Deployment
+  Get started with HOXXES
 </Link>
 
 <p className="mt-3 text-center text-xs text-slate-400">
-  VAT applies depending on region
+  Applicable VAT is calculated according to your region.
 </p>
 
 </motion.div>
@@ -326,7 +324,7 @@ Core platform capabilities are included with every subscription.
 
     <div className="relative border border-[#88d21a] rounded-2xl p-5">
   <span className="absolute -top-3 right-4 rounded-full bg-[#88d21a] px-3 py-1 text-xs font-semibold text-[#17210c]">
-    Best Price
+    Lowest rate
   </span>
 
   <div className="font-medium">10+ Locations</div>
@@ -340,26 +338,25 @@ Core platform capabilities are included with every subscription.
 
   <div className="text-center">
     <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
-      Included platform modules
+      One connected platform
     </div>
 
     <h2 className="mt-4 text-3xl font-semibold">
-      The modules you need are included.
+      All your restaurant modules. One subscription.
     </h2>
 
     <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-      The HOXXES modules shown below are included in your annual platform
-      license — no separate module subscription fees.
+      Manage front-of-house, kitchen operations and customer ordering with the HOXXES modules included in your annual subscription. No separate module subscription fees.
     </p>
   </div>
 
   <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12 max-w-5xl mx-auto">
 
   {[
-    "Kitchen Display System",
-    "Customer Display System",
+    "Kitchen Display System (KDS)",
+    "Order Display System (ODS)",
     "Self-Service Kiosk",
-    "Caller ID",
+    "Caller ID Integration",
   ].map((item) => (
     <div
       key={item}
@@ -386,16 +383,15 @@ Core platform capabilities are included with every subscription.
       <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
         <div className="mb-12 text-center">
           <div className="text-xs uppercase tracking-[0.35em] text-emerald-600">
-            Additional services
+            Optional services
           </div>
 
           <h2 className="mt-4 text-3xl font-semibold">
-            Extra support when you need it.
+            Additional expertise when you need it.
           </h2>
 
           <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-            The platform modules are included in your license. Only the
-            additional services below are charged separately.
+            Your HOXXES platform modules are included in the annual subscription. The following optional services are available separately.
           </p>
         </div>
 
@@ -404,11 +400,11 @@ Core platform capabilities are included with every subscription.
           {/* SUPPORT */}
           <div className="border rounded-3xl p-6 sm:p-8 bg-slate-50 text-center">
             <h3 className="text-lg font-semibold">
-              Additional Assistance
+              Support & Training
             </h3>
 
             <p className="text-sm text-slate-500 mt-2">
-              Optional 5 hours of monthly operational support and training.
+              Add up to 5 hours of dedicated monthly assistance for staff training, operational guidance and platform support.
             </p>
 
             <div className="mt-4 text-xl font-semibold">
@@ -428,26 +424,26 @@ Core platform capabilities are included with every subscription.
             
 
             <h3 className="mt-3 text-lg font-semibold">
-              Bank POS Integration
+              Bank Terminal Integration
             </h3>
 
             <p className="text-sm text-slate-500 mt-2">
-              Connect your bank POS terminal directly with the HOXXES platform.
+              Connect compatible bank payment terminals with your HOXXES POS workflow for a smoother checkout experience.
             </p>
 
             <div className="mt-4 text-sm font-semibold text-slate-800">
-              One-time implementation fee
+              One-time integration fee
             </div>
 
             <p className="mt-2 text-xs text-slate-400">
-              Pricing depends on the bank implementation model.
+              The implementation fee depends on the bank and the required integration.
             </p>
 
             <Link
   href="/contact-sales"
   className="mt-5 block w-full rounded-full bg-[#88d21a] py-2 text-center font-medium text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
 >
-  Request Setup
+  Request integration
 </Link>
           </div>
           
@@ -458,13 +454,12 @@ Core platform capabilities are included with every subscription.
 <section className="py-20 sm:py-28 text-center">
 
   <h2 className="text-3xl sm:text-4xl font-semibold">
-  Ready to scale with HOXXES?
+  Ready to bring your restaurant operations together?
 </h2>
 
 
 <p className="mt-4 text-slate-500 max-w-2xl mx-auto">
-  Deploy the infrastructure layer powering
-modern hospitality and retail operations.
+  Bring orders, payments, kitchen workflows and business insights together on one platform — built for modern restaurants and growing hospitality groups.
 </p>
 
  <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -474,7 +469,7 @@ modern hospitality and retail operations.
     href="/contact-sales"
     className="inline-flex w-auto items-center justify-center rounded-full border border-[#88d21a] px-5 py-2 text-sm font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
   >
-    Contact Sales
+    Talk to our team
   </Link>
 </div>
 
