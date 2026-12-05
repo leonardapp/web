@@ -72,20 +72,20 @@ export default function RequestDemoPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: "easeOut" }}
           >
-            <div className="mb-6 flex items-center gap-3">
-              <span className="h-px w-8 bg-[#88D21A]" />
-              <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
-                Request a personalised demo
-              </span>
-            </div>
+            <div className="mt-8 mb-6 flex items-center justify-center gap-3 lg:mt-0 lg:justify-start">
+  <span className="h-px w-8 bg-[#88D21A]" />
+  <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+    Request a personalised demo
+  </span>
+</div>
 
-            <h1 className="max-w-3xl text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
+            <h1 className="mx-auto max-w-3xl text-center text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:mx-0 lg:text-left lg:text-7xl">
               A clearer way
               <br />
               to run <span className="text-[#78B817]">gastronomy.</span>
             </h1>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-500 md:text-lg">
+            <p className="mx-auto mt-7 max-w-2xl text-center text-base leading-8 text-slate-500 md:text-lg lg:mx-0 lg:text-left">
               See how the HOXXES ecosystem connects your front of house,
               kitchen and management operations — in one platform focused
               exclusively on gastronomy.
@@ -96,13 +96,13 @@ export default function RequestDemoPage() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.12, ease: "easeOut" }}
-            className="border-l border-slate-200 pl-6 lg:mb-2"
+            className="border-t border-slate-200 pt-6 text-center lg:mb-2 lg:border-l lg:border-t-0 lg:pt-0 lg:pl-6 lg:text-left"
           >
             <p className="text-sm leading-7 text-slate-600">
               Tell us a little about your business. Our team will arrange a
               walkthrough around your operation, requirements and growth plans.
             </p>
-            <div className="mt-6 flex flex-wrap gap-x-8 gap-y-4">
+            <div className="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-4 lg:justify-start">
               <div>
                 <div className="text-2xl font-semibold tracking-tight">30 min</div>
                 <div className="mt-1 text-xs text-slate-500">Personalised walkthrough</div>
@@ -126,7 +126,7 @@ export default function RequestDemoPage() {
             transition={{ duration: 0.55, delay: 0.18 }}
             className="rounded-[28px] border border-slate-200/80 bg-white p-6 shadow-[0_18px_60px_rgba(15,23,42,0.045)] sm:p-9 lg:p-10"
           >
-            <div className="mb-8 flex items-start justify-between gap-4">
+            <div className="mb-8 flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:items-start sm:text-left">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#6DAA17]">
                   Let’s get started
@@ -235,7 +235,7 @@ export default function RequestDemoPage() {
                   className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#88D21A] px-7 py-3 text-sm font-semibold text-[#17210C] transition hover:bg-[#78BD16] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#88D21A]/25 disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {loading ? "Sending request..." : "Request your demo"}
-                  {!loading && <span aria-hidden="true" className="ml-3 text-lg">↗</span>}
+                  
                 </button>
               </div>
             </form>
@@ -245,14 +245,14 @@ export default function RequestDemoPage() {
             <div className="relative overflow-hidden rounded-[28px] bg-[#151A12] p-8 text-white sm:p-10">
               <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full border border-white/10" />
               <div className="absolute -right-7 -top-7 h-36 w-36 rounded-full border border-[#88D21A]/25" />
-              <div className="relative">
+              <div className="relative text-center sm:text-left">
                 <span className="inline-flex rounded-full border border-[#88D21A]/30 bg-[#88D21A]/10 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#A9E65A]">
                   Your demo, your operation
                 </span>
-                <h3 className="mt-7 max-w-sm text-3xl font-semibold leading-tight tracking-[-0.035em] sm:text-4xl">
+                <h3 className="mx-auto mt-7 max-w-sm text-center text-3xl font-semibold leading-tight tracking-[-0.035em] sm:text-4xl sm:text-left">
                   See how everything works together.
                 </h3>
-                <p className="mt-4 max-w-md text-sm leading-7 text-slate-300">
+                <p className="mx-auto mt-4 max-w-md text-center text-sm leading-7 text-slate-300 sm:mx-0 sm:text-left">
                   Explore the connected workflows that bring service, kitchen
                   operations and business management into one ecosystem.
                 </p>
@@ -274,7 +274,7 @@ export default function RequestDemoPage() {
               </div>
             </div>
 
-            <div className="rounded-[28px] border border-slate-200 bg-white p-8">
+            <div className="rounded-[28px] border border-slate-200 bg-white p-8 text-center sm:text-left">
               <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
                 Prefer a direct conversation?
               </p>
@@ -284,7 +284,7 @@ export default function RequestDemoPage() {
               <p className="mt-2 text-sm leading-6 text-slate-500">
                 Have a specific question or want to discuss your requirements first?
               </p>
-              <div className="mt-6 flex flex-wrap gap-3">
+              <div className="mt-6 flex flex-wrap justify-center gap-3 sm:justify-start">
                 <a
                   href="mailto:info@hoxxes.com"
                   className="inline-flex items-center rounded-full border border-slate-200 px-5 py-2.5 text-sm font-medium transition hover:border-[#88D21A] hover:bg-[#F6FBEF]"

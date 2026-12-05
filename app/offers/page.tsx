@@ -55,28 +55,28 @@ export default function OffersPage() {
       <section className="relative isolate overflow-hidden bg-[#071b08] text-white">
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-20 bg-gradient-to-br from-[#071b08] via-[#102c0b] to-[#28530d]"
+          className="absolute inset-0 -z-20 bg-gradient-to-br from-[#061406] via-[#102b0a] to-[#244b0c]"
         />
 
         <div
           aria-hidden="true"
-          className="absolute -right-24 -top-24 -z-10 h-64 w-64 rounded-full bg-[#88d21a]/20 blur-3xl sm:h-96 sm:w-96"
+          className="absolute -right-24 -top-24 -z-10 h-64 w-64 rounded-full bg-[#88d21a]/25 blur-3xl sm:h-96 sm:w-96"
         />
 
         <div className="mx-auto max-w-7xl px-4 pt-24 pb-14 sm:px-6 sm:pt-28 sm:pb-20 lg:px-8 lg:pt-32 lg:pb-28">
           <div className="mx-auto max-w-5xl text-center">
-            <div className="inline-flex max-w-full items-center justify-center rounded-full border border-[#88d21a]/40 bg-[#88d21a]/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#b5f45d] sm:px-5 sm:text-xs sm:tracking-[0.2em]">
+            <div className="inline-flex max-w-full items-center justify-center rounded-full border border-[#88d21a]/40 bg-[#88d21a]/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#c6f58a] shadow-[0_0_30px_rgba(136,210,26,0.08)] sm:px-5 sm:text-xs sm:tracking-[0.2em]">
               HOXXES Special Offer
             </div>
 
-            <h1 className="mt-6 text-4xl font-black leading-[1.05] tracking-tight sm:mt-8 sm:text-6xl lg:text-7xl">
+            <h1 className="mt-6 text-4xl font-black leading-[1.02] tracking-[-0.04em] sm:mt-8 sm:text-6xl lg:text-7xl">
               BUY A KIOSK.
               <span className="mt-2 block text-[#88d21a]">
                 GET MORE.
               </span>
             </h1>
 
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/75 sm:mt-6 sm:text-xl">
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:mt-6 sm:text-xl">
               Purchase a HOXXES self-service kiosk,
               get an Android Stick 8K FREE and enjoy
               an additional 10% online discount.
@@ -125,7 +125,7 @@ export default function OffersPage() {
               className="absolute inset-8 rounded-full bg-[#88d21a]/15 blur-3xl"
             />
 
-            <div className="relative overflow-hidden rounded-3xl border border-gray-100 bg-white p-4 shadow-xl sm:p-8 lg:p-10">
+            <div className="relative overflow-hidden rounded-[28px] border border-gray-100 bg-white p-4 shadow-[0_24px_70px_rgba(15,23,42,0.10)] sm:p-8 lg:p-10">
               <div className="mb-4 flex flex-wrap items-center justify-between gap-3 sm:mb-6">
                 <span className="rounded-full bg-[#88d21a]/15 px-3 py-2 text-[10px] font-bold uppercase tracking-wide text-[#477d0a] sm:px-4 sm:text-xs">
                   Self-Service Kiosk
@@ -169,7 +169,7 @@ export default function OffersPage() {
 
             <h2
               id="offer-details-heading"
-              className="mt-5 text-3xl font-black leading-tight tracking-tight text-gray-900 sm:mt-6 sm:text-5xl"
+              className="mt-5 text-3xl font-black leading-[1.08] tracking-[-0.035em] text-gray-900 sm:mt-6 sm:text-5xl"
             >
               Buy the kiosk.
               <span className="mt-2 block text-[#65a914]">
@@ -184,7 +184,7 @@ export default function OffersPage() {
             </p>
 
             {/* BENEFIT 1 */}
-            <div className="mt-7 flex items-start gap-3 rounded-2xl border border-gray-200 p-4 sm:gap-4 sm:p-6">
+            <div className="mt-7 flex items-start gap-3 rounded-2xl border border-gray-200/80 bg-white p-4 shadow-[0_8px_28px_rgba(15,23,42,0.045)] transition-shadow duration-300 hover:shadow-[0_14px_36px_rgba(15,23,42,0.08)] sm:gap-4 sm:p-6">
               <div
                 aria-hidden="true"
                 className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#88d21a]/15 text-2xl sm:h-14 sm:w-14"
@@ -210,7 +210,7 @@ export default function OffersPage() {
             </div>
 
             {/* BENEFIT 2 */}
-            <div className="mt-4 flex items-start gap-3 rounded-2xl border border-[#88d21a]/40 bg-[#88d21a]/5 p-4 sm:gap-4 sm:p-6">
+            <div className="mt-4 flex items-start gap-3 rounded-2xl border border-[#88d21a]/35 bg-gradient-to-br from-[#88d21a]/10 to-white p-4 shadow-[0_10px_32px_rgba(136,210,26,0.08)] transition-shadow duration-300 hover:shadow-[0_16px_40px_rgba(136,210,26,0.13)] sm:gap-4 sm:p-6">
               <div
                 aria-hidden="true"
                 className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#88d21a]/20 text-2xl font-black text-[#477d0a] sm:h-14 sm:w-14"
@@ -270,14 +270,14 @@ export default function OffersPage() {
       </section>
 
       {/* HOW IT WORKS */}
-      <section className="border-y border-gray-100 bg-gray-50">
+      <section className="border-y border-gray-100 bg-gradient-to-b from-gray-50 to-white">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#65a914] sm:text-sm sm:tracking-[0.2em]">
               Simple. Smart. Online.
             </p>
 
-            <h2 className="mt-4 text-3xl font-black tracking-tight text-gray-900 sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-black tracking-[-0.03em] text-gray-900 sm:text-4xl">
               Get your offer in 3 steps.
             </h2>
           </div>
@@ -286,7 +286,7 @@ export default function OffersPage() {
             {steps.map((step) => (
               <div
                 key={step.number}
-                className="rounded-3xl border border-gray-200 bg-white p-6 sm:p-7"
+                className="rounded-3xl border border-gray-200/80 bg-white p-6 shadow-[0_10px_32px_rgba(15,23,42,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#88d21a]/40 hover:shadow-[0_18px_42px_rgba(15,23,42,0.08)] sm:p-7"
               >
                 <span className="text-4xl font-black text-[#88d21a]">
                   {step.number}
@@ -312,7 +312,7 @@ export default function OffersPage() {
       </section>
 
       {/* FOOTER CTA */}
-      <section className="overflow-hidden bg-[#071b08] px-4 py-14 text-center text-white sm:px-6 sm:py-20">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#071b08] via-[#102b0a] to-[#244b0c] px-4 py-14 text-center text-white sm:px-6 sm:py-20">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-3xl font-black leading-tight tracking-tight sm:text-4xl lg:text-5xl">
             Ready to upgrade your business?

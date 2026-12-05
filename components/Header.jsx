@@ -17,6 +17,7 @@ const navLinks = [
   { href: "/hardware", label: "Hardware" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about-us", label: "About Us" },
+  { href: "/contact-sales", label: "Contact Sales" },
   { href: "/support", label: "Support" },
 ];
 
@@ -242,7 +243,7 @@ export default function Header() {
             {/* REQUEST DEMO */}
             <Link
               href="/request-demo"
-              className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-full bg-[#88d21a] px-3 py-2.5 text-xs font-semibold text-[#17210c] shadow-sm transition-all duration-200 hover:bg-[#76b915] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 sm:px-5 sm:text-sm"
+              className="hidden shrink-0 items-center justify-center whitespace-nowrap rounded-full bg-[#88d21a] px-3 py-2.5 text-xs font-semibold text-[#17210c] shadow-sm transition-all duration-200 hover:bg-[#76b915] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 sm:px-5 sm:text-sm lg:inline-flex"
             >
               Request Demo
             </Link>
@@ -452,7 +453,7 @@ export default function Header() {
               </div>
 
               {/* COMPACT MOBILE CART */}
-              <div className="flex items-center justify-end border-b border-slate-100 px-6 py-2">
+              <div className="flex items-center justify-between gap-3 border-b border-slate-100 px-6 py-2">
                 <Link
                   href="/cart"
                   onClick={closeMenu}
@@ -479,6 +480,14 @@ export default function Header() {
                     </span>
                   )}
                 </Link>
+
+                <Link
+                  href="/request-demo"
+                  onClick={closeMenu}
+                  className="inline-flex shrink-0 items-center justify-center rounded-full bg-[#88d21a] px-4 py-2.5 text-xs font-semibold text-[#17210c] shadow-sm transition hover:bg-[#76b915]"
+                >
+                  Request Demo
+                </Link>
               </div>
 
               {/* MOBILE NAVIGATION */}
@@ -496,7 +505,7 @@ export default function Header() {
         key={link.href}
         href={link.href}
         onClick={closeMenu}
-        className="grid w-fit grid-cols-[76px_18px] items-center gap-2 py-2 text-base font-medium text-slate-700 transition hover:text-[#6cab12]"
+        className="grid w-fit grid-cols-[max-content_18px] items-center gap-2 whitespace-nowrap py-2 text-base font-medium text-slate-700 transition hover:text-[#6cab12]"
       >
         <span>{link.label}</span>
 
@@ -520,7 +529,7 @@ export default function Header() {
 
 
                 {/* SECONDARY LINKS */}
-                <div className="mt-6 flex flex-col border-y border-slate-200">
+                <div className="mt-6 flex flex-col border-t border-slate-200">
 
                   {/* SUPPORT CENTER */}
                   <Link
@@ -577,15 +586,6 @@ export default function Header() {
 
               {/* MOBILE ACTIONS */}
               <div className="mt-auto border-t border-slate-200 px-6 pb-4 pt-4">
-
-                {/* REQUEST DEMO */}
-                <Link
-                  href="/request-demo"
-                  onClick={closeMenu}
-                  className="mb-4 flex w-full items-center justify-center rounded-full bg-[#88d21a] py-3 text-sm font-semibold text-[#17210c] shadow-sm transition hover:bg-[#76b915]"
-                >
-                  Request Demo
-                </Link>
 
                 {/* LOGIN OPTIONS */}
                 <div className="mb-3">

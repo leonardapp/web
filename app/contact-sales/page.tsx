@@ -48,19 +48,19 @@ export default function ContactSalesPage() {
           />
 
           <div className="relative mx-auto max-w-6xl">
-            <div className="max-w-4xl">
-              <div className="flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.28em] text-[#a7b39d]">
+            <div className="mx-auto max-w-4xl text-center sm:mx-0 sm:text-left">
+              <div className="flex items-center justify-center gap-3 text-center text-[11px] font-medium uppercase tracking-[0.28em] text-[#a7b39d] sm:justify-start sm:text-left">
                 <span className="h-px w-8 bg-[#88d21a]" />
                 Contact Sales
               </div>
 
-              <h1 className="mt-7 max-w-4xl text-4xl font-medium leading-[1.08] tracking-[-0.045em] sm:text-5xl md:text-6xl lg:text-7xl">
+              <h1 className="mx-auto mt-7 max-w-4xl text-center text-4xl font-medium leading-[1.08] tracking-[-0.045em] sm:mx-0 sm:text-left sm:text-5xl md:text-6xl lg:text-7xl">
                 Let’s build the right
                 <span className="block text-[#a7b39d]">HOXXES setup for you.</span>
               </h1>
 
-              <div className="mt-8 grid gap-8 border-t border-white/15 pt-7 sm:grid-cols-[1fr_auto] sm:items-end">
-                <p className="max-w-2xl text-base leading-8 text-white/65 sm:text-lg">
+              <div className="mt-8 grid justify-items-center gap-8 border-t border-white/15 pt-7 text-center sm:grid-cols-[1fr_auto] sm:items-end sm:justify-items-start sm:text-left">
+                <p className="mx-auto max-w-2xl text-center text-base leading-8 text-white/65 sm:mx-0 sm:text-left sm:text-lg">
                   Talk with our team about your restaurant operations, technology
                   requirements and plans for growth. We’ll help you identify the
                   right combination of HOXXES solutions.
@@ -68,7 +68,7 @@ export default function ContactSalesPage() {
 
                 <a
                   href="mailto:info@hoxxes.com"
-                  className="inline-flex w-fit items-center gap-3 border-b border-[#88d21a]/70 pb-2 text-sm font-medium text-white transition hover:border-[#88d21a] hover:text-[#c8e6a4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-4 focus-visible:ring-offset-[#171b17]"
+                  className="inline-flex w-fit items-center justify-center gap-3 border-b border-[#88d21a]/70 pb-2 text-center text-sm font-medium text-white transition hover:border-[#88d21a] hover:text-[#c8e6a4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-4 focus-visible:ring-offset-[#171b17]"
                 >
                   Contact our sales team
                   <span aria-hidden="true">↗</span>
@@ -81,16 +81,16 @@ export default function ContactSalesPage() {
         {/* CONSULTATION + CONTACT */}
         <section className="px-6 py-20 sm:py-28">
           <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
-            <div className="max-w-2xl">
+            <div className="mx-auto max-w-2xl text-center md:mx-0 md:text-left">
               <div className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#71806a]">
                 Start a conversation
               </div>
-              <h2 className="mt-5 text-3xl font-medium leading-tight tracking-[-0.035em] sm:text-4xl">
+              <h2 className="mt-5 text-center text-3xl font-medium leading-tight tracking-[-0.035em] sm:text-4xl lg:text-left">
                 One conversation.
                 <br />
                 A clearer path forward.
               </h2>
-              <p className="mt-6 text-base leading-8 text-[#687067]">
+              <p className="mx-auto mt-6 max-w-2xl text-center text-base leading-8 text-[#687067] lg:mx-0 lg:text-left">
                 Whether you are opening a new restaurant, upgrading an existing
                 operation or coordinating several locations, our team can help
                 you plan your next step with HOXXES.
@@ -112,19 +112,19 @@ export default function ContactSalesPage() {
               </div>
             </div>
 
-            <div className="border-t border-[#d9ded5] lg:border-l lg:border-t-0 lg:pl-12">
-              <div className="grid gap-8 py-8 lg:py-2">
+            <div className="border-t border-[#d9ded5] text-center lg:border-l lg:border-t-0 lg:pl-12 lg:text-left">
+              <div className="grid justify-items-center gap-8 py-8 lg:justify-items-start lg:py-2">
                 <div>
-                  <div className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#879181]">
+                  <div className="text-center text-[10px] font-semibold uppercase tracking-[0.24em] text-[#879181] lg:text-left">
                     Email
                   </div>
                   <a
                     href="mailto:info@hoxxes.com"
-                    className="mt-3 inline-block text-xl font-medium tracking-tight text-[#20251f] transition hover:text-[#668d2b]"
+                    className="mt-3 inline-block text-center text-xl font-medium tracking-tight text-[#20251f] transition hover:text-[#668d2b] lg:text-left"
                   >
                     info@hoxxes.com
                   </a>
-                  <p className="mt-2 text-sm leading-6 text-[#778075]">
+                  <p className="mx-auto mt-2 max-w-sm text-center text-sm leading-6 text-[#778075] lg:mx-0 lg:text-left">
                     For sales enquiries and business discussions.
                   </p>
                 </div>
@@ -154,7 +154,7 @@ export default function ContactSalesPage() {
                   </div>
                   <Link
                     href="/request-demo"
-                    className="mt-3 inline-flex items-center gap-2 text-base font-medium text-[#20251f] transition hover:text-[#668d2b]"
+                    className="mt-3 inline-flex items-center justify-center gap-2 text-center text-base font-medium text-[#20251f] transition hover:text-[#668d2b] lg:justify-start lg:text-left"
                   >
                     Arrange a HOXXES demo
                     <span aria-hidden="true">↗</span>
@@ -171,12 +171,12 @@ export default function ContactSalesPage() {
         {/* SALES TOPICS */}
         <section className="border-y border-[#e1e5de] bg-white px-6 py-20 sm:py-24">
           <div className="mx-auto max-w-6xl">
-            <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
+            <div className="grid gap-8 text-center md:grid-cols-[0.8fr_1.2fr] md:gap-16 md:text-left">
               <div>
                 <div className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#71806a]">
                   What we can discuss
                 </div>
-                <h2 className="mt-5 max-w-sm text-3xl font-medium leading-tight tracking-[-0.035em] sm:text-4xl">
+                <h2 className="mx-auto mt-5 max-w-sm text-center text-3xl font-medium leading-tight tracking-[-0.035em] sm:text-4xl md:mx-0 md:text-left">
                   Technology aligned with your operation.
                 </h2>
               </div>
@@ -185,17 +185,17 @@ export default function ContactSalesPage() {
                 {salesSolutions.map((item, index) => (
                   <article
                     key={item.number}
-                    className={`border-t border-[#e1e5de] py-7 sm:px-6 ${
+                    className={`border-t border-[#e1e5de] py-7 text-center sm:px-6 sm:text-left ${
                       index % 2 === 0 ? "sm:pl-0" : "sm:border-l"
                     }`}
                   >
-                    <div className="text-xs font-medium tabular-nums text-[#91a087]">
+                    <div className="text-center text-xs font-medium tabular-nums text-[#91a087] sm:text-left">
                       {item.number}
                     </div>
-                    <h3 className="mt-4 text-lg font-semibold tracking-tight">
+                    <h3 className="mt-4 text-center text-lg font-semibold tracking-tight sm:text-left">
                       {item.title}
                     </h3>
-                    <p className="mt-3 max-w-sm text-sm leading-7 text-[#737c70]">
+                    <p className="mx-auto mt-3 max-w-sm text-center text-sm leading-7 text-[#737c70] sm:mx-0 sm:text-left">
                       {item.description}
                     </p>
                   </article>
@@ -207,15 +207,15 @@ export default function ContactSalesPage() {
 
         {/* CLOSING CTA */}
         <section className="px-6 py-20 sm:py-28">
-          <div className="mx-auto flex max-w-6xl flex-col gap-8 border-b border-[#d9ded5] pb-12 sm:pb-16 md:flex-row md:items-end md:justify-between">
+          <div className="mx-auto flex max-w-6xl flex-col items-center gap-8 border-b border-[#d9ded5] pb-12 text-center sm:pb-16 md:flex-row md:items-end md:justify-between md:text-left">
             <div className="max-w-2xl">
               <div className="text-[11px] font-semibold uppercase tracking-[0.25em] text-[#71806a]">
                 Your next step
               </div>
-              <h2 className="mt-5 text-3xl font-medium leading-tight tracking-[-0.04em] sm:text-4xl md:text-5xl">
+              <h2 className="mt-5 text-center text-3xl font-medium leading-tight tracking-[-0.04em] sm:text-4xl md:text-left md:text-5xl">
                 Ready to move your restaurant forward?
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-8 text-[#687067]">
+              <p className="mx-auto mt-5 max-w-xl text-center text-base leading-8 text-[#687067] md:mx-0 md:text-left">
                 Tell us about your business and what you want to achieve. Let’s
                 explore how HOXXES can fit into your operation.
               </p>
@@ -223,7 +223,7 @@ export default function ContactSalesPage() {
 
             <Link
               href="/request-demo"
-              className="inline-flex w-fit shrink-0 items-center gap-4 border-b border-[#88d21a] pb-3 text-sm font-semibold text-[#20251f] transition hover:gap-6 hover:text-[#668d2b] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-4"
+              className="inline-flex w-fit shrink-0 items-center justify-center gap-4 border-b border-[#88d21a] pb-3 text-center text-sm font-semibold text-[#20251f] transition hover:gap-6 hover:text-[#668d2b] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-4"
             >
               Request a consultation
               <span aria-hidden="true">↗</span>

@@ -69,27 +69,27 @@ export default function DownloadCenter() {
       </div>
 
       {/* Intro */}
-      <section className="mx-auto max-w-7xl px-6 pb-14 pt-16 md:pb-20 md:pt-24">
+      <section className="mx-auto max-w-7xl px-5 pb-14 pt-16 text-center md:px-6 md:pb-20 md:pt-24 md:text-left">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.65fr] lg:items-end">
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: "easeOut" }}
           >
-            <div className="mb-6 flex items-center gap-3">
-              <span className="h-px w-8 bg-[#88D21A]" />
-              <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
-                HOXXES Download Center
-              </span>
-            </div>
+           <div className="mb-6 mt-6 flex items-center justify-center gap-3 md:mt-0 md:justify-start">
+  <span className="h-px w-8 bg-[#88D21A]" />
+  <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+    HOXXES Download Center
+  </span>
+</div>
 
-            <h1 className="max-w-4xl text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
+            <h1 className="mx-auto max-w-4xl text-4xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-7xl md:mx-0">
               The right app
               <br />
               for every <span className="text-[#78B817]">device.</span>
             </h1>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-500 md:text-lg">
+            <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-slate-500 md:mx-0 md:text-lg">
               Access HOXXES applications for Windows, Android and Apple devices.
               Choose your platform below to continue.
             </p>
@@ -99,12 +99,12 @@ export default function DownloadCenter() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.12, ease: "easeOut" }}
-            className="border-l border-slate-200 pl-6 lg:mb-2"
+            className="border-t border-slate-200 pt-6 text-center sm:border-l sm:border-t-0 sm:pt-0 sm:pl-6 sm:text-left lg:mb-2"
           >
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
               Detected device
             </p>
-            <div className="mt-4 flex items-center gap-4">
+            <div className="mt-4 flex items-center justify-center gap-4 sm:justify-start">
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EAF4DC] text-[#5D9215]">
                 {os === "Windows" && <FaWindows size={23} />}
                 {os === "Android" && <FaAndroid size={23} />}
@@ -130,8 +130,8 @@ export default function DownloadCenter() {
       </section>
 
       {/* Platform options */}
-      <section className="mx-auto max-w-7xl px-6 pb-20">
-        <div className="mb-8 flex flex-col justify-between gap-3 border-b border-slate-200 pb-6 sm:flex-row sm:items-end">
+      <section className="mx-auto max-w-7xl px-5 pb-20 md:px-6">
+        <div className="mb-8 flex flex-col items-center justify-between gap-3 border-b border-slate-200 pb-6 text-center sm:flex-row sm:items-end sm:text-left">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#6DAA17]">
               Available platforms
@@ -152,7 +152,7 @@ export default function DownloadCenter() {
 
             const content = (
               <>
-                <div className="flex items-start justify-between">
+                <div className="flex w-full items-start justify-between">
                   <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#F0F7E7] text-[#5D9215]">
                     <Icon size={27} />
                   </div>
@@ -161,7 +161,7 @@ export default function DownloadCenter() {
                   </span>
                 </div>
 
-                <div className="mt-9">
+                <div className="mt-9 w-full">
                   <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#6DAA17]">
                     {item.subtitle}
                   </p>
@@ -173,7 +173,7 @@ export default function DownloadCenter() {
                   </p>
                 </div>
 
-                <div className="mt-8 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-semibold">
+                <div className="mt-8 flex w-full items-center justify-between border-t border-slate-100 pt-5 text-sm font-semibold">
                   <span>{item.action}</span>
                   <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 transition group-hover:border-[#88D21A] group-hover:bg-[#88D21A]">
                     <ArrowUpRight size={17} />
@@ -183,7 +183,7 @@ export default function DownloadCenter() {
             );
 
             const className =
-              "group flex h-full min-h-[340px] flex-col rounded-[26px] border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#B7D994] hover:shadow-[0_18px_45px_rgba(15,23,42,0.07)] sm:p-8";
+              "group flex h-full min-h-[340px] flex-col items-center rounded-[26px] border border-slate-200 bg-white p-7 text-center transition duration-300 hover:-translate-y-1 hover:border-[#B7D994] hover:shadow-[0_18px_45px_rgba(15,23,42,0.07)] sm:items-start sm:p-8 sm:text-left";
 
             return (
               <motion.article
@@ -210,9 +210,9 @@ export default function DownloadCenter() {
       </section>
 
       {/* Closing section */}
-      <section className="mx-auto max-w-7xl px-6 pb-24">
-        <div className="grid overflow-hidden rounded-[28px] bg-[#151A12] text-white md:grid-cols-[1fr_auto] md:items-center">
-          <div className="p-8 sm:p-10 lg:p-14">
+      <section className="mx-auto max-w-7xl px-5 pb-24 md:px-6">
+        <div className="grid overflow-hidden rounded-[28px] bg-[#151A12] text-center text-white md:grid-cols-[1fr_auto] md:items-center md:text-left">
+          <div className="flex flex-col items-center p-8 sm:p-10 lg:items-start lg:p-14">
             <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#88D21A]/15 text-[#A9E65A]">
               <MonitorDown size={21} strokeWidth={1.7} />
             </div>
@@ -228,16 +228,16 @@ export default function DownloadCenter() {
             </p>
           </div>
 
-          <div className="flex flex-col gap-4 border-t border-white/10 p-8 md:min-w-[260px] md:border-l md:border-t-0 sm:p-10">
+          <div className="flex flex-col items-center gap-4 border-t border-white/10 p-8 md:min-w-[260px] md:items-stretch md:border-l md:border-t-0 sm:p-10">
             <Link
               href="/software"
-              className="inline-flex items-center justify-between gap-5 border-b border-[#88D21A] pb-3 text-sm font-semibold text-white transition hover:text-[#A9E65A]"
+              className="inline-flex w-full items-center justify-between gap-5 border-b border-[#88D21A] pb-3 text-sm font-semibold text-white transition hover:text-[#A9E65A]"
             >
               Explore software <ArrowUpRight size={17} />
             </Link>
             <Link
               href="/hardware"
-              className="inline-flex items-center justify-between gap-5 border-b border-white/20 pb-3 text-sm font-semibold text-white transition hover:border-[#88D21A] hover:text-[#A9E65A]"
+              className="inline-flex w-full items-center justify-between gap-5 border-b border-white/20 pb-3 text-sm font-semibold text-white transition hover:border-[#88D21A] hover:text-[#A9E65A]"
             >
               Explore hardware <ArrowUpRight size={17} />
             </Link>

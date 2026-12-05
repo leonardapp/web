@@ -184,8 +184,8 @@ export default function HoxxesAIWidget() {
               md:right-6
               z-[9999]
               flex
-              h-12
-              w-12
+              h-14
+              w-14
               items-center
               justify-center
               rounded-full
@@ -207,8 +207,8 @@ export default function HoxxesAIWidget() {
           >
             {/* ORIGINAL CHAT ICON */}
             <MessageCircle
-              className="h-11 w-11"
-              strokeWidth={2}
+              className="h-12 w-12 text-black"
+              strokeWidth={1.4}
               aria-hidden="true"
             />
 

@@ -41,7 +41,6 @@ export default function InternationalPricing() {
           className="mt-9 inline-flex items-center justify-center rounded-full bg-[#88d21a] px-7 py-3 text-sm font-semibold text-[#17210c] shadow-sm transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
         >
           Contact Sales Team
-          <span aria-hidden="true" className="ml-2">↗</span>
         </Link>
 
         <p className="mt-5 text-xs text-slate-400">

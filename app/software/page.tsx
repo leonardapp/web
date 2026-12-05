@@ -661,77 +661,53 @@ export default function SoftwarePage() {
         @media (prefers-reduced-motion: reduce) { .hoxxes-float, .hoxxes-float-delay, .hoxxes-reveal { animation: none !important; } }
       `}</style>
 
-      <section className="relative isolate overflow-hidden px-5 pb-14 pt-20 sm:px-6 sm:pb-20 sm:pt-24 lg:pb-24 lg:pt-28">
-        <div className="pointer-events-none absolute left-1/2 top-24 h-72 w-72 -translate-x-1/2 rounded-full bg-[#88d21a]/10 blur-3xl sm:h-[30rem] sm:w-[30rem]" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-7 lg:grid-cols-[0.9fr_1.1fr] lg:gap-x-10 lg:gap-y-0">
-          {/* Intro stays first on every screen. */}
-          <div className="hoxxes-reveal relative z-10 mx-auto max-w-2xl text-center lg:col-start-1 lg:row-start-1 lg:mx-0 lg:text-left">
-            <div className="text-xs uppercase tracking-[0.35em] text-slate-400">
-        Restaurant · Retail · Enterprise
-      </div>
-            
-<h1 className="mt-5 text-[2.15rem] font-semibold leading-[1.08] tracking-[-0.045em] sm:mt-6 sm:text-5xl sm:leading-[1.03] md:text-6xl xl:text-[4.5rem]">
-  <span className="block">Your whole business.</span>
-  <span className="mt-1 block text-slate-400 sm:mt-2">
-    One connected system.
-  </span>
-</h1>
+      <section className="relative isolate flex min-h-[680px] items-center overflow-hidden bg-[#11140e] px-5 py-24 text-white sm:min-h-[740px] sm:px-6 lg:min-h-[780px] lg:py-28">
+        {/* Full-screen hero background */}
+        <div className="absolute inset-0 -z-10">
+          <img
+            src="https://hoxxes.app/images/hoxxes-hero-ecosystem.png"
+            alt=""
+            aria-hidden="true"
+            className="h-full w-full object-cover object-center"
+            width={1728}
+            height={972}
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
+          />
+          <div className="absolute inset-0 bg-black/45" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/20" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#11140e]/65 via-transparent to-black/20" />
+        </div>
 
-            <p className="mx-auto mt-5 max-w-lg text-sm leading-6 text-slate-600 sm:text-base sm:leading-7 lg:mx-0">
-              Connect ordering, sales, kitchen operations and business insights in one platform — giving your team the tools to work smarter and helping you stay in control.
-            </p>
-          </div>
-
-          
-
-{/* HOXXES Ecosystem Hero Visual */}
-<div className="hoxxes-reveal relative mx-auto flex min-h-[340px] w-full max-w-2xl items-center justify-center [animation-delay:120ms] sm:min-h-[460px] lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:min-h-[500px]">
-
-  {/* Soft green ambient glow */}
-  <div className="pointer-events-none absolute inset-x-0 top-8 bottom-4 rounded-full bg-[#88d21a]/15 blur-3xl" />
-
-  {/* Subtle decorative frame */}
-  <div className="pointer-events-none absolute left-[10%] top-[14%] h-[65%] w-[82%] rotate-[-4deg] rounded-[3rem] border border-[#88d21a]/15" />
-
-  {/* Hero image */}
-  <div className="relative z-[1] w-full overflow-hidden rounded-[1.5rem] lg:left-[-3%] lg:top-[-12px] lg:w-[110%]">
-  <img
-    src="https://hoxxes.app/images/hoxxes-hero-ecosystem.png"
-    alt="HOXXES Restaurant Technology Ecosystem"
-    className="block h-auto w-full rounded-[1.5rem] object-contain mix-blend-multiply"
-    width={1728}
-    height={972}
-    loading="eager"
-    decoding="async"
-    fetchPriority="high"
-  />
-</div>
-
-
-</div>
-
-
-          {/* Mobile places these actions below the visual; desktop keeps them below the intro. */}
-          <div className="hoxxes-reveal relative z-10 mx-auto w-full max-w-xl text-center [animation-delay:220ms] lg:col-start-1 lg:row-start-2 lg:mx-0 lg:text-left">
-            <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row sm:items-center lg:justify-start">
-              
-              
-<a
-  href="https://hoxxes.com/download"
-  rel="noopener noreferrer"
-  className="inline-flex min-h-11 w-full items-center justify-center rounded-full border border-[#88d21a] px-6 py-3.5 text-sm font-medium text-[#26351a] transition-all duration-200 hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 sm:w-auto"
->
-  Download Apps
-</a>
-
+        <div className="relative mx-auto w-full max-w-7xl">
+          <div className="hoxxes-reveal max-w-3xl text-center lg:text-left">
+            <div className="text-xs uppercase tracking-[0.35em] text-white/75">
+              Restaurant · Retail · Enterprise
             </div>
 
-          </div>
+            <h1 className="mt-5 text-[2.15rem] font-semibold leading-[1.08] tracking-[-0.045em] sm:mt-6 sm:text-5xl sm:leading-[1.03] md:text-6xl xl:text-[4.5rem]">
+              <span className="block">Your whole business.</span>
+              <span className="mt-1 block text-white/70 sm:mt-2">
+                One connected system.
+              </span>
+            </h1>
 
+            <p className="mx-auto mt-5 max-w-lg text-sm leading-6 text-white/85 sm:text-base sm:leading-7 lg:mx-0">
+              Connect ordering, sales, kitchen operations and business insights in one platform — giving your team the tools to work smarter and helping you stay in control.
+            </p>
+
+            <div className="mt-8 flex justify-center lg:justify-start">
+              <a
+                href="#software-modules"
+                className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-7 font-semibold text-[#17210c] transition hover:bg-[#9be62c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+              >
+                Explore Software <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
         </div>
-         
-     {/* END OF HERO SECTION */}
-</section>
+      </section>
 
 {/* HOXXES SOFTWARE ECOSYSTEM — ONE UNIFIED SECTION */}
       <section
@@ -838,32 +814,51 @@ export default function SoftwarePage() {
       <IndustriesSection />
 
 
-      {/* FINAL CTA */}
-      <section className="px-5 py-16 sm:px-6 sm:py-24 lg:py-28">
-        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] border border-[#88d21a]/20 bg-gradient-to-br from-white via-[#f7fceb] to-white px-6 py-12 text-center shadow-[0_16px_48px_rgba(15,23,42,.055)] sm:px-10 sm:py-16 lg:py-20">
-          <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-24 h-64 w-64 rounded-full bg-[#88d21a]/10 blur-3xl" />
-          <div className="relative mx-auto max-w-3xl">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#5d9510] sm:text-xs">
-              Let’s build your setup
-            </p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-              Ready to modernize your operations?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
-              Let’s find the right HOXXES setup for your business.
-            </p>
-            <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
-              <Button href="/hardware" variant="primary" className="px-6 py-3.5">
-                Shop Hardware 
-              </Button>
-              
-              <Button href="/pricing" variant="outline" className="px-6 py-3.5">
-                Pricing 
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
+      
+{/* FINAL CTA */}
+<section className="px-5 py-16 sm:px-6 sm:py-24 lg:py-28">
+  <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[1.75rem] border border-[#252b22] bg-[#111510] text-center text-white shadow-[0_18px_55px_rgba(15,23,42,.10)]">
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute -right-16 -top-24 h-64 w-64 rounded-full bg-[#88d21a]/10 blur-3xl"
+    />
+
+    <div className="relative mx-auto max-w-3xl px-6 pb-9 pt-10 sm:px-10 sm:pb-11 sm:pt-12 lg:px-14">
+      <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#a4df48] sm:text-xs">
+        Let’s build your setup
+      </p>
+
+      <h2 className="mt-4 text-2xl font-semibold leading-tight tracking-tight text-white sm:text-3xl lg:text-4xl">
+        Ready to modernize your operations?
+      </h2>
+
+      <p className="mx-auto mt-4 max-w-xl text-sm leading-6 text-white/75 sm:text-base sm:leading-7">
+        Let’s find the right HOXXES setup for your business.
+      </p>
+    </div>
+
+    <div className="relative border-t border-white/10 px-6 py-7 sm:px-10 sm:py-8 lg:px-14">
+      <div className="mx-auto flex max-w-xl flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
+        <Button
+          href="/hardware"
+          variant="primary"
+          className="min-h-12 flex-1 px-6 py-3.5"
+        >
+          Shop Hardware
+        </Button>
+
+        <Button
+          href="/pricing"
+          variant="outline"
+          className="min-h-12 flex-1 border-white/20 px-6 py-3.5 text-white hover:bg-white/10 hover:text-white"
+        >
+          Pricing
+        </Button>
+      </div>
+    </div>
+  </div>
+</section>
+
     </main>
   );
 }

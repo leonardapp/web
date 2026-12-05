@@ -175,24 +175,24 @@ export default function HardwarePage() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            className="max-w-3xl"
+            className="mx-auto max-w-3xl text-center lg:mx-0 lg:text-left"
           >
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/20 px-4 py-2 text-[10px] font-semibold tracking-[0.22em] text-white/80 backdrop-blur">
+            <div className="mx-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-black/20 px-4 py-2 text-[10px] font-semibold tracking-[0.22em] text-white/80 backdrop-blur lg:mx-0">
               <span className="h-2 w-2 rounded-full bg-[#88d21a]" />
               HOXXES HARDWARE COLLECTION
             </div>
 
-            <h1 className="mt-7 text-5xl font-semibold leading-[1.03] tracking-[-0.055em] sm:text-6xl md:text-7xl">
+            <h1 className="mt-7 text-center text-5xl font-semibold leading-[1.03] tracking-[-0.055em] sm:text-6xl md:text-7xl lg:text-left">
               The hardware
               <span className="block text-[#88d21a]">behind better service.</span>
             </h1>
 
-            <p className="mt-7 max-w-2xl text-base leading-8 text-white/75 sm:text-lg">
+            <p className="mx-auto mt-7 max-w-2xl text-center text-base leading-8 text-white/75 sm:text-lg lg:mx-0 lg:text-left">
               Discover POS terminals, self-service kiosks and display technology
               designed to support your restaurant and retail operations.
             </p>
 
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
               <a
                 href="#products"
                 className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-7 font-semibold text-[#17210c] transition hover:bg-[#9be62c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
@@ -202,7 +202,7 @@ export default function HardwarePage() {
               
             </div>
 
-            <div className="mt-8 flex w-full items-center justify-between gap-1 whitespace-nowrap text-[9px] font-semibold tracking-[0.08em] text-white/65 min-[375px]:text-[10px] min-[375px]:tracking-[0.1em] sm:mt-12 sm:justify-start sm:gap-x-7 sm:text-xs sm:tracking-[0.2em]">
+            <div className="mx-auto mt-8 flex w-full items-center justify-center gap-1 whitespace-nowrap text-[9px] font-semibold tracking-[0.08em] text-white/65 min-[375px]:text-[10px] min-[375px]:tracking-[0.1em] sm:mt-12 sm:gap-x-7 sm:text-xs sm:tracking-[0.2em] lg:mx-0 lg:justify-start">
   <span>POS SYSTEMS</span>
   <span className="text-[#88d21a]">/</span>
   <span>SELF-SERVICE</span>
@@ -221,11 +221,11 @@ export default function HardwarePage() {
             ["Integrated ecosystem", "Explore devices designed to work with HOXXES solutions."],
             ["Sales assistance", "Talk to our team about configuration and availability."],
           ].map(([title, text]) => (
-            <div key={title} className="flex gap-3">
+            <div key={title} className="flex flex-col items-center gap-3 text-center sm:flex-row sm:items-start sm:text-left">
               <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#88d21a]/15 text-sm font-bold text-[#527f0e]">
                 ✓
               </span>
-              <div>
+              <div className="text-center sm:text-left">
                 <h2 className="text-sm font-semibold">{title}</h2>
                 <p className="mt-1 text-xs leading-6 text-black/50">{text}</p>
               </div>
@@ -242,17 +242,17 @@ export default function HardwarePage() {
               <p className="text-xs font-bold tracking-[0.2em] text-[#5e9210]">
                 HARDWARE STORE
               </p>
-              <h2 className="mt-4 text-4xl font-semibold tracking-[-0.05em] sm:text-5xl">
+              <h2 className="mt-4 text-center text-4xl font-semibold tracking-[-0.05em] sm:text-5xl lg:text-left">
                 Find your setup.
               </h2>
-              <p className="mt-4 max-w-2xl text-sm leading-7 text-black/55 sm:text-base">
+              <p className="mx-auto mt-4 max-w-2xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
                 Explore our hardware collection, compare available options and
                 choose the devices that fit your business.
               </p>
             </div>
 
-            <div className="w-full lg:max-w-xs">
-              <label htmlFor="hardware-search" className="mb-2 block text-xs font-semibold text-black/60 text-left sm:text-sm">
+            <div className="mx-auto w-full max-w-xl lg:mx-0 lg:max-w-xs">
+              <label htmlFor="hardware-search" className="mb-2 block text-center text-xs font-semibold text-black/60 sm:text-sm lg:text-left">
                 Search products
               </label>
               <div className="relative">
@@ -429,18 +429,18 @@ export default function HardwarePage() {
       {/* HOW TO CHOOSE */}
       <section className="bg-[#f5f7f1] px-6 py-20 sm:px-10 sm:py-24 lg:px-12">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-          <div>
+          <div className="text-center lg:text-left">
             <p className="text-xs font-bold tracking-[0.2em] text-[#5e9210]">NEED A HAND?</p>
-            <h2 className="mt-4 text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-5xl">
+            <h2 className="mt-4 text-center text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-5xl lg:text-left">
               Not sure which hardware is right for you?
             </h2>
-            <p className="mt-5 max-w-xl text-sm leading-7 text-black/55 sm:text-base">
+            <p className="mx-auto mt-5 max-w-xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
               Tell us about your location, order volume and workflow. Our team can
               help you evaluate the appropriate hardware setup.
             </p>
             <Link
               href="/contact-sales"
-              className="mt-8 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-6 font-semibold text-[#17210c] transition hover:bg-[#9be62c]"
+              className="mx-auto mt-8 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-6 font-semibold text-[#17210c] transition hover:bg-[#9be62c] lg:mx-0"
             >
               Talk to Sales 
             </Link>

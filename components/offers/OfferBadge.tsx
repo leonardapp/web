@@ -1,11 +1,10 @@
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 
-// Oferta përfundon më 8 nëntor 2026, ora 23:59:59 në Kosovë (UTC+1)
+// Oferta përfundon më 31 dhjetor 2026, ora 23:59:59 në Kosovë (UTC+1)
 const OFFER_DEADLINE = "2027-01-01T00:00:00+01:00";
 
 const SHOW_DURATION = 8000;
@@ -132,7 +131,7 @@ export default function OfferBadge() {
           <Link
             href="/offers"
             aria-label="View special offers"
-            className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-emerald-500/50"
+            className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-orange-500/50"
           >
             {/* Subtle pulse */}
             <motion.div
@@ -154,15 +153,15 @@ export default function OfferBadge() {
                   sm:w-44
                   rounded-2xl
                   border
-                  border-amber-300/40
+                  border-orange-200/50
                   bg-gradient-to-br
-                  from-amber-400
+                  from-orange-400
                   via-orange-500
-                  to-red-500
+                  to-orange-600
                   p-3
                   sm:p-4
                   text-white
-                  shadow-[0_15px_40px_rgba(249,115,22,.35)]
+                  shadow-[0_12px_32px_rgba(249,115,22,.22)]
                   transition-all
                   duration-300
                   group-hover:-translate-y-1
@@ -193,7 +192,7 @@ export default function OfferBadge() {
                     font-bold
                     uppercase
                     tracking-wider
-                    text-red-600
+                    text-orange-600
                     shadow
                   "
                 >
