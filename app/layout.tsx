@@ -1,3 +1,4 @@
+
 import "./globals.css";
 
 import Footer from "@/components/Footer";
@@ -11,41 +12,82 @@ import hoxxesSchema from "@/lib/schema";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 
+const siteTitle =
+  "HOXXES | Food & Beverage Business Operating System";
+
+const siteDescription =
+  "HOXXES is an all-in-one food and beverage business management platform. Manage restaurants, cafés, coffee shops, fast food, pizzerias, bakeries and pastry shops with POS, QR ordering, KDS, self-service kiosks, online ordering and integrated business management tools.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://hoxxes.com"),
+
+  title: {
+    default: siteTitle,
+    template: "%s | HOXXES",
+  },
+
+  description: siteDescription,
+
+  applicationName: "HOXXES",
+
+  keywords: [
+    "HOXXES",
+    "Food and Beverage Management System",
+    "Restaurant Management Software",
+    "Restaurant POS Software",
+    "Cafe POS System",
+    "Coffee Shop POS",
+    "Fast Food POS System",
+    "Pizzeria Management Software",
+    "Bakery POS System",
+    "Pastry Shop POS",
+    "Restaurant KDS",
+    "Kitchen Display System",
+    "Self Service Kiosk",
+    "QR Ordering System",
+    "Online Ordering System",
+    "Restaurant Technology",
+    "Hospitality Management Software",
+    "Restaurant Software Kosovo",
+    "Restaurant Software Albania",
+    "Restaurant Software North Macedonia",
+  ],
+
   alternates: {
     canonical: "/",
   },
+
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
     apple: "/favicon.ico",
   },
-  title: {
-    default: "HOXXES | Restaurant & Retail Operating System",
-    template: "%s | HOXXES",
-  },
-  description:
-    "HOXXES connects restaurant and retail operations through POS, QR ordering, online ordering, kitchen display systems, self-service kiosks and business management tools.",
-  applicationName: "HOXXES",
-  authors: [{ name: "HOXXES", url: "https://hoxxes.com" }],
+
+  authors: [
+    {
+      name: "HOXXES",
+      url: "https://hoxxes.com",
+    },
+  ],
+
   creator: "HOXXES",
   publisher: "HOXXES",
+
   openGraph: {
-    title: "HOXXES | Food & Beverage Business Operating System",
-    description:
-      "One connected platform for restaurant and retail operations — POS, QR ordering, online ordering, KDS and self-service kiosks.",
+    title: siteTitle,
+    description: siteDescription,
     url: "https://hoxxes.com",
     siteName: "HOXXES",
     locale: "en_US",
     type: "website",
   },
+
   twitter: {
     card: "summary",
-    title: "HOXXES | Food & Beverage Business Operating System",
-    description:
-      "One connected platform for restaurant and retail operations — POS, QR ordering, online ordering, KDS and self-service kiosks.",
+    title: siteTitle,
+    description: siteDescription,
   },
+
   robots: {
     index: true,
     follow: true,
@@ -99,7 +141,6 @@ export default function RootLayout({
         {/* Analytics */}
         <Analytics />
         <SpeedInsights />
-
       </body>
     </html>
   );

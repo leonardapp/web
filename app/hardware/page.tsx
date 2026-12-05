@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -5,7 +6,12 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useMemo, useState } from "react";
 import Header from "@/components/Header";
 
-type HardwareCategory = "All Hardware" | "Kiosks" | "POS Systems" | "Kitchen & Display" | "Interactive Displays";
+type HardwareCategory =
+  | "All Hardware"
+  | "Kiosks"
+  | "POS Systems"
+  | "Kitchen & Display"
+  | "Interactive Displays";
 
 type HardwareItem = {
   id: number;
@@ -33,9 +39,13 @@ const hardware: HardwareItem[] = [
     availability: "in-stock",
     image: "https://hoxxes.app/images/kiosk1.png",
     description:
-      "Wall-mounted self-service kiosk featuring a cold-rolled steel enclosure, embedded PC with RK3568 processor, Masung E80I thermal printer and Newland EM25 QR code scanner. Designed with dedicated space for integrating a POS payment terminal.",
+      "A wall-mounted self-service ordering kiosk featuring a cold-rolled steel enclosure, embedded PC with RK3568 processor, Masung E80I thermal printer and Newland EM25 QR code scanner. Designed for restaurants, cafés and fast food businesses, with dedicated space for integrating a POS payment terminal.",
     category: "Kiosks",
-    highlights: ["32-inch self-service experience", "Integrated thermal printer", "QR code scanner"],
+    highlights: [
+      "32-inch self-service experience",
+      "Integrated thermal printer",
+      "QR code scanner",
+    ],
   },
   {
     id: 2,
@@ -48,9 +58,13 @@ const hardware: HardwareItem[] = [
     leadTime: "Up to 2 Months",
     image: "https://hoxxes.app/images/POS.png",
     description:
-      "Enterprise dual-screen POS terminal equipped with a 15.6-inch main display and an 11.6-inch customer display, powered by the RK3576 processor with 4 GB RAM and 32 GB storage. Designed for fast, reliable point-of-sale operations with integration into the HOXXES ecosystem.",
+      "Enterprise dual-screen Android POS terminal equipped with a 15.6-inch main display and an 11.6-inch customer display, powered by the RK3576 processor with 4 GB RAM and 32 GB storage. Designed for fast, reliable point-of-sale operations in restaurants, cafés and food service businesses, fully integrated with the HOXXES ecosystem.",
     category: "POS Systems",
-    highlights: ["15.6-inch main display", "11.6-inch customer display", "4 GB RAM · 32 GB storage"],
+    highlights: [
+      "15.6-inch main display",
+      "11.6-inch customer display",
+      "4 GB RAM · 32 GB storage",
+    ],
   },
   {
     id: 3,
@@ -63,9 +77,13 @@ const hardware: HardwareItem[] = [
     leadTime: "Up to 2 Months",
     image: "https://hoxxes.app/images/pos-single1.png",
     description:
-      "Compact single-screen Android POS terminal with a 15.6-inch display, powered by the RK3568 processor, with 2 GB RAM and 32 GB storage. Designed for point-of-sale operations and integration with the HOXXES ecosystem.",
+      "Compact single-screen Android POS terminal with a 15.6-inch display, powered by the RK3568 processor, with 2 GB RAM and 32 GB storage. Designed for point-of-sale operations in restaurants, cafés, fast food and other food service businesses, with integration into the HOXXES ecosystem.",
     category: "POS Systems",
-    highlights: ["15.6-inch display", "RK3568 processor", "2 GB RAM · 32 GB storage"],
+    highlights: [
+      "15.6-inch display",
+      "RK3568 processor",
+      "2 GB RAM · 32 GB storage",
+    ],
   },
   {
     id: 4,
@@ -78,9 +96,13 @@ const hardware: HardwareItem[] = [
     leadTime: "Up to 2 Months",
     image: "https://hoxxes.app/images/kds-allnet.png",
     description:
-      "21.5-inch Android touchscreen display powered by the RK3576 processor, with 4 GB RAM and 32 GB storage. Designed for kitchen operations with the HOXXES Kitchen Display System.",
+      "21.5-inch Android touchscreen display powered by the RK3576 processor, with 4 GB RAM and 32 GB storage. Designed for professional kitchen operations with the HOXXES Kitchen Display System, helping restaurant teams manage and process orders digitally.",
     category: "Kitchen & Display",
-    highlights: ["21.5-inch touchscreen", "RK3576 processor", "4 GB RAM · 32 GB storage"],
+    highlights: [
+      "21.5-inch touchscreen",
+      "RK3576 processor",
+      "4 GB RAM · 32 GB storage",
+    ],
   },
   {
     id: 5,
@@ -92,9 +114,13 @@ const hardware: HardwareItem[] = [
     availability: "in-stock",
     image: "https://hoxxes.app/images/holo.png",
     description:
-      "Premium 86-inch transparent holographic display powered by Windows, designed to create immersive visual experiences for retail, hospitality, exhibitions and modern customer environments.",
+      "Premium 86-inch transparent holographic display powered by Windows, designed to create immersive visual presentations and interactive customer experiences.",
     category: "Interactive Displays",
-    highlights: ["86-inch display", "Windows-powered", "Retail & hospitality experiences"],
+    highlights: [
+      "86-inch transparent display",
+      "Windows-powered",
+      "Interactive visual presentations",
+    ],
   },
 ];
 
@@ -116,6 +142,7 @@ function formatPrice(price: number) {
 
 function StockStatus({ item }: { item: HardwareItem }) {
   const available = item.availability === "in-stock";
+
   return (
     <span className="inline-flex items-center gap-2 text-xs font-medium text-black/60">
       <span
@@ -123,6 +150,7 @@ function StockStatus({ item }: { item: HardwareItem }) {
           available ? "bg-[#88d21a]" : "bg-amber-500"
         }`}
       />
+
       {available
         ? "In stock"
         : item.availability === "made-to-order"
@@ -133,21 +161,31 @@ function StockStatus({ item }: { item: HardwareItem }) {
 }
 
 export default function HardwarePage() {
-  const [activeCategory, setActiveCategory] = useState<HardwareCategory>("All Hardware");
+  const [activeCategory, setActiveCategory] =
+    useState<HardwareCategory>("All Hardware");
+
   const [search, setSearch] = useState("");
-  const [selectedProduct, setSelectedProduct] = useState<HardwareItem | null>(null);
-  const [dimensionsProduct, setDimensionsProduct] = useState<HardwareItem | null>(null);
+
+  const [selectedProduct, setSelectedProduct] =
+    useState<HardwareItem | null>(null);
+
+  const [dimensionsProduct, setDimensionsProduct] =
+    useState<HardwareItem | null>(null);
 
   const filteredHardware = useMemo(() => {
     const term = search.trim().toLowerCase();
+
     return hardware.filter((item) => {
       const matchesCategory =
-        activeCategory === "All Hardware" || item.category === activeCategory;
+        activeCategory === "All Hardware" ||
+        item.category === activeCategory;
+
       const matchesSearch =
         !term ||
         `${item.title} ${item.subtitle} ${item.description} ${item.category}`
           .toLowerCase()
           .includes(term);
+
       return matchesCategory && matchesSearch;
     });
   }, [activeCategory, search]);
@@ -161,10 +199,11 @@ export default function HardwarePage() {
         <div className="absolute inset-0 -z-10">
           <img
             src="https://hoxxes.app/images/hero.png"
-            alt="HOXXES restaurant and retail hardware"
+            alt="HOXXES restaurant POS terminals, self-service kiosks and kitchen hardware"
             className="h-full w-full scale-[1.04] object-cover"
             style={{ objectPosition: "75% 20%" }}
           />
+
           <div className="absolute inset-0 bg-black/55" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-black/20" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#11140e] via-transparent to-black/20" />
@@ -184,12 +223,15 @@ export default function HardwarePage() {
 
             <h1 className="mt-7 text-center text-5xl font-semibold leading-[1.03] tracking-[-0.055em] sm:text-6xl md:text-7xl lg:text-left">
               The hardware
-              <span className="block text-[#88d21a]">behind better service.</span>
+              <span className="block text-[#88d21a]">
+                behind better service.
+              </span>
             </h1>
 
             <p className="mx-auto mt-7 max-w-2xl text-center text-base leading-8 text-white/75 sm:text-lg lg:mx-0 lg:text-left">
-              Discover POS terminals, self-service kiosks and display technology
-              designed to support your restaurant and retail operations.
+              Discover professional POS terminals, self-service ordering
+              kiosks and kitchen display technology designed for restaurants,
+              cafés, coffee shops, fast food, pizzerias and bakeries.
             </p>
 
             <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
@@ -197,18 +239,18 @@ export default function HardwarePage() {
                 href="#products"
                 className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-7 font-semibold text-[#17210c] transition hover:bg-[#9be62c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               >
-                Shop Hardware <span aria-hidden="true">↓</span>
+                Explore Hardware
+                <span aria-hidden="true">↓</span>
               </a>
-              
             </div>
 
             <div className="mx-auto mt-8 flex w-full items-center justify-center gap-1 whitespace-nowrap text-[9px] font-semibold tracking-[0.08em] text-white/65 min-[375px]:text-[10px] min-[375px]:tracking-[0.1em] sm:mt-12 sm:gap-x-7 sm:text-xs sm:tracking-[0.2em] lg:mx-0 lg:justify-start">
-  <span>POS SYSTEMS</span>
-  <span className="text-[#88d21a]">/</span>
-  <span>SELF-SERVICE</span>
-  <span className="text-[#88d21a]">/</span>
-  <span>KITCHEN & DISPLAY</span>
-</div>
+              <span>POS SYSTEMS</span>
+              <span className="text-[#88d21a]">/</span>
+              <span>SELF-SERVICE</span>
+              <span className="text-[#88d21a]">/</span>
+              <span>KITCHEN & DISPLAY</span>
+            </div>
           </motion.div>
         </div>
       </section>
@@ -217,17 +259,32 @@ export default function HardwarePage() {
       <section className="border-b border-black/[0.07] bg-white">
         <div className="mx-auto grid max-w-7xl gap-5 px-6 py-7 sm:grid-cols-3 sm:px-10 lg:px-12">
           {[
-            ["Purpose-built hardware", "Equipment for customer-facing and back-of-house workflows."],
-            ["Integrated ecosystem", "Explore devices designed to work with HOXXES solutions."],
-            ["Sales assistance", "Talk to our team about configuration and availability."],
+            [
+              "Purpose-built hardware",
+              "Technology designed for front-of-house and kitchen operations.",
+            ],
+            [
+              "Integrated ecosystem",
+              "Explore devices designed to work seamlessly with HOXXES solutions.",
+            ],
+            [
+              "Sales assistance",
+              "Talk to our team about hardware configuration and availability.",
+            ],
           ].map(([title, text]) => (
-            <div key={title} className="flex flex-col items-center gap-3 text-center sm:flex-row sm:items-start sm:text-left">
+            <div
+              key={title}
+              className="flex flex-col items-center gap-3 text-center sm:flex-row sm:items-start sm:text-left"
+            >
               <span className="mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#88d21a]/15 text-sm font-bold text-[#527f0e]">
                 ✓
               </span>
+
               <div className="text-center sm:text-left">
                 <h2 className="text-sm font-semibold">{title}</h2>
-                <p className="mt-1 text-xs leading-6 text-black/50">{text}</p>
+                <p className="mt-1 text-xs leading-6 text-black/50">
+                  {text}
+                </p>
               </div>
             </div>
           ))}
@@ -235,26 +292,36 @@ export default function HardwarePage() {
       </section>
 
       {/* INTRO + PRODUCTS */}
-      <section id="products" className="scroll-mt-24 px-6 py-20 sm:px-10 sm:py-24 lg:px-12 lg:py-28">
+      <section
+        id="products"
+        className="scroll-mt-24 px-6 py-20 sm:px-10 sm:py-24 lg:px-12 lg:py-28"
+      >
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end text-center lg:text-left">
+          <div className="flex flex-col justify-between gap-6 text-center lg:flex-row lg:items-end lg:text-left">
             <div className="max-w-3xl">
               <p className="text-xs font-bold tracking-[0.2em] text-[#5e9210]">
-                HARDWARE STORE
+                PROFESSIONAL FOOD SERVICE HARDWARE
               </p>
+
               <h2 className="mt-4 text-center text-4xl font-semibold tracking-[-0.05em] sm:text-5xl lg:text-left">
                 Find your setup.
               </h2>
+
               <p className="mx-auto mt-4 max-w-2xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
-                Explore our hardware collection, compare available options and
-                choose the devices that fit your business.
+                Explore our hardware collection, compare available options
+                and choose the right technology for your restaurant, café,
+                fast food business, pizzeria or bakery.
               </p>
             </div>
 
             <div className="mx-auto w-full max-w-xl lg:mx-0 lg:max-w-xs">
-              <label htmlFor="hardware-search" className="mb-2 block text-center text-xs font-semibold text-black/60 sm:text-sm lg:text-left">
+              <label
+                htmlFor="hardware-search"
+                className="mb-2 block text-center text-xs font-semibold text-black/60 sm:text-sm lg:text-left"
+              >
                 Search products
               </label>
+
               <div className="relative">
                 <svg
                   aria-hidden="true"
@@ -262,9 +329,21 @@ export default function HardwarePage() {
                   fill="none"
                   className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-black/40"
                 >
-                  <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" strokeWidth="1.7" />
-                  <path d="m16 16 4.5 4.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+                  <circle
+                    cx="10.8"
+                    cy="10.8"
+                    r="6.8"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                  />
+                  <path
+                    d="m16 16 4.5 4.5"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinecap="round"
+                  />
                 </svg>
+
                 <input
                   id="hardware-search"
                   value={search}
@@ -277,9 +356,13 @@ export default function HardwarePage() {
           </div>
 
           {/* FILTERS */}
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-2" aria-label="Filter hardware by category">
+          <div
+            className="mt-9 flex flex-wrap items-center justify-center gap-2"
+            aria-label="Filter hardware by category"
+          >
             {categories.map((category) => {
               const selected = activeCategory === category;
+
               return (
                 <button
                   key={category}
@@ -300,9 +383,12 @@ export default function HardwarePage() {
 
           <div className="mt-7 flex items-center justify-between border-b border-black/[0.08] pb-4">
             <p className="text-xs text-black/50">
-              <span className="font-semibold text-black">{filteredHardware.length}</span>{" "}
+              <span className="font-semibold text-black">
+                {filteredHardware.length}
+              </span>{" "}
               {filteredHardware.length === 1 ? "product" : "products"}
             </p>
+
             <p className="hidden text-xs text-black/40 sm:block">
               Prices shown in EUR, excluding VAT
             </p>
@@ -310,7 +396,10 @@ export default function HardwarePage() {
 
           {/* PRODUCT GRID */}
           {filteredHardware.length > 0 ? (
-            <motion.div layout className="mt-7 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            <motion.div
+              layout
+              className="mt-7 grid gap-5 sm:grid-cols-2 xl:grid-cols-3"
+            >
               <AnimatePresence mode="popLayout">
                 {filteredHardware.map((item) => (
                   <motion.article
@@ -326,11 +415,13 @@ export default function HardwarePage() {
                       <span className="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/90 px-3 py-1.5 text-[9px] font-bold tracking-[0.14em] text-black/55">
                         {item.category.toUpperCase()}
                       </span>
+
                       {item.availability === "in-stock" && (
                         <span className="absolute right-4 top-4 rounded-full bg-[#e9f7d8] px-3 py-1.5 text-[9px] font-bold tracking-wide text-[#426d0c]">
                           AVAILABLE
                         </span>
                       )}
+
                       <img
                         src={item.image}
                         alt={`HOXXES ${item.title} – ${item.subtitle}`}
@@ -343,17 +434,29 @@ export default function HardwarePage() {
 
                     <div className="flex flex-1 flex-col p-5 sm:p-6">
                       <StockStatus item={item} />
-                      <h3 className="mt-3 text-xl font-semibold tracking-tight">{item.title}</h3>
-                      <p className="mt-1 min-h-10 text-sm leading-6 text-black/50">{item.subtitle}</p>
+
+                      <h3 className="mt-3 text-xl font-semibold tracking-tight">
+                        {item.title}
+                      </h3>
+
+                      <p className="mt-1 min-h-10 text-sm leading-6 text-black/50">
+                        {item.subtitle}
+                      </p>
 
                       <div className="mt-5 flex items-end justify-between gap-3">
                         <div>
-                          <p className="text-[10px] font-semibold tracking-[0.12em] text-black/40">PRICE</p>
+                          <p className="text-[10px] font-semibold tracking-[0.12em] text-black/40">
+                            PRICE
+                          </p>
+
                           <p className="mt-1 text-2xl font-semibold tracking-tight">
                             {formatPrice(item.price)}
-                            <span className="ml-1 text-xs font-normal text-black/45">+ VAT</span>
+                            <span className="ml-1 text-xs font-normal text-black/45">
+                              + VAT
+                            </span>
                           </p>
                         </div>
+
                         <button
                           type="button"
                           onClick={() => setSelectedProduct(item)}
@@ -371,17 +474,19 @@ export default function HardwarePage() {
                               href={`/hardware/${item.slug}`}
                               className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full bg-[#88d21a] px-4 text-sm font-semibold text-[#17210c] transition hover:bg-[#9be62c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
                             >
-                              {item.availability === "in-stock" ? "View & Buy" : "Order Details"}
-                              
+                              {item.availability === "in-stock"
+                                ? "View & Buy"
+                                : "Order Details"}
                             </Link>
                           ) : (
                             <Link
                               href="/contact-sales"
                               className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full bg-[#88d21a] px-4 text-sm font-semibold text-[#17210c] transition hover:bg-[#9be62c]"
                             >
-                              Enquire Now 
+                              Enquire Now
                             </Link>
                           )}
+
                           <Link
                             href="/contact-sales"
                             className="inline-flex min-h-11 items-center justify-center rounded-full border border-black/10 px-4 text-sm font-semibold text-black/70 transition hover:border-black/30 hover:text-black"
@@ -389,12 +494,14 @@ export default function HardwarePage() {
                             Request Quote
                           </Link>
                         </div>
+
                         <button
                           type="button"
                           onClick={() => setDimensionsProduct(item)}
                           className="mt-3 inline-flex items-center gap-2 text-xs font-semibold tracking-wide text-black/50 transition hover:text-[#527f0e] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
                         >
-                          View dimensions <span aria-hidden="true">↗</span>
+                          View dimensions
+                          <span aria-hidden="true">↗</span>
                         </button>
                       </div>
                     </div>
@@ -404,8 +511,14 @@ export default function HardwarePage() {
             </motion.div>
           ) : (
             <div className="mt-8 rounded-3xl border border-dashed border-black/15 px-6 py-16 text-center">
-              <p className="text-lg font-semibold">No matching products</p>
-              <p className="mt-2 text-sm text-black/50">Try another keyword or category.</p>
+              <p className="text-lg font-semibold">
+                No matching products
+              </p>
+
+              <p className="mt-2 text-sm text-black/50">
+                Try another keyword or category.
+              </p>
+
               <button
                 type="button"
                 onClick={() => {
@@ -420,8 +533,9 @@ export default function HardwarePage() {
           )}
 
           <p className="mt-6 text-xs leading-6 text-black/45">
-            Product availability and estimated lead times may change. Please confirm
-            the final configuration, delivery and VAT details with HOXXES before ordering.
+            Product availability and estimated lead times may change. Please
+            confirm the final configuration, delivery and VAT details with
+            HOXXES before ordering.
           </p>
         </div>
       </section>
@@ -430,33 +544,63 @@ export default function HardwarePage() {
       <section className="bg-[#f5f7f1] px-6 py-20 sm:px-10 sm:py-24 lg:px-12">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <div className="text-center lg:text-left">
-            <p className="text-xs font-bold tracking-[0.2em] text-[#5e9210]">NEED A HAND?</p>
+            <p className="text-xs font-bold tracking-[0.2em] text-[#5e9210]">
+              NEED A HAND?
+            </p>
+
             <h2 className="mt-4 text-center text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-5xl lg:text-left">
               Not sure which hardware is right for you?
             </h2>
+
             <p className="mx-auto mt-5 max-w-xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
-              Tell us about your location, order volume and workflow. Our team can
-              help you evaluate the appropriate hardware setup.
+              Tell us about your food business, order volume and workflow.
+              Our team can help you evaluate the right hardware setup.
             </p>
+
             <Link
               href="/contact-sales"
               className="mx-auto mt-8 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-6 font-semibold text-[#17210c] transition hover:bg-[#9be62c] lg:mx-0"
             >
-              Talk to Sales 
+              Talk to Sales
             </Link>
           </div>
 
           <div className="grid gap-3 sm:grid-cols-2">
             {[
-              ["01", "Your business type", "Restaurant, fast food, food court or retail."],
-              ["02", "Your customer flow", "Counter service, self-service or table ordering."],
-              ["03", "Your team workflow", "Front-of-house, kitchen and pickup requirements."],
-              ["04", "Your configuration", "Hardware options and integration needs."],
+              [
+                "01",
+                "Your business type",
+                "Restaurant, café, coffee shop, fast food, pizzeria or bakery.",
+              ],
+              [
+                "02",
+                "Your customer flow",
+                "Counter service, self-service or table ordering.",
+              ],
+              [
+                "03",
+                "Your team workflow",
+                "Front-of-house, kitchen and pickup requirements.",
+              ],
+              [
+                "04",
+                "Your configuration",
+                "Hardware options and integration needs.",
+              ],
             ].map(([num, title, body]) => (
-              <div key={num} className="rounded-2xl border border-black/[0.08] bg-white p-5 sm:p-6">
-                <p className="text-xs font-bold tracking-widest text-[#639a10]">{num}</p>
+              <div
+                key={num}
+                className="rounded-2xl border border-black/[0.08] bg-white p-5 sm:p-6"
+              >
+                <p className="text-xs font-bold tracking-widest text-[#639a10]">
+                  {num}
+                </p>
+
                 <h3 className="mt-4 font-semibold">{title}</h3>
-                <p className="mt-2 text-sm leading-6 text-black/50">{body}</p>
+
+                <p className="mt-2 text-sm leading-6 text-black/50">
+                  {body}
+                </p>
               </div>
             ))}
           </div>
@@ -467,22 +611,28 @@ export default function HardwarePage() {
       <section className="px-6 py-20 sm:px-10 sm:py-28 lg:px-12">
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[30px] bg-[#11140e] px-7 py-14 text-center text-white sm:px-12 sm:py-20">
           <div className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#88d21a]/15 blur-[100px]" />
+
           <div className="relative mx-auto max-w-3xl">
-            <p className="text-xs font-bold tracking-[0.2em] text-[#88d21a]">LET'S TALK HARDWARE</p>
+            <p className="text-xs font-bold tracking-[0.2em] text-[#88d21a]">
+              LET'S TALK HARDWARE
+            </p>
+
             <h2 className="mt-5 text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-6xl">
               Ready to build your setup?
             </h2>
+
             <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-white/60 sm:text-base">
-              Get product guidance, availability details and a quote tailored to your needs.
+              Get product guidance, availability details and a quote tailored
+              to your food service business.
             </p>
+
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <Link
                 href="/contact-sales"
                 className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-7 font-semibold text-[#17210c] transition hover:bg-[#9be62c]"
               >
-                Request a Quote 
+                Request a Quote
               </Link>
-              
             </div>
           </div>
         </div>
@@ -491,16 +641,39 @@ export default function HardwarePage() {
       {/* FOOTER */}
       <footer className="border-t border-black/[0.08] px-6 py-8 sm:px-10 lg:px-12">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-          <Link href="/" className="text-lg font-bold tracking-[-0.04em]" aria-label="HOXXES homepage">
-            HOXXES<span className="ml-1 inline-block h-2 w-2 rounded-full bg-[#88d21a]" />
+          <Link
+            href="/"
+            className="text-lg font-bold tracking-[-0.04em]"
+            aria-label="HOXXES homepage"
+          >
+            HOXXES
+            <span className="ml-1 inline-block h-2 w-2 rounded-full bg-[#88d21a]" />
           </Link>
-          <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-black/55">
-            <Link href="/software" className="hover:text-black">Software</Link>
-            <Link href="/hardware" className="hover:text-black">Hardware</Link>
-            <Link href="/offers" className="hover:text-black">Offers</Link>
-            <Link href="/contact-sales" className="hover:text-black">Contact Sales</Link>
+
+          <nav
+            aria-label="Footer"
+            className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-black/55"
+          >
+            <Link href="/software" className="hover:text-black">
+              Software
+            </Link>
+
+            <Link href="/hardware" className="hover:text-black">
+              Hardware
+            </Link>
+
+            <Link href="/offers" className="hover:text-black">
+              Offers
+            </Link>
+
+            <Link href="/contact-sales" className="hover:text-black">
+              Contact Sales
+            </Link>
           </nav>
-          <p className="text-xs text-black/40">© {new Date().getFullYear()} HOXXES</p>
+
+          <p className="text-xs text-black/40">
+            © {new Date().getFullYear()} HOXXES
+          </p>
         </div>
       </footer>
 
@@ -513,7 +686,9 @@ export default function HardwarePage() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onMouseDown={(event) => {
-              if (event.target === event.currentTarget) setSelectedProduct(null);
+              if (event.target === event.currentTarget) {
+                setSelectedProduct(null);
+              }
             }}
             role="presentation"
           >
@@ -538,9 +713,11 @@ export default function HardwarePage() {
               <div className="flex min-h-[280px] items-center justify-center bg-transparent p-8 sm:min-h-[420px]">
                 <img
                   src={selectedProduct.image}
-                  alt={`HOXXES ${selectedProduct.title}`}
+                  alt={`HOXXES ${selectedProduct.title} – ${selectedProduct.subtitle}`}
                   className={`max-h-[430px] object-contain ${
-                    selectedProduct.id === 4 ? "w-[76%] mx-auto" : "w-full"
+                    selectedProduct.id === 4
+                      ? "mx-auto w-[76%]"
+                      : "w-full"
                   }`}
                 />
               </div>
@@ -549,14 +726,23 @@ export default function HardwarePage() {
                 <p className="text-[10px] font-bold tracking-[0.18em] text-[#5e9210]">
                   {selectedProduct.category.toUpperCase()}
                 </p>
-                <h2 id="product-dialog-title" className="mt-3 pr-7 text-3xl font-semibold tracking-tight">
+
+                <h2
+                  id="product-dialog-title"
+                  className="mt-3 pr-7 text-3xl font-semibold tracking-tight"
+                >
                   {selectedProduct.title}
                 </h2>
-                <p className="mt-2 text-sm leading-6 text-black/50">{selectedProduct.subtitle}</p>
+
+                <p className="mt-2 text-sm leading-6 text-black/50">
+                  {selectedProduct.subtitle}
+                </p>
 
                 <p className="mt-6 text-3xl font-semibold tracking-tight">
                   {formatPrice(selectedProduct.price)}
-                  <span className="ml-2 text-xs font-normal text-black/45">+ VAT</span>
+                  <span className="ml-2 text-xs font-normal text-black/45">
+                    + VAT
+                  </span>
                 </p>
 
                 <div className="mt-4">
@@ -569,7 +755,10 @@ export default function HardwarePage() {
 
                 <ul className="mt-5 space-y-2">
                   {selectedProduct.highlights.map((highlight) => (
-                    <li key={highlight} className="flex gap-2 text-sm text-black/65">
+                    <li
+                      key={highlight}
+                      className="flex gap-2 text-sm text-black/65"
+                    >
                       <span className="font-bold text-[#5e9210]">✓</span>
                       {highlight}
                     </li>
@@ -592,6 +781,7 @@ export default function HardwarePage() {
                       Enquire about HoloBox
                     </Link>
                   )}
+
                   <Link
                     href="/contact-sales"
                     className="inline-flex min-h-12 items-center justify-center rounded-full border border-black/15 px-5 text-sm font-semibold transition hover:border-black/30"
@@ -614,7 +804,9 @@ export default function HardwarePage() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onMouseDown={(event) => {
-              if (event.target === event.currentTarget) setDimensionsProduct(null);
+              if (event.target === event.currentTarget) {
+                setDimensionsProduct(null);
+              }
             }}
             role="presentation"
           >
@@ -635,6 +827,7 @@ export default function HardwarePage() {
               >
                 Close ✕
               </button>
+
               <img
                 src={`https://hoxxes.app/images/${dimensionsProduct.slug}-dimensions.png`}
                 alt={`${dimensionsProduct.title} product dimensions`}

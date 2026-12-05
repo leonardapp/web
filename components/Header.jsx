@@ -174,10 +174,10 @@ export default function Header() {
           </Link>
 
           {/* DESKTOP NAVIGATION */}
-          <nav
-            aria-label="Main navigation"
-            className="hidden items-center gap-5 text-sm font-medium text-slate-600 lg:flex xl:gap-8"
-          >
+<nav
+  aria-label="Main navigation"
+  className="hidden -translate-y-1 items-center gap-5 text-sm font-medium text-slate-600 lg:flex xl:gap-8"
+>
             
 {navLinks.map((link) => (
   <Link
@@ -212,7 +212,7 @@ export default function Header() {
           </nav>
 
           {/* RIGHT ACTIONS */}
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
+<div className="flex -translate-y-1 shrink-0 items-center gap-1.5 sm:gap-2.5">
 
             {/* DOWNLOAD CENTER */}
             <Link
