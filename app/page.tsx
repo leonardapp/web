@@ -96,7 +96,7 @@ export default function HomePage() {
       variants={fadeUp}
       className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase"
     >
-      Restaurant & Retail Operating System
+      Food & Beverage Business Operating System
     </motion.div>
 
     <motion.h1
