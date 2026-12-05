@@ -105,7 +105,7 @@ export default function HomePage() {
     >
       The Operating System
       <span className="block text-slate-500 mt-2">
-        for Restaurants & Retail
+        for Food & Beverage Businesses
       </span>
     </motion.h1>
 

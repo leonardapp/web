@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   creator: "HOXXES",
   publisher: "HOXXES",
   openGraph: {
-    title: "HOXXES | Restaurant & Retail Operating System",
+    title: "HOXXES | Food & Beverage Business Operating System",
     description:
       "One connected platform for restaurant and retail operations — POS, QR ordering, online ordering, KDS and self-service kiosks.",
     url: "https://hoxxes.com",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "HOXXES | Restaurant & Retail Operating System",
+    title: "HOXXES | Food & Beverage Business Operating System",
     description:
       "One connected platform for restaurant and retail operations — POS, QR ordering, online ordering, KDS and self-service kiosks.",
   },
