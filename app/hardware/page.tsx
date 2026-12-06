@@ -224,14 +224,15 @@ export default function HardwarePage() {
             <h1 className="mt-7 text-center text-5xl font-semibold leading-[1.03] tracking-[-0.055em] sm:text-6xl md:text-7xl lg:text-left">
               The hardware
               <span className="block text-[#88d21a]">
-                behind better service.
+                Built for Gastronomy.
               </span>
             </h1>
 
             <p className="mx-auto mt-7 max-w-2xl text-center text-base leading-8 text-white/75 sm:text-lg lg:mx-0 lg:text-left">
               Discover professional POS terminals, self-service ordering
-              kiosks and kitchen display technology designed for restaurants,
-              cafés, coffee shops, fast food, pizzerias and bakeries.
+kiosks and kitchen display technology built exclusively for
+restaurants, cafés, coffee shops, fast food businesses,
+pizzerias and bakeries.
             </p>
 
             <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
@@ -300,17 +301,17 @@ export default function HardwarePage() {
           <div className="flex flex-col justify-between gap-6 text-center lg:flex-row lg:items-end lg:text-left">
             <div className="max-w-3xl">
               <p className="text-xs font-bold tracking-[0.2em] text-[#5e9210]">
-                PROFESSIONAL FOOD SERVICE HARDWARE
+                PROFESSIONAL GASTRONOMY HARDWARE
               </p>
 
               <h2 className="mt-4 text-center text-4xl font-semibold tracking-[-0.05em] sm:text-5xl lg:text-left">
-                Find your setup.
+                The Right Hardware for Your Business.
               </h2>
 
               <p className="mx-auto mt-4 max-w-2xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
                 Explore our hardware collection, compare available options
-                and choose the right technology for your restaurant, café,
-                fast food business, pizzeria or bakery.
+and choose the right technology for your restaurant, café,
+fast food business, pizzeria or bakery.
               </p>
             </div>
 
@@ -553,8 +554,9 @@ export default function HardwarePage() {
             </h2>
 
             <p className="mx-auto mt-5 max-w-xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
-              Tell us about your food business, order volume and workflow.
-              Our team can help you evaluate the right hardware setup.
+              Tell us about your restaurant, order volume and daily workflow.
+Our team will help you identify the right hardware
+configuration for your gastronomy business.
             </p>
 
             <Link

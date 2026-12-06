@@ -60,7 +60,7 @@ const gastronomySegments = [
     desc: "Flexible sales and product management for bakeries, pastry shops and takeaway counters.",
   },
   {
-    title: "Hotels & Hospitality",
+    title: "Hotel Restaurants & Bars",
     desc: "Connected food-service operations for hotel restaurants, bars and hospitality venues.",
   },
   {
@@ -94,10 +94,11 @@ export default function AboutPage() {
     </h1>
 
     <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-slate-500 sm:text-lg md:text-xl">
-      HOXXES is a brand dedicated exclusively to gastronomy.
-      We bring software, hardware and digital solutions together
-      in one connected ecosystem — helping restaurants simplify
-      operations, connect their teams and create better experiences.
+      HOXXES is a technology platform built exclusively for the
+gastronomy industry. We bring software, hardware and digital
+solutions together in one connected ecosystem — helping
+restaurants streamline operations, connect every part of
+their business and deliver exceptional guest experiences.
     </p>
 
     <p className="mt-7 text-xs font-semibold uppercase tracking-[0.25em] text-[#719f27] sm:text-sm">
@@ -181,7 +182,7 @@ export default function AboutPage() {
           </div>
 
           <h2 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight">
-            We Understand Gastronomy. Built for Gastronomy.
+            Technology Built Around Gastronomy.
           </h2>
 
           <p className="mt-5 text-slate-500 max-w-2xl mx-auto leading-relaxed">
@@ -435,7 +436,7 @@ export default function AboutPage() {
           </div>
 
           <h2 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight">
-            One platform. Connected restaurant operations.
+            One Platform. Every Gastronomy Operation.
           </h2>
 
           <p className="mt-5 text-slate-500 max-w-3xl mx-auto leading-relaxed">

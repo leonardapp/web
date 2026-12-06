@@ -13,7 +13,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 
 const siteTitle =
-  "HOXXES | Food & Beverage Business Operating System";
+  "HOXXES | The Operating System for Gastronomy";
 
 const siteDescription =
   "HOXXES is an all-in-one food and beverage business management platform. Manage restaurants, cafés, coffee shops, fast food, pizzerias, bakeries and pastry shops with POS, QR ordering, KDS, self-service kiosks, online ordering and integrated business management tools.";

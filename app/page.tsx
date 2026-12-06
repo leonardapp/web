@@ -105,7 +105,7 @@ export default function HomePage() {
     >
       The Operating System
       <span className="block text-slate-500 mt-2">
-        for Food & Beverage Businesses
+        for Gastronomy
       </span>
     </motion.h1>
 
@@ -1714,7 +1714,7 @@ Back Office and HQ Management.
 
         <div className="relative z-10 px-6">
   <h2 className="relative z-20 text-2xl sm:text-4xl font-semibold">
-    Built for Modern Restaurant & Retail Operations
+    Built Exclusively for Gastronomy
     
   </h2>
 

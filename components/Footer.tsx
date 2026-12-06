@@ -23,7 +23,7 @@ export default function Footer() {
             </h3>
 
             <p className="mt-4 text-sm leading-relaxed text-slate-500 max-w-sm">
-              Enterprise Restaurant & Retail Operating System.
+              The Operating System for Gastronomy.
             </p>
 
             <div className="mt-6 flex items-center gap-3">

@@ -683,19 +683,21 @@ export default function SoftwarePage() {
         <div className="relative mx-auto w-full max-w-7xl">
           <div className="hoxxes-reveal max-w-3xl text-center lg:text-left">
             <div className="text-xs uppercase tracking-[0.35em] text-white/75">
-              Restaurant · Retail · Enterprise
-            </div>
+  Built Exclusively for Gastronomy
+</div>
 
             <h1 className="mt-5 text-[2.15rem] font-semibold leading-[1.08] tracking-[-0.045em] sm:mt-6 sm:text-5xl sm:leading-[1.03] md:text-6xl xl:text-[4.5rem]">
-              <span className="block">Your whole business.</span>
-              <span className="mt-1 block text-white/70 sm:mt-2">
-                One connected system.
-              </span>
-            </h1>
+  <span className="block">Your entire gastronomy business.</span>
+  <span className="mt-1 block text-white/70 sm:mt-2">
+    One connected system.
+  </span>
+</h1>
 
             <p className="mx-auto mt-5 max-w-lg text-sm leading-6 text-white/85 sm:text-base sm:leading-7 lg:mx-0">
-              Connect ordering, sales, kitchen operations and business insights in one platform — giving your team the tools to work smarter and helping you stay in control.
-            </p>
+  Connect ordering, sales, payments, kitchen operations and
+  business management in one intelligent platform — built
+  exclusively for restaurants and food-service businesses.
+</p>
 
             <div className="mt-8 flex justify-center lg:justify-start">
               <a
@@ -727,7 +729,7 @@ export default function SoftwarePage() {
   </p>
 
             <h2 className="mt-5 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]">
-              Everything your operation needs.
+              Everything Your Gastronomy Business Needs.
             </h2>
 
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
