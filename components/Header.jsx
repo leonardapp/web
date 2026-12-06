@@ -612,7 +612,7 @@ export default function Header() {
               </div>
 
               {/* SOCIAL LINKS */}
-              <div className="flex items-center gap-5 px-6 pb-8">
+             <div className="relative -top-4 flex items-center gap-5 px-6 pb-8">
                 <a
                   href="https://www.instagram.com/hoxxes_innovation/"
                   target="_blank"
