@@ -105,21 +105,23 @@ their business and deliver exceptional guest experiences.
       One Industry. One Focus. Endless Possibilities.
     </p>
 
-    <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-      <Link
-        href="/software"
-        className="rounded-full border border-[#88d21a] px-7 py-3 text-center text-sm font-medium text-[#26351a] transition duration-300 hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-      >
-        Explore Platform
-      </Link>
+    
+<div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
+  <Link
+    href="/software"
+    className="rounded-full border border-[#88d21a] bg-[#88d21a] px-7 py-3 text-center text-sm font-semibold text-[#17210c] transition duration-300 hover:bg-[#a1e63b] hover:border-[#a1e63b] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
+  >
+    Explore Platform
+  </Link>
 
-      <Link
-        href="/hardware"
-        className="rounded-full border border-[#88d21a] px-7 py-3 text-center text-sm font-medium text-[#26351a] transition duration-300 hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
-      >
-        Explore Hardware
-      </Link>
-    </div>
+  <Link
+    href="/hardware"
+    className="rounded-full border border-[#88d21a] px-7 py-3 text-center text-sm font-medium text-[#26351a] transition duration-300 hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
+  >
+    Explore Hardware
+  </Link>
+</div>
+
   </motion.div>
 </section>
 

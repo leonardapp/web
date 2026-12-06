@@ -346,17 +346,28 @@ export default function PricingPage() {
             </div>
           </div>
 
-          <div className="mt-12 grid border-l border-t border-[#DFE3DB] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {modules.map(([short, name]) => (
-              <div key={short} className="group border-b border-r border-[#DFE3DB] p-7 text-center transition hover:bg-[#F7F8F5] sm:p-8">
-                <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-lg border border-[#E1E5DE] bg-[#F5F6F3] text-[10px] font-bold tracking-[0.16em] text-[#5F685A] transition group-hover:border-[#A7B39D]">
-                  {short}
-                </div>
-                <h3 className="mt-8 text-lg font-semibold tracking-tight">{name}</h3>
-                <div className="mt-5 text-xs font-medium text-[#697168]">Included in subscription</div>
-              </div>
-            ))}
-          </div>
+          
+<div className="mt-12 grid border-l border-t border-[#DFE3DB] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+  {modules.map(([short, name]) => (
+    <div
+      key={short}
+      className="group flex min-h-[230px] flex-col items-center justify-center border-b border-r border-[#DFE3DB] p-8 text-center transition hover:bg-[#F7F8F5] sm:min-h-[250px] sm:p-10"
+    >
+      <div className="mx-auto flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#E1E5DE] bg-[#F5F6F3] text-xs font-bold tracking-[0.16em] text-[#5F685A] transition group-hover:border-[#A7B39D]">
+        {short}
+      </div>
+
+      <h3 className="mt-7 max-w-full text-xl font-semibold leading-snug tracking-tight sm:text-2xl">
+        {name}
+      </h3>
+
+      <div className="mt-5 text-xs font-medium text-[#697168]">
+        Included in subscription
+      </div>
+    </div>
+  ))}
+</div>
+
         </div>
       </section>
 
