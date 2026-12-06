@@ -60,8 +60,8 @@ export default function SupportPage() {
             transition={{ duration: 0.55, ease: "easeOut" }}
           >
             <div className="mb-6 mt-8 flex items-center justify-center gap-3 md:mt-0 md:justify-start">
-  <span className="h-px w-8 bg-[#88D21A]" />
-  <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+  
+  <span className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
     HOXXES Support
   </span>
 </div>

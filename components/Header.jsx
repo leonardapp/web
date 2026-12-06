@@ -491,41 +491,41 @@ export default function Header() {
               </div>
 
               {/* MOBILE NAVIGATION */}
-              <nav
-                aria-label="Mobile navigation links"
-                className="flex flex-col px-6 py-4"
-              >
-                
-{/* MAIN LINKS */}
-<div className="flex flex-col gap-3">
-  {navLinks
-    .filter((link) => link.label !== "Support")
-    .map((link) => (
-      <Link
-        key={link.href}
-        href={link.href}
-        onClick={closeMenu}
-        className="grid w-fit grid-cols-[max-content_18px] items-center gap-2 whitespace-nowrap py-2 text-base font-medium text-slate-700 transition hover:text-[#6cab12]"
-      >
-        <span>{link.label}</span>
-
-        <svg
-          width="18"
-          height="18"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.7"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-          className="text-slate-400"
+<nav
+  aria-label="Mobile navigation links"
+  className="flex flex-col px-6 py-4"
+>
+  {/* MAIN LINKS */}
+  <div className="flex flex-col gap-3">
+    {navLinks
+      .filter((link) => link.label !== "Support")
+      .map((link) => (
+        <Link
+          key={link.href}
+          href={link.href}
+          onClick={closeMenu}
+          className="flex w-fit items-center gap-2 whitespace-nowrap py-2 text-base font-medium text-slate-700 transition hover:text-[#6cab12]"
         >
-          <path d="m9 18 6-6-6-6" />
-        </svg>
-      </Link>
-    ))}
-</div>
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+            className="shrink-0 text-slate-400"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+
+          <span>{link.label}</span>
+        </Link>
+      ))}
+  </div>
+
 
 
                 {/* SECONDARY LINKS */}
@@ -585,7 +585,7 @@ export default function Header() {
               </nav>
 
               {/* MOBILE ACTIONS */}
-              <div className="mt-auto border-t border-slate-200 px-6 pb-4 pt-4">
+              <div className="mt-auto border-t border-slate-200 px-6 pb-8 pt-4">
 
                 {/* LOGIN OPTIONS */}
                 <div className="mb-3">
@@ -612,7 +612,7 @@ export default function Header() {
               </div>
 
               {/* SOCIAL LINKS */}
-              <div className="flex items-center gap-5 px-6 pb-4">
+              <div className="flex items-center gap-5 px-6 pb-8">
                 <a
                   href="https://www.instagram.com/hoxxes_innovation/"
                   target="_blank"

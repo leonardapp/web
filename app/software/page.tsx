@@ -682,12 +682,12 @@ export default function SoftwarePage() {
 
         <div className="relative mx-auto w-full max-w-7xl">
           <div className="hoxxes-reveal max-w-3xl text-center lg:text-left">
-            <div className="text-xs uppercase tracking-[0.35em] text-white/75">
-  Built Exclusively for Gastronomy
+           <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
+  Exclusively for Gastronomy
 </div>
 
             <h1 className="mt-5 text-[2.15rem] font-semibold leading-[1.08] tracking-[-0.045em] sm:mt-6 sm:text-5xl sm:leading-[1.03] md:text-6xl xl:text-[4.5rem]">
-  <span className="block">Your entire gastronomy business.</span>
+  <span className="block">Your entire Business.</span>
   <span className="mt-1 block text-white/70 sm:mt-2">
     One connected system.
   </span>

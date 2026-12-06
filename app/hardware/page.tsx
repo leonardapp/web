@@ -216,8 +216,8 @@ export default function HardwarePage() {
             transition={{ duration: 0.7 }}
             className="mx-auto max-w-3xl text-center lg:mx-0 lg:text-left"
           >
-            <div className="mx-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-black/20 px-4 py-2 text-[10px] font-semibold tracking-[0.22em] text-white/80 backdrop-blur lg:mx-0">
-              <span className="h-2 w-2 rounded-full bg-[#88d21a]" />
+            
+              <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
               HOXXES HARDWARE COLLECTION
             </div>
 
@@ -640,44 +640,7 @@ configuration for your gastronomy business.
         </div>
       </section>
 
-      {/* FOOTER */}
-      <footer className="border-t border-black/[0.08] px-6 py-8 sm:px-10 lg:px-12">
-        <div className="mx-auto flex max-w-7xl flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-          <Link
-            href="/"
-            className="text-lg font-bold tracking-[-0.04em]"
-            aria-label="HOXXES homepage"
-          >
-            HOXXES
-            <span className="ml-1 inline-block h-2 w-2 rounded-full bg-[#88d21a]" />
-          </Link>
-
-          <nav
-            aria-label="Footer"
-            className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-black/55"
-          >
-            <Link href="/software" className="hover:text-black">
-              Software
-            </Link>
-
-            <Link href="/hardware" className="hover:text-black">
-              Hardware
-            </Link>
-
-            <Link href="/offers" className="hover:text-black">
-              Offers
-            </Link>
-
-            <Link href="/contact-sales" className="hover:text-black">
-              Contact Sales
-            </Link>
-          </nav>
-
-          <p className="text-xs text-black/40">
-            © {new Date().getFullYear()} HOXXES
-          </p>
-        </div>
-      </footer>
+     
 
       {/* PRODUCT DETAILS MODAL */}
       <AnimatePresence>

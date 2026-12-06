@@ -69,8 +69,8 @@ export default function PricingPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55 }}
           >
-            <div className="mb-8 flex items-center justify-center gap-3 text-[10px] sm:justify-start font-semibold uppercase tracking-[0.32em] text-white/55 sm:text-xs">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#88D21A]" />
+            
+              <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
               HOXXES / Pricing
             </div>
             <h1 className="max-w-4xl mx-auto max-w-4xl text-[clamp(3.2rem,7vw,6.8rem)] font-semibold sm:mx-0 leading-[0.94] tracking-[-0.065em]">

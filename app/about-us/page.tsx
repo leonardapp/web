@@ -82,19 +82,19 @@ export default function AboutPage() {
     animate={{ opacity: 1, y: 0 }}
     transition={{ duration: 0.6, ease: "easeOut" }}
   >
-    <div className="text-xs uppercase tracking-[0.35em] text-slate-400">
-      About HOXXES · Gastronomy Technology
-    </div>
+    <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
+  About · Gastronomy Technology
+</div>
 
-    <h1 className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-4xl md:text-6xl">
-      Technology built
-      <span className="block text-slate-500">
-        exclusively for gastronomy.
-      </span>
-    </h1>
+   <h1 className="mx-auto mt-6 max-w-4xl text-3xl font-semibold leading-tight tracking-tight text-slate-900 sm:text-4xl md:text-6xl">
+  Where Gastronomy
+  <span className="block text-slate-500">
+    Meets Innovation.
+  </span>
+</h1>
 
     <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-slate-500 sm:text-lg md:text-xl">
-      HOXXES is a technology platform built exclusively for the
+      Technology platform built exclusively for the
 gastronomy industry. We bring software, hardware and digital
 solutions together in one connected ecosystem — helping
 restaurants streamline operations, connect every part of

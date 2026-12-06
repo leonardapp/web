@@ -96,7 +96,7 @@ export default function HomePage() {
       variants={fadeUp}
       className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase"
     >
-      Food & Beverage Business Operating System
+      Technology. Purpose-built for Gastronomy.
     </motion.div>
 
     <motion.h1

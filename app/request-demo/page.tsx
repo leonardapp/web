@@ -73,8 +73,8 @@ export default function RequestDemoPage() {
             transition={{ duration: 0.55, ease: "easeOut" }}
           >
             <div className="mt-8 mb-6 flex items-center justify-center gap-3 lg:mt-0 lg:justify-start">
-  <span className="h-px w-8 bg-[#88D21A]" />
-  <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-500">
+
+  <span className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
     Request a personalised demo
   </span>
 </div>
@@ -181,24 +181,23 @@ export default function RequestDemoPage() {
                 <div>
                   <label className={labelClass} htmlFor="locations">Number of locations</label>
                   <select id="locations" name="locations" defaultValue="1 Location" className={inputClass}>
-                    <option>1 Location</option>
-                    <option>2–5 Locations</option>
-                    <option>6–20 Locations</option>
-                    <option>20+ Locations</option>
+                    <option>1-2 Location</option>
+                    <option>3–5 Locations</option>
+                    <option>6–9 Locations</option>
+                    <option>10+ Locations</option>
                   </select>
                 </div>
                 <div>
-                  <label className={labelClass} htmlFor="interest">What are you interested in?</label>
-                  <select id="interest" name="interest" defaultValue="" className={inputClass}>
-                    <option value="" disabled>Select an area</option>
-                    <option>Complete HOXXES Platform</option>
-                    <option>POS & Order Management</option>
-                    <option>Self-Service Kiosk</option>
-                    <option>Digital Ordering</option>
-                    <option>Kitchen & Order Displays</option>
-                    <option>Software + Hardware</option>
-                    <option>Multi-Location Management</option>
-                  </select>
+                  <label className={labelClass} htmlFor="interest">
+  What are you interested in?
+</label>
+
+<select id="interest" name="interest" defaultValue="" className={inputClass}>
+  <option value="" disabled>Select a solution</option>
+  <option value="software-platform">HOXXES Software Platform</option>
+  <option value="software-hardware">Software & Android Hardware Solution</option>
+  <option value="multi-location">Multi-Location & Enterprise Solutions</option>
+</select>
                 </div>
               </div>
 

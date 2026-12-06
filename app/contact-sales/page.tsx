@@ -49,7 +49,7 @@ export default function ContactSalesPage() {
 
           <div className="relative mx-auto max-w-6xl">
             <div className="mx-auto max-w-4xl text-center sm:mx-0 sm:text-left">
-              <div className="flex items-center justify-center gap-3 text-center text-[11px] font-medium uppercase tracking-[0.28em] text-[#a7b39d] sm:justify-start sm:text-left">
+              <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
                 <span className="h-px w-8 bg-[#88d21a]" />
                 Contact Sales
               </div>

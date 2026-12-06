@@ -9,6 +9,7 @@ import OfferBadge from "@/components/offers/OfferBadge";
 
 import type { Metadata } from "next";
 import hoxxesSchema from "@/lib/schema";
+
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 
@@ -16,7 +17,7 @@ const siteTitle =
   "HOXXES | The Operating System for Gastronomy";
 
 const siteDescription =
-  "HOXXES is an all-in-one food and beverage business management platform. Manage restaurants, cafés, coffee shops, fast food, pizzerias, bakeries and pastry shops with POS, QR ordering, KDS, self-service kiosks, online ordering and integrated business management tools.";
+  "HOXXES is an integrated software and hardware ecosystem built exclusively for gastronomy. Connect POS, ordering, payments, kitchen operations, self-service kiosks and business management through one complete platform.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hoxxes.com"),
@@ -32,30 +33,28 @@ export const metadata: Metadata = {
 
   keywords: [
     "HOXXES",
-    "Food and Beverage Management System",
+    "Gastronomy Management Software",
+    "Food and Beverage Management Software",
+    "Restaurant POS System",
     "Restaurant Management Software",
-    "Restaurant POS Software",
+    "Android POS",
     "Cafe POS System",
-    "Coffee Shop POS",
-    "Fast Food POS System",
+    "Coffee Shop Management System",
+    "Fast Food POS",
     "Pizzeria Management Software",
     "Bakery POS System",
-    "Pastry Shop POS",
-    "Restaurant KDS",
+    "Pastry Shop Management Software",
     "Kitchen Display System",
-    "Self Service Kiosk",
+    "Self-Service Kiosk",
     "QR Ordering System",
     "Online Ordering System",
+    "Order Display System",
+    "Digital Fiscalization",
     "Restaurant Technology",
-    "Hospitality Management Software",
     "Restaurant Software Kosovo",
     "Restaurant Software Albania",
     "Restaurant Software North Macedonia",
   ],
-
-  alternates: {
-    canonical: "/",
-  },
 
   icons: {
     icon: "/favicon.ico",
@@ -83,7 +82,7 @@ export const metadata: Metadata = {
   },
 
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
   },
@@ -109,6 +108,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="min-h-screen overflow-x-hidden bg-white text-slate-900 antialiased selection:bg-emerald-200/50">
+
+        {/* Global Structured Data */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -121,9 +122,9 @@ export default function RootLayout({
           <Background />
         </div>
 
-        {/* Page */}
+        {/* Main Page */}
         <div className="flex min-h-screen flex-col">
-          <main className="flex-1 w-full relative z-10">
+          <main className="relative z-10 w-full flex-1">
             {children}
           </main>
 
@@ -135,12 +136,14 @@ export default function RootLayout({
           <HoxxesAIWidget />
         </div>
 
+        {/* Consent and Offers */}
         <CookieConsent />
         <OfferBadge />
 
         {/* Analytics */}
         <Analytics />
         <SpeedInsights />
+
       </body>
     </html>
   );

@@ -22,11 +22,7 @@ export default function Footer() {
               Hoxxes
             </h3>
 
-            <p className="mt-4 text-sm leading-relaxed text-slate-500 max-w-sm">
-              The Operating System for Gastronomy.
-            </p>
-
-            <div className="mt-6 flex items-center gap-3">
+           <div className="mt-6 flex items-center gap-3">
               <div className="h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
               <span className="text-xs text-slate-400">
                 Platform Status: Operational
