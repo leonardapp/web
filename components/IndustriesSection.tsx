@@ -12,8 +12,6 @@ type Industry =
   | "Pizzeria"
   | "Ice Cream Shop"
   | "Food Truck"
-  | "Grocery"
-  | "Retail";
 
 type ModuleRecommendation = {
   id: string;
@@ -31,8 +29,6 @@ const industries: Industry[] = [
   "Pizzeria",
   "Ice Cream Shop",
   "Food Truck",
-  "Grocery",
-  "Retail",
 ];
 
 // Recommendation links target the corresponding module-card IDs in SoftwarePage.
@@ -282,55 +278,7 @@ const recommendations: Record<Industry, ModuleRecommendation[]> = {
       description: "Review sales and key business indicators.",
     },
   ],
-  Grocery: [
-    {
-      id: "pos",
-      title: "Restaurant POS",
-      description: "Manage point-of-sale transactions and sales activity.",
-    },
-    {
-      id: "hq-control-center",
-      title: "HQ Control Center",
-      description: "Coordinate products and oversight across locations.",
-    },
-    {
-      id: "workforce-management",
-      title: "Workforce Management",
-      description: "Review employee attendance records and status.",
-    },
-    {
-      id: "analytics-dashboard",
-      title: "Analytics Cloud",
-      description: "Review business performance from dashboard views.",
-    },
-  ],
-  Retail: [
-    {
-      id: "pos",
-      title: "Restaurant POS",
-      description: "Manage point-of-sale transactions and sales activity.",
-    },
-    {
-      id: "hq-control-center",
-      title: "HQ Control Center",
-      description: "Support centralized oversight across locations.",
-    },
-    {
-      id: "workforce-management",
-      title: "Workforce Management",
-      description: "Track employee attendance and records.",
-    },
-    {
-      id: "promotions",
-      title: "Promotions Automation",
-      description: "Coordinate configured promotions and campaigns.",
-    },
-    {
-      id: "analytics-dashboard",
-      title: "Analytics Cloud",
-      description: "Review sales and business performance indicators.",
-    },
-  ],
+  
 };
 
 export default function IndustriesSection() {
@@ -358,8 +306,8 @@ export default function IndustriesSection() {
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-500 sm:text-base">
             From restaurants and cafés to bakeries, food-service businesses
-            and retail, HOXXES connects the tools you need to manage orders,
-            serve customers and oversee daily operations.
+and retail, HOXXES connects the tools you need to manage orders,
+serve customers and oversee daily operations.
           </p>
         </div>
 
