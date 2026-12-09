@@ -87,7 +87,7 @@ const features = [
     title: "Hardware",
     description:
       "Equip your business with POS terminals, self-service kiosks and Android KDS devices.",
-    image: "https://hoxxes.app/images/hardware3.png",
+    image: "https://hoxxes.app/images/hardware1.png",
     href: "/hardware",
   },
 ];
@@ -429,7 +429,7 @@ export default function HomeFeatures() {
                     <div className="absolute left-4 top-4 z-20">
                       <span className="inline-flex items-center gap-1.5 rounded-full border border-white/40 bg-black/40 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.15em] text-white backdrop-blur-lg">
                         <span className="h-1.5 w-1.5 rounded-full bg-[#88D21A]" />
-                        Shop Hardware
+                        Hardware Shop
                       </span>
                     </div>
                   )}
@@ -531,7 +531,7 @@ export default function HomeFeatures() {
               {item.title === "Hardware" && (
                 <div className="absolute left-4 top-4 z-20">
                   <span className="inline-flex items-center rounded-full border border-white/35 bg-black/35 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur-md sm:text-[10px]">
-                    Shop Hardware
+                    Hardware Shop
                   </span>
                 </div>
               )}

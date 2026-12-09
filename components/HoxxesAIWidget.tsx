@@ -193,7 +193,7 @@ export default function HoxxesAIWidget() {
               border-transparent
               bg-transparent
               text-[#88d21a]
-              shadow-none
+              shadow-[0_0_8px_rgba(136,210,26,0.45),0_0_18px_rgba(136,210,26,0.25)]
               transition-all
               duration-300
               hover:bg-black/10

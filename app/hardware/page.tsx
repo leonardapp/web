@@ -34,7 +34,7 @@ const hardware: HardwareItem[] = [
     slug: "kiosk-slim",
     anchor: "kiosk",
     title: "Kiosk Slim",
-    subtitle: '32" Wall-Mounted Self-Service Kiosk',
+    subtitle: '32" Android Wall-Mounted Self-Service Kiosk',
     price: 1185,
     availability: "in-stock",
     image: "https://hoxxes.app/images/kiosk1.png",
@@ -52,7 +52,7 @@ const hardware: HardwareItem[] = [
     slug: "pos-terminal",
     anchor: "pos",
     title: "POS Terminal",
-    subtitle: "Enterprise Dual-Screen POS",
+    subtitle: '15.6" Android Dual-Screen POS',
     price: 677,
     availability: "sold-out",
     leadTime: "Up to 2 Months",
@@ -71,7 +71,7 @@ const hardware: HardwareItem[] = [
     slug: "pos-terminal-single",
     anchor: "pos-single",
     title: "POS Terminal",
-    subtitle: "Single-Screen POS",
+    subtitle: '15.6" Android Single-Screen POS',
     price: 507,
     availability: "sold-out",
     leadTime: "Up to 2 Months",
@@ -108,8 +108,8 @@ const hardware: HardwareItem[] = [
     id: 5,
     slug: "holo",
     anchor: "holo",
-    title: 'HoloBox 86"',
-    subtitle: "Transparent Interactive Holographic Display",
+    title: 'HoloBox"',
+    subtitle: '86" Windows Interactive Holographic Display',
     price: 10000,
     availability: "in-stock",
     image: "https://hoxxes.app/images/holo.png",
@@ -459,13 +459,28 @@ fast food business, pizzeria or bakery.
                         </div>
 
                         <button
-                          type="button"
-                          onClick={() => setSelectedProduct(item)}
-                          className="mb-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-black/10 text-lg transition hover:border-[#88d21a] hover:bg-[#88d21a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
-                          aria-label={`View details for ${item.title} ${item.subtitle}`}
-                        >
-                          ↗
-                        </button>
+  type="button"
+  onClick={() => setSelectedProduct(item)}
+  className="mb-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-black/10 text-[#171914] transition hover:border-[#88d21a] hover:bg-[#88d21a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
+  aria-label={`View details for ${item.title} ${item.subtitle}`}
+  title="View product details"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="19"
+    height="19"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.8"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
+    <circle cx="12" cy="12" r="3" />
+  </svg>
+</button>
                       </div>
 
                       <div className="mt-5 border-t border-black/[0.07] pt-4">
