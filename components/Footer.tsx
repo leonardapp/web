@@ -82,7 +82,7 @@ export default function Footer() {
                 href="/download"
                 className="text-slate-500 hover:text-slate-900 transition-colors"
               >
-                Download Center
+                Downloads
               </Link>
               
 
@@ -92,7 +92,7 @@ export default function Footer() {
                     {/* PRODUCT */}
           <div>
             <h4 className="text-sm font-semibold text-slate-900 uppercase tracking-[0.18em]">
-              Product
+              Products
             </h4>
 
             <div className="mt-5 flex flex-col gap-3 text-sm">

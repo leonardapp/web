@@ -143,7 +143,7 @@ Back Office and HQ Management.
     </Button>
 
     <Button href="/hardware" variant="outline">
-      Shop Hardware
+      Hardware Shop
     </Button>
   </div>
   {/* CUSTOMER LOGOS */}

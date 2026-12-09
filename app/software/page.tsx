@@ -846,7 +846,7 @@ export default function SoftwarePage() {
           variant="primary"
           className="min-h-12 flex-1 px-6 py-3.5"
         >
-          Shop Hardware
+          Hardware Shop
         </Button>
 
         <Button
