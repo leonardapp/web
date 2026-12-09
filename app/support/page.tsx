@@ -60,11 +60,10 @@ export default function SupportPage() {
             transition={{ duration: 0.55, ease: "easeOut" }}
           >
             <div className="mb-6 mt-8 flex items-center justify-center gap-3 md:mt-0 md:justify-start">
-  
-  <span className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
-    HOXXES Support
-  </span>
-</div>
+              <span className="text-[10px] uppercase tracking-[0.35em] text-slate-400 sm:text-xs">
+                HOXXES Support
+              </span>
+            </div>
 
             <h1 className="mx-auto max-w-4xl text-center text-5xl font-semibold leading-[1.04] tracking-[-0.055em] sm:text-6xl md:mx-0 md:text-left lg:text-7xl">
               Here when
@@ -124,6 +123,18 @@ export default function SupportPage() {
           {supportChannels.map((item, index) => {
             const Icon = item.icon;
             const isExternal = item.href.startsWith("mailto:");
+            const isFeatured = item.number === "02";
+
+            const cardClassName = `
+              group flex h-full min-h-[350px] flex-col rounded-[26px]
+              border p-7 transition-all duration-500 ease-out
+              sm:p-8
+              ${
+                isFeatured
+                  ? "border-[#B7D994] bg-[#EAF4DC] shadow-[0_4px_18px_rgba(136,210,26,0.08)] hover:-translate-y-2 hover:border-[#88D21A] hover:shadow-[0_18px_40px_rgba(136,210,26,0.18)]"
+                  : "border-slate-200 bg-white hover:-translate-y-1 hover:border-slate-300 hover:shadow-[0_18px_40px_rgba(15,23,42,0.07)]"
+              }
+            `;
 
             const content = (
               <>
@@ -132,7 +143,13 @@ export default function SupportPage() {
                     {item.number}
                   </span>
 
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F0F7E7] text-[#5D9215] transition group-hover:bg-[#E5F2D5]">
+                  <span
+                    className={`flex h-12 w-12 items-center justify-center rounded-2xl transition-all duration-500 ${
+                      isFeatured
+                        ? "bg-[#DDEFCB] text-[#5D9215] group-hover:scale-110 group-hover:bg-[#88D21A] group-hover:text-white"
+                        : "bg-[#F1F5F9] text-slate-600 group-hover:bg-slate-200"
+                    }`}
+                  >
                     <Icon size={22} strokeWidth={1.7} />
                   </span>
                 </div>
@@ -142,7 +159,7 @@ export default function SupportPage() {
                     {item.eyebrow}
                   </p>
 
-                  <h3 className="mt-3 text-xl font-semibold tracking-tight sm:text-2xl">
+                  <h3 className="mt-3 text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl">
                     {item.title}
                   </h3>
 
@@ -151,18 +168,21 @@ export default function SupportPage() {
                   </p>
                 </div>
 
-                <div className="mt-8 flex items-center justify-between border-t border-slate-100 pt-5 text-sm font-semibold">
+                <div className="mt-8 flex items-center justify-between border-t border-slate-200/80 pt-5 text-sm font-semibold text-slate-900">
                   <span>{item.action}</span>
 
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 transition group-hover:border-[#88D21A] group-hover:bg-[#88D21A]">
+                  <span
+                    className={`flex h-9 w-9 items-center justify-center rounded-full border transition-all duration-300 ${
+                      isFeatured
+                        ? "border-[#B7D994] group-hover:border-[#88D21A] group-hover:bg-[#88D21A]"
+                        : "border-slate-200 group-hover:border-[#88D21A] group-hover:bg-[#88D21A]"
+                    }`}
+                  >
                     <ArrowUpRight size={17} />
                   </span>
                 </div>
               </>
             );
-
-            const cardClassName =
-              "group flex h-full min-h-[350px] flex-col rounded-[26px] border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#B7D994] hover:shadow-[0_18px_45px_rgba(15,23,42,0.07)] sm:p-8";
 
             return (
               <motion.article
@@ -170,7 +190,11 @@ export default function SupportPage() {
                 initial={{ opacity: 0, y: 18 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
-                transition={{ duration: 0.45, delay: index * 0.08 }}
+                transition={{
+                  duration: 0.55,
+                  delay: index * 0.12,
+                  ease: "easeOut",
+                }}
                 className="h-full"
               >
                 {isExternal ? (

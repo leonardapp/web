@@ -169,7 +169,7 @@ features: [
     },
   ],
   link: {
-    label: "eShop",
+    label: "Discover eShop",
     href: "https://order.hoxxes.app/store/a119d2d9-1b87-4b8f-8a60-efb4b56e5522",
     style: "primary",
   },
@@ -282,7 +282,7 @@ features: [
 
 
   link: {
-    label: "Shop ODS Displays",
+    label: "Shop ODS Stick",
     href: "/hardware",
     style: "primary",
   },
@@ -509,7 +509,7 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
             )}
             {module.id === "online-ordering" && (
               <a href="https://miniprogram.hoxxes.app/app/18839/a119d2d9-1b87-4b8f-8a60-efb4b56e5522" target="_blank" rel="noopener noreferrer" className={getExternalLinkClasses("outline")}>
-                Membership App
+                Try Membership App
               </a>
             )}
           </div>
