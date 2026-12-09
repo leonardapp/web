@@ -599,24 +599,80 @@ function QRStoryCard() {
           </div>
         </section>
 
-        <section className="flex min-w-0 flex-col rounded-[1.5rem] border border-slate-200/80 bg-[#fbfcf9] p-4 sm:p-5">
-          <div className="mb-4 flex items-center gap-3"><span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#eaf6d9] text-xs font-bold text-[#527f12]">03</span><div><p className="text-xs font-semibold uppercase tracking-wider text-[#5d9510]">Manage</p><h3 className="text-base font-semibold text-slate-900">Stay in Control</h3></div></div>
-          <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
-            <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-3"><div><p className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Back Office</p><p className="mt-1 text-sm font-semibold text-slate-900">QR Management</p></div><span className="rounded-full bg-[#eff8e4] px-2.5 py-1 text-[10px] font-semibold text-[#568611]">Active</span></div>
-            <div className="space-y-3 py-4">
-              <div className="rounded-xl bg-[#f7faF3] p-3"><p className="text-xs font-semibold text-slate-800">Static QR Code</p><p className="mt-1 text-[11px] leading-4 text-slate-500">Permanent code for each table</p></div>
-              <div className="rounded-xl bg-[#f7faF3] p-3"><p className="text-xs font-semibold text-slate-800">Temporary QR Code</p><p className="mt-1 text-[11px] leading-4 text-slate-500">Create a code whenever you need it</p></div>
-            </div>
-            <div className="grid grid-cols-2 gap-2 border-t border-slate-100 pt-3 text-[10px] font-medium text-slate-600"><span>✓ Instant activation</span><span>✓ 4 download styles</span><span>✓ One-click copy</span><span>✓ Delete anytime</span></div>
-          </div>
-          <p className="mt-4 text-sm leading-6 text-slate-600">No technical assistance. No waiting. Full control from your Back Office.</p>
-          <a href="https://qr.hoxxes.app/qr/SSI904ZSF640" target="_blank" rel="noopener noreferrer" className={`${getExternalLinkClasses("primary")} mt-auto lg:self-center`}>
-            Explore Live Menu
-          </a>
-        </section>
+<section className="flex min-w-0 flex-col rounded-[1.5rem] border border-slate-200/80 bg-[#fbfcf9] p-4 sm:p-5">
+  <div className="mb-4 flex items-center gap-3">
+    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#eaf6d9] text-xs font-bold text-[#527f12]">03</span>
+    <div>
+      <p className="text-xs font-semibold uppercase tracking-wider text-[#5d9510]">Manage</p>
+      <h3 className="text-base font-semibold text-slate-900">Stay in Control</h3>
+    </div>
+  </div>
+
+  <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+    <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
+      <div>
+        <p className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Back Office</p>
+        <p className="mt-1 text-sm font-semibold text-slate-900">QR Management</p>
       </div>
-    </article>
-  );
+      <span className="rounded-full bg-[#eff8e4] px-2.5 py-1 text-[10px] font-semibold text-[#568611]">Active</span>
+    </div>
+
+    <div className="space-y-3 py-4">
+      <div className="rounded-xl bg-[#f7faF3] p-3">
+        <p className="text-xs font-semibold text-slate-800">Static QR Code</p>
+        <p className="mt-1 text-[11px] leading-4 text-slate-500">Permanent code for each table</p>
+      </div>
+      <div className="rounded-xl bg-[#f7faF3] p-3">
+        <p className="text-xs font-semibold text-slate-800">Temporary QR Code</p>
+        <p className="mt-1 text-[11px] leading-4 text-slate-500">Create a code whenever you need it</p>
+      </div>
+    </div>
+
+    <div className="grid grid-cols-2 gap-2 border-t border-slate-100 pt-3 text-[10px] font-medium text-slate-600">
+      <span>✓ Instant activation</span>
+      <span>✓ 4 download styles</span>
+      <span>✓ One-click copy</span>
+      <span>✓ Delete anytime</span>
+    </div>
+  </div>
+
+  <p className="mt-4 text-sm leading-6 text-slate-600">
+    No technical assistance. No waiting. Full control from your Back Office.
+  </p>
+  <div className="mt-auto flex flex-col items-center gap-3 pt-6">
+  <p className="pt-2 text-center text-[10px] font-bold uppercase tracking-[0.16em] text-[#5d9510]">
+    Scan to Explore the Menu
+  </p>
+
+  <a
+    href="https://qr.hoxxes.app/qr/SSI904ZSF640"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Open HOXXES Digital Menu"
+    className="rounded-xl border border-slate-200 bg-white p-2 shadow-sm transition hover:shadow-md"
+  >
+    <img
+      src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fqr.hoxxes.app%2Fqr%2FSSI904ZSF640"
+      alt="HOXXES Digital Menu QR Code"
+      width={100}
+      height={100}
+      className="h-24 w-24"
+    />
+  </a>
+
+  <a
+    href="https://qr.hoxxes.app/qr/SSI904ZSF640"
+    target="_blank"
+    rel="noopener noreferrer"
+    className={`${getExternalLinkClasses("primary")} lg:self-center`}
+  >
+    Explore Live Menu
+  </a>
+</div>
+</section>
+</div>
+</article>
+);
 }
 
 export default function SoftwarePage() {
