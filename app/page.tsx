@@ -778,7 +778,6 @@ Back Office and HQ Management.
               title: "Payment Terminal Integration",
               description: "Connected payment workflow",
               icon: "payment",
-              comingSoon: true,
             },
           ].map((item, index) => (
             <motion.div
@@ -787,17 +786,9 @@ Back Office and HQ Management.
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.4, delay: index * 0.06 }}
-              className={`group relative flex min-h-[150px] flex-col items-center justify-center rounded-2xl border bg-white p-4 text-center transition duration-300 hover:-translate-y-1 hover:shadow-md sm:p-5 ${
-                item.comingSoon
-                  ? "border-dashed border-slate-300 bg-slate-50/80"
-                  : "border-slate-200/80 hover:border-[#88d21a]/50"
-              }`}
+              className="group relative flex min-h-[150px] flex-col items-center justify-center rounded-2xl border border-slate-200/80 bg-white p-4 text-center transition duration-300 hover:-translate-y-1 hover:border-[#88d21a]/50 hover:shadow-md sm:p-5"
             >
-              <div className={`flex h-10 w-10 items-center justify-center rounded-xl ${
-                item.comingSoon
-                  ? "bg-slate-100 text-slate-500"
-                  : "bg-[#f5fce9] text-[#52820f] group-hover:bg-[#88d21a]/20"
-              }`}>
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#f5fce9] text-[#52820f] group-hover:bg-[#88d21a]/20">
                 {item.icon === "kitchen" && (
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" className="h-5 w-5" aria-hidden="true">
                     <rect x="3" y="4" width="18" height="13" rx="2" />
@@ -854,11 +845,7 @@ Back Office and HQ Management.
                 {item.description}
               </p>
 
-              {item.comingSoon && (
-                <span className="mt-3 inline-flex rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-wider text-amber-700">
-                  Coming Soon
-                </span>
-              )}
+              
             </motion.div>
           ))}
 

@@ -290,19 +290,31 @@ features: [
 
 
 {
-    id: "kiosk-payment-integration",
-    eyebrow: "HOXXES Kiosk Payment Integration",
-    title: "Accept card payments directly at your kiosk.",
-    description:
-      "Connect compatible bank payment terminals to HOXXES self-service kiosks through HOXXES Payment Bridge, allowing customers to pay by card during the kiosk ordering process.",
-    image: "https://hoxxes.app/images/payment-intg2.png",
-    imageAlt: "HOXXES kiosk connected to a bank payment terminal",
-    features: [
-      { title: "Bank terminal connection", description: "Link compatible bank payment terminals with HOXXES self-service kiosks through HOXXES Payment Bridge." },
-      { title: "Card payment at checkout", description: "Allow customers to complete kiosk orders by paying with a bank card at the connected terminal." },
-      { title: "Integrated payment flow", description: "Connect the kiosk checkout with the supported terminal and bank integration configuration." },
-    ],
-  },
+  id: "payment-integration",
+  eyebrow: "HOXXES Payment Integration",
+  title: "Connect payment terminals to your HOXXES system.",
+  description:
+    "Integrate compatible bank POS terminals with HOXXES through HOXXES Payment Bridge, enabling seamless card payments across supported self-service kiosks and POS systems.",
+  image: "https://hoxxes.app/images/payment-intg2.png",
+  imageAlt: "HOXXES system connected to a bank payment terminal",
+  features: [
+    {
+      title: "Multiple bank terminal integrations",
+      description:
+        "Connect compatible payment terminals from supported banks with your HOXXES system."
+    },
+    {
+      title: "Integrated card payments",
+      description:
+        "Enable customers to complete transactions using bank cards through connected payment terminals."
+    },
+    {
+      title: "Unified payment workflow",
+      description:
+        "Connect payment processing with supported HOXXES kiosk and POS workflows through HOXXES Payment Bridge."
+    },
+  ],
+},
 
 {
   id: "fiscalization",
