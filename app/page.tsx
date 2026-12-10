@@ -326,6 +326,31 @@ Back Office and HQ Management.
               <p className="mt-1 text-xs text-slate-500">Place orders directly</p>
             </div>
           </div>
+          {/* PRODUCT & ORDER NOTES */}
+<div className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-3 shadow-sm sm:gap-4 sm:p-4">
+  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#f5fce9] text-[#52820f]">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="h-5 w-5"
+    >
+      <path d="M12 20h9" />
+      <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L8 18l-4 1 1-4Z" />
+    </svg>
+  </div>
+  <div>
+    <h4 className="text-sm font-semibold text-[#17210c]">
+      Product & Order Notes
+    </h4>
+    <p className="mt-1 text-xs text-slate-500">
+      Add notes to individual products or the entire order.
+    </p>
+  </div>
+</div>
 
           {/* WAITER */}
           <div className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-3 shadow-sm sm:gap-4 sm:p-4">

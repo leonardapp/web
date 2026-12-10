@@ -148,24 +148,24 @@ features: [
   eyebrow: "Online Ordering",
   title: "Your own branded eShop & Mini App.",
   description:
-    "Get a dedicated eShop for delivery and pickup orders, plus a Mini App for membership, vouchers, digital wallet and points, with map-based delivery zones.",
+    "Launch your own branded eShop for delivery and pickup orders. Customize promotional buttons with your preferred titles and destination links, showcase your brand with a hero slider featuring up to five images, and offer customers a seamless online ordering experience.",
   image: "https://hoxxes.app/images/online-ordering-new.png",
   imageAlt: "HOXXES branded eShop and customer Mini App",
   features: [
     {
-      title: "Dedicated eShop",
+      title: "Dedicated Branded eShop",
       description:
-        "Share your link anywhere and receive direct delivery and pickup orders in HOXXES.",
+        "Get your own eShop for direct delivery and pickup orders. Customize promotional buttons with your preferred titles and destination links, and showcase up to five images in a visual hero slider.",
     },
     {
       title: "Customer Mini App",
       description:
-        "Membership, vouchers, digital wallet and points history in one place.",
+        "Bring membership, vouchers, digital wallet and points history together in one convenient customer experience.",
     },
     {
       title: "Delivery & Pickup",
       description:
-        "Offer pickup and delivery within your predefined map area.",
+        "Define your delivery zones directly on the map and let customers choose between delivery and pickup when placing their orders.",
     },
   ],
   link: {
@@ -176,19 +176,36 @@ features: [
 },
 
 {
-    id: "delivery-integrations",
-    eyebrow: "Third-Party Order Management",
-    title: "Manage third-party orders with separate reporting.",
-    description:
-      "Process third-party orders directly through HOXXES by selecting the delivery channel, specifying the recipient and adding the ordered products. These orders bypass the standard POS checkout process and are recorded in a separate third-party sales report.",
-    image: "https://hoxxes.app/images/delivery-Integration3.png",
-    imageAlt: "HOXXES third-party order management",
-    features: [
-      { title: "Dedicated order workflow", description: "Select the delivery channel, specify the recipient and add the products included in the order." },
-      { title: "POS checkout bypass", description: "Process third-party orders without going through the standard cash register closing process." },
-      { title: "Separate sales reporting", description: "Keep third-party orders in a dedicated report, separate from regular POS sales and daily shift reports." },
-    ],
-  },
+  id: "delivery-integrations",
+  eyebrow: "Delivery Order Management",
+  title: "Manage integrated delivery and third-party orders in one platform.",
+  description:
+    "Receive orders directly from delivery platforms already integrated into HOXXES by simply activating the available integrations, or manually register orders from other third-party delivery channels. Manage all third-party orders through a dedicated workflow and track them separately from regular POS sales.",
+  image: "https://hoxxes.app/images/delivery-Integration3.png",
+  imageAlt: "HOXXES third-party order management",
+  features: [
+    {
+      title: "Integrated Delivery Platforms",
+      description:
+        "Activate available delivery platform integrations and receive orders automatically and directly in HOXXES.",
+    },
+    {
+      title: "Manual Third-Party Orders",
+      description:
+        "Add other delivery channels manually, specify the recipient and enter the products included in each order.",
+    },
+    {
+      title: "Dedicated Order Workflow",
+      description:
+        "Process third-party orders without going through the standard POS checkout and cash register closing process.",
+    },
+    {
+      title: "Separate Sales Reporting",
+      description:
+        "Track third-party orders in dedicated reports, separately from regular POS sales and daily shift reports.",
+    },
+  ],
+},
 
 {
   id: "kds",
@@ -464,6 +481,8 @@ function getExternalLinkClasses(
 }
 
 function ModuleCard({ module }: { module: SoftwareModule }) {
+  const [showIntegrations, setShowIntegrations] = useState(false);
+
   return (
     <article
       id={module.id}
@@ -490,6 +509,7 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
         <h2 className="text-xl font-semibold leading-snug tracking-tight text-slate-900 sm:text-[1.4rem]">
           {module.title}
         </h2>
+
         <p className="mt-3 text-sm leading-6 text-slate-600">
           {module.description}
         </p>
@@ -500,9 +520,14 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
               <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#f1f9e6] text-[11px] font-semibold text-[#568611]">
                 {String(index + 1).padStart(2, "0")}
               </span>
+
               <div>
-                <h3 className="text-sm font-semibold leading-5 text-slate-900">{feature.title}</h3>
-                <p className="mt-1 text-[13px] leading-5 text-slate-500 sm:text-sm sm:leading-6">{feature.description}</p>
+                <h3 className="text-sm font-semibold leading-5 text-slate-900">
+                  {feature.title}
+                </h3>
+                <p className="mt-1 text-[13px] leading-5 text-slate-500 sm:text-sm sm:leading-6">
+                  {feature.description}
+                </p>
               </div>
             </div>
           ))}
@@ -511,21 +536,68 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
         {module.link && (
           <div className="mt-auto flex flex-col items-stretch gap-2.5 border-t border-slate-100 pt-6 sm:flex-row sm:flex-wrap lg:items-center lg:justify-center">
             {module.link.href.startsWith("http") ? (
-              <a href={module.link.href} target="_blank" rel="noopener noreferrer" className={getExternalLinkClasses(module.link.style ?? "secondary")}>
+              <a
+                href={module.link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={getExternalLinkClasses(
+                  module.link.style ?? "secondary",
+                )}
+              >
                 {module.link.label}
               </a>
             ) : (
-              <Button href={module.link.href} variant={module.link.style ?? "secondary"} className="min-h-11 px-5">
+              <Button
+                href={module.link.href}
+                variant={module.link.style ?? "secondary"}
+                className="min-h-11 px-5"
+              >
                 {module.link.label}
               </Button>
             )}
+
             {module.id === "online-ordering" && (
-              <a href="https://miniprogram.hoxxes.app/app/18839/a119d2d9-1b87-4b8f-8a60-efb4b56e5522" target="_blank" rel="noopener noreferrer" className={getExternalLinkClasses("outline")}>
+              <a
+                href="https://miniprogram.hoxxes.app/app/18839/a119d2d9-1b87-4b8f-8a60-efb4b56e5522"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={getExternalLinkClasses("outline")}
+              >
                 Try Membership App
               </a>
             )}
           </div>
         )}
+
+        {module.id === "delivery-integrations" && (
+  <div className="mt-auto flex flex-col items-center border-t border-slate-100 pt-6">
+    <button
+      type="button"
+      onClick={() => setShowIntegrations((prev) => !prev)}
+      aria-expanded={showIntegrations}
+      className={getExternalLinkClasses("outline")}
+    >
+      {showIntegrations
+        ? "Hide Integrated Platforms"
+        : "Check Integrated Platforms"}
+    </button>
+{showIntegrations && (
+  <div className="mt-4 flex w-full flex-col items-center justify-center gap-3 rounded-2xl border border-slate-100 bg-white p-5">
+    <img
+      src="https://hoxxes.app/images/wolt-logo.png"
+      alt="Wolt"
+      className="h-10 w-auto object-contain"
+    />
+
+    <span className="inline-flex items-center gap-2 rounded-full bg-amber-50 px-3 py-1.5 text-xs font-medium text-amber-700">
+      <span className="h-2 w-2 animate-pulse rounded-full bg-amber-500" />
+      Awaiting Confirmation
+    </span>
+  </div>
+)}
+  </div>
+)}
+           
       </div>
     </article>
   );
@@ -571,6 +643,7 @@ function QRStoryCard() {
             {[
               ["Browse the Menu", "Explore products, options and prices."],
               ["Order at the Table", "Send orders directly to your team."],
+              ["Product & Order Notes", "Add special instructions to individual products or the entire order."],
               ["Call Your Waiter", "Request assistance when needed."],
               ["View Your Bill", "Keep track of the table bill."],
             ].map(([title, description]) => (
