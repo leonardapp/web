@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { useMemo, useState } from "react";
 import Header from "@/components/Header";
+import { Ruler } from "lucide-react";
 
 type HardwareCategory =
   | "All Hardware"
@@ -458,29 +459,45 @@ fast food business, pizzeria or bakery.
                           </p>
                         </div>
 
-                        <button
-  type="button"
-  onClick={() => setSelectedProduct(item)}
-  className="mb-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-black/10 text-[#171914] transition hover:border-[#88d21a] hover:bg-[#88d21a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
-  aria-label={`View details for ${item.title} ${item.subtitle}`}
-  title="View product details"
->
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    width="19"
-    height="19"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.8"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    aria-hidden="true"
-  >
-    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
-    <circle cx="12" cy="12" r="3" />
-  </svg>
-</button>
+                        <div className="mb-0.5 flex shrink-0 items-center gap-2">
+                          <button
+                            type="button"
+                            onClick={() => setSelectedProduct(item)}
+                            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/10 text-[#171914] transition hover:border-[#88d21a] hover:bg-[#88d21a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
+                            aria-label={`View details for ${item.title} ${item.subtitle}`}
+                            title="View product details"
+                          >
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="19"
+                              height="19"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="1.8"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              aria-hidden="true"
+                            >
+                              <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
+                              <circle cx="12" cy="12" r="3" />
+                            </svg>
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={() => setDimensionsProduct(item)}
+                            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/10 text-[#171914] transition hover:border-[#88d21a] hover:bg-[#88d21a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
+                            aria-label={`View dimensions for ${item.title}`}
+                            title="View product dimensions"
+                          >
+                            <Ruler
+                              size={19}
+                              strokeWidth={1.8}
+                              aria-hidden="true"
+                            />
+                          </button>
+                        </div>
                       </div>
 
                       <div className="mt-5 border-t border-black/[0.07] pt-4">
@@ -511,14 +528,6 @@ fast food business, pizzeria or bakery.
                           </Link>
                         </div>
 
-                        <button
-                          type="button"
-                          onClick={() => setDimensionsProduct(item)}
-                          className="mt-3 inline-flex items-center gap-2 text-xs font-semibold tracking-wide text-black/50 transition hover:text-[#527f0e] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
-                        >
-                          View dimensions
-                          <span aria-hidden="true">↗</span>
-                        </button>
                       </div>
                     </div>
                   </motion.article>
