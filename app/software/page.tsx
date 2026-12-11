@@ -569,7 +569,8 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
           </div>
         )}
 
-        {module.id === "delivery-integrations" && (
+        
+{module.id === "delivery-integrations" && (
   <div className="mt-auto flex flex-col items-center border-t border-slate-100 pt-6">
     <button
       type="button"
@@ -581,22 +582,24 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
         ? "Hide Integrated Platforms"
         : "Check Integrated Platforms"}
     </button>
-{showIntegrations && (
-  <div className="mt-4 flex w-full flex-col items-center justify-center gap-3 rounded-2xl border border-slate-100 bg-white p-5">
-    <img
-      src="https://hoxxes.app/images/wolt-logo.png"
-      alt="Wolt"
-      className="h-10 w-auto object-contain"
-    />
 
-    <span className="inline-flex items-center gap-2 rounded-full bg-amber-50 px-3 py-1.5 text-xs font-medium text-amber-700">
-      <span className="h-2 w-2 animate-pulse rounded-full bg-amber-500" />
-      Awaiting Confirmation
-    </span>
+    {showIntegrations && (
+      <div className="mt-4 flex w-full flex-col items-center justify-center gap-3 rounded-2xl border border-slate-100 bg-white p-5">
+        <img
+          src="https://hoxxes.app/images/wolt-logo.png"
+          alt="Wolt"
+          className="h-10 w-auto object-contain"
+        />
+
+        <span className="inline-flex items-center gap-2 rounded-full bg-green-50 px-3 py-1.5 text-xs font-medium text-green-700">
+          <span className="h-2 w-2 rounded-full bg-green-500" />
+          Integration Available
+        </span>
+      </div>
+    )}
   </div>
 )}
-  </div>
-)}
+
            
       </div>
     </article>
