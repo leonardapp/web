@@ -1460,10 +1460,10 @@ Back Office and HQ Management.
       </h2>
 
       <p className="mt-5 text-slate-500 max-w-2xl mx-auto leading-7">
-        Find answers about HOXXES Restaurant & Retail Operating System,
-        including POS, QR Ordering, Self-Service Kiosks, Kitchen Display
-        System (KDS), hardware, integrations and cloud management.
-      </p>
+  Find answers about HOXXES, The Operating System for Gastronomy,
+  including POS, QR Ordering, Self-Service Kiosks, Kitchen Display
+  System (KDS), hardware, integrations and cloud management.
+</p>
 
     </div>
 
@@ -1480,9 +1480,10 @@ Back Office and HQ Management.
         </summary>
 
         <p className="mt-5 text-slate-500 leading-7">
-          HOXXES is a Restaurant & Retail Operating System that combines
-          POS, Self-Service Kiosks, Kitchen Display System (KDS), QR Ordering,
-          Online Ordering, Analytics and AI into one unified platform.
+          HOXXES is the Operating System for Gastronomy, combining
+POS, Self-Service Kiosks, Kitchen Display System (KDS),
+QR Ordering, Online Ordering, Analytics and AI into one
+unified platform.
         </p>
       </details>
 
@@ -1513,8 +1514,8 @@ Back Office and HQ Management.
         </summary>
 
         <p className="mt-5 text-slate-500 leading-7">
-          Yes. Manage restaurants and retail locations from one centralized
-          HQ Control Center with real-time synchronization.
+          Yes. Manage multiple restaurant and café locations from
+one centralized HQ Control Center with real-time synchronization.
         </p>
       </details>
 
@@ -1604,7 +1605,7 @@ Back Office and HQ Management.
       {/* 9 */}
       <details className="group py-7">
         <summary className="flex cursor-pointer list-none items-center justify-between text-lg font-medium">
-          Is HOXXES suitable for retail businesses?
+          Does HOXXES support inventory management?
 
           <span className="text-3xl font-light text-slate-400 transition-transform duration-300 group-open:rotate-45">
             +
@@ -1612,8 +1613,10 @@ Back Office and HQ Management.
         </summary>
 
         <p className="mt-5 text-slate-500 leading-7">
-          Yes. Besides restaurants, HOXXES supports retail businesses with
-          POS, inventory management, online ordering and centralized operations.
+          Yes. HOXXES provides inventory management
+tools to help gastronomy businesses monitor
+stock, manage ingredients and maintain
+better control over their operations.
         </p>
       </details>
 
@@ -1708,8 +1711,9 @@ Back Office and HQ Management.
         </summary>
 
         <p className="mt-5 text-slate-500 leading-7">
-          HOXXES is designed for restaurants, cafés, bars, bakeries,
-          fast-food chains, hotels and retail businesses.
+          HOXXES is designed for restaurants, cafés,
+coffee shops, bars, bakeries, pastry shops,
+pizzerias and fast-food businesses.
         </p>
       </details>
 
