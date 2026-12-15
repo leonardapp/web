@@ -109,10 +109,10 @@ export default function Footer() {
               </Link>
 
               <Link
-                href="/hardware"
+                href="/devices"
                 className="text-slate-500 hover:text-slate-900 transition-colors"
               >
-                Hardware
+                Devices
               </Link>
 
               <Link

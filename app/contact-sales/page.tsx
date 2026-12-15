@@ -12,9 +12,9 @@ const salesSolutions = [
   },
   {
     number: "02",
-    title: "POS & Hardware",
+    title: "POS & Devices",
     description:
-      "Plan the right combination of POS devices, self-service kiosks and operational hardware.",
+      "Plan the right combination of POS devices, self-service kiosks and operational devices.",
   },
   {
     number: "03",

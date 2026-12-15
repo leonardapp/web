@@ -153,7 +153,7 @@ export default function CheckoutContent({
 
     setLoading(true);
     try {
-      const response = await fetch("/api/hardware-order", {
+      const response = await fetch("/api/device-order", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -212,10 +212,10 @@ export default function CheckoutContent({
             Please add a product before proceeding to checkout.
           </p>
           <Link
-            href="/hardware"
+            href="/devices"
             className="mt-8 inline-flex rounded-full bg-[#88d21a] px-8 py-4 font-medium text-[#17210c] hover:bg-[#76b915]"
           >
-            Explore Hardware
+            Explore Devices
           </Link>
         </main>
       </div>
@@ -238,10 +238,10 @@ export default function CheckoutContent({
         <div className="mx-auto grid max-w-7xl gap-10 px-6 pb-24 pt-28 lg:grid-cols-3">
           <section className="rounded-3xl bg-white p-6 shadow-sm sm:p-10 lg:col-span-2">
             <h1 className="text-3xl font-semibold sm:text-4xl">
-              Complete Your Hardware Order
+              Complete Your Device Order
             </h1>
             <p className="mt-3 text-slate-500">
-              Complete the information below to submit your hardware order. A
+              Complete the information below to submit your device order. A
               member of the HOXXES Sales Team will contact you to confirm
               availability and the next steps.
             </p>
@@ -356,12 +356,12 @@ export default function CheckoutContent({
               {error && <div role="alert" className="mt-6 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">{error}</div>}
 
               <button type="button" onClick={submitOrder} disabled={loading || items.length === 0} className="mt-8 w-full rounded-full bg-[#88d21a] py-4 font-medium text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60">
-                {loading ? "Submitting..." : "Submit Hardware Request"}
+                {loading ? "Submitting..." : "Submit Device Request"}
               </button>
               <p className="mt-5 text-center text-sm leading-relaxed text-slate-500">
                 By submitting this order, you acknowledge that availability, payment details and fulfillment will be confirmed by the HOXXES Sales Team.
               </p>
-              <Link href="/hardware" className="mt-6 block text-center text-slate-600 transition hover:text-[#52820f] hover:underline">Continue Shopping</Link>
+              <Link href="/devices" className="mt-6 block text-center text-slate-600 transition hover:text-[#52820f] hover:underline">Continue Shopping</Link>
               <Link href="/cart" className="mt-3 block text-center text-sm text-slate-500 hover:underline">Return to Cart</Link>
             </div>
           </aside>

@@ -16,12 +16,12 @@ export async function generateMetadata({
   const product = products.find((item) => item.slug === slug);
 
   if (!product) {
-    return { title: "Hardware Product Not Found", robots: { index: false, follow: false } };
+    return { title: "Device Product Not Found", robots: { index: false, follow: false } };
   }
 
-  const title = `${product.title} | HOXXES Hardware`;
+  const title = `${product.title} | HOXXES Devices`;
   const description = `${product.subtitle}. ${product.description}`;
-  const canonical = `/hardware/${product.slug}`;
+  const canonical = `/devices/${product.slug}`;
 
   return {
     title,

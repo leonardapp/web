@@ -64,7 +64,7 @@ export default function ProductClient({ product }: Props) {
             <div>
 
               <div className="text-sm uppercase tracking-[0.3em] text-emerald-600">
-                HOXXES Hardware
+                HOXXES Devices
               </div>
 
               <h1 className="mt-4 text-4xl md:text-5xl xl:text-6xl font-semibold tracking-tight">

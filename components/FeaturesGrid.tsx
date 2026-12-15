@@ -84,11 +84,11 @@ const features = [
     href: "/software",
   },
   {
-    title: "Hardware",
+    title: "Devices",
     description:
       "Equip your business with POS terminals, self-service kiosks and Android KDS devices.",
     image: "https://hoxxes.app/images/hardware1.png",
-    href: "/hardware",
+    href: "/devices",
   },
 ];
 
@@ -299,7 +299,7 @@ export default function HomeFeatures() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-500 sm:text-base">
-            From sales and ordering to hardware, kitchen operations
+            From sales and ordering to devices, kitchen operations
             and integrations — everything works together through HOXXES.
           </p>
         </div>
@@ -363,7 +363,7 @@ export default function HomeFeatures() {
                       : 0;
 
               const isActive = index === mobileIndex;
-              const isHardware = item.title === "Hardware";
+              const isDevices = item.title === "Devices";
 
               return (
                 <Link
@@ -424,12 +424,12 @@ export default function HomeFeatures() {
                   {/* Image overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/10" />
 
-                  {/* Hardware highlight */}
-                  {isHardware && (
+                  {/* Devices highlight */}
+                  {isDevices && (
                     <div className="absolute left-4 top-4 z-20">
                       <span className="inline-flex items-center gap-1.5 rounded-full border border-white/40 bg-black/40 px-3 py-1.5 text-[9px] font-bold uppercase tracking-[0.15em] text-white backdrop-blur-lg">
                         <span className="h-1.5 w-1.5 rounded-full bg-[#88D21A]" />
-                        Hardware Shop
+                        Devices Shop
                       </span>
                     </div>
                   )}
@@ -528,10 +528,10 @@ export default function HomeFeatures() {
 
               <div className="absolute inset-x-0 bottom-0 z-10 h-[38%] bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
 
-              {item.title === "Hardware" && (
+              {item.title === "Devices" && (
                 <div className="absolute left-4 top-4 z-20">
                   <span className="inline-flex items-center rounded-full border border-white/35 bg-black/35 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur-md sm:text-[10px]">
-                    Hardware Shop
+                    Devices Shop
                   </span>
                 </div>
               )}

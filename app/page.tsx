@@ -113,7 +113,7 @@ export default function HomePage() {
       variants={fadeUp}
       className="mt-6 text-sm sm:text-base md:text-lg text-slate-500 max-w-2xl mx-auto leading-relaxed"
     >
-      One ecosystem. Software. Hardware. Intelligence.
+      One ecosystem. Software. Devices. Intelligence.
       <br />
 POS, Mobile Ordering, Self-Service Kiosk, QR & Online Ordering,
 Kitchen Display System, Order Display System, Inventory,
@@ -131,7 +131,7 @@ Back Office and HQ Management.
     </div>
 
     <div className="mt-1 text-sm text-slate-500">
-      Full platform access. Hardware sold separately.
+      Full platform access. Devices sold separately.
     </div>
   </div>
 
@@ -142,8 +142,8 @@ Back Office and HQ Management.
       Explore Platform
     </Button>
 
-    <Button href="/hardware" variant="outline">
-      Hardware Shop
+    <Button href="/devices" variant="outline">
+      Devices Shop
     </Button>
   </div>
   {/* CUSTOMER LOGOS */}
@@ -1432,8 +1432,8 @@ Back Office and HQ Management.
             Start Advertising
           </Button>
 
-          <Button href="/hardware" variant="outline">
-            Hardware Shop
+          <Button href="/devices" variant="outline">
+            Devices Shop
           </Button>
         </div>
       </motion.div>
@@ -1462,7 +1462,7 @@ Back Office and HQ Management.
       <p className="mt-5 text-slate-500 max-w-2xl mx-auto leading-7">
   Find answers about HOXXES, The Operating System for Gastronomy,
   including POS, QR Ordering, Self-Service Kiosks, Kitchen Display
-  System (KDS), hardware, integrations and cloud management.
+  System (KDS), devices, integrations and cloud management.
 </p>
 
     </div>
@@ -1589,7 +1589,7 @@ one centralized HQ Control Center with real-time synchronization.
       {/* 8 */}
       <details className="group py-7">
         <summary className="flex cursor-pointer list-none items-center justify-between text-lg font-medium">
-          Can I use my own hardware?
+          Can I use my own devices?
 
           <span className="text-3xl font-light text-slate-400 transition-transform duration-300 group-open:rotate-45">
             +
@@ -1598,7 +1598,7 @@ one centralized HQ Control Center with real-time synchronization.
 
         <p className="mt-5 text-slate-500 leading-7">
           Yes. HOXXES supports compatible Android devices together with
-          enterprise hardware including POS terminals, kiosks and kitchen displays.
+          enterprise devices including POS terminals, kiosks and kitchen displays.
         </p>
       </details>
 

@@ -265,7 +265,7 @@ export default function DownloadCenter() {
             </h2>
 
             <p className="mt-4 max-w-xl text-sm leading-7 text-slate-300">
-              Explore the HOXXES software ecosystem and the hardware options
+              Explore the HOXXES software ecosystem and the device options
               designed to support your gastronomy operation.
             </p>
           </div>
@@ -279,10 +279,10 @@ export default function DownloadCenter() {
             </Link>
 
             <Link
-              href="/hardware"
+              href="/devices"
               className="inline-flex w-full items-center justify-between gap-5 border-b border-white/20 pb-3 text-sm font-semibold text-white transition hover:border-[#88D21A] hover:text-[#A9E65A]"
             >
-              Explore hardware <ArrowUpRight size={17} />
+              Explore devices <ArrowUpRight size={17} />
             </Link>
           </div>
         </div>

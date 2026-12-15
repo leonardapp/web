@@ -68,7 +68,7 @@ const modules: SoftwareModule[] = [
   ],  
   link: {
   label: "Shop POS Terminals",
-  href: "/hardware/pos-terminal",
+  href: "/devices/pos-terminal",
   style: "primary",
 },
 },
@@ -122,7 +122,7 @@ features: [
 
   link: {
     label: "Shop Kiosk",
-    href: "/hardware/kiosk-slim",
+    href: "/devices/kiosk-slim",
     style: "primary",
   },
 },
@@ -239,7 +239,7 @@ features: [
 
   link: {
     label: "Shop KDS Displays",
-    href: "/hardware/kds-display",
+    href: "/devices/kds-display",
     style: "primary",
   },
 },
@@ -300,7 +300,7 @@ features: [
 
   link: {
     label: "Shop ODS Stick",
-    href: "/hardware",
+    href: "/devices",
     style: "primary",
   },
 },
@@ -345,7 +345,7 @@ features: [
     {
       title: "Traditional fiscal cash registers",
       description:
-        "Connect certified fiscal cash registers through authorized operators, with dedicated hardware and an annual subscription."
+        "Connect certified fiscal cash registers through authorized operators, with dedicated devices and an annual subscription."
     },
     {
       title: "Dedicated SEF application",
@@ -986,11 +986,11 @@ export default function SoftwarePage() {
     <div className="relative border-t border-white/10 px-6 py-7 sm:px-10 sm:py-8 lg:px-14">
       <div className="mx-auto flex max-w-xl flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
         <Button
-          href="/hardware"
+          href="/devices"
           variant="primary"
           className="min-h-12 flex-1 px-6 py-3.5"
         >
-          Hardware Shop
+          Devices Shop
         </Button>
 
         <Button

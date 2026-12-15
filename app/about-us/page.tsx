@@ -145,7 +145,7 @@ function AboutFooter() {
 
             <div className="mt-5 flex flex-col gap-3 text-sm">
               <Link href="/software" className="text-slate-500 transition-colors hover:text-slate-900">Software</Link>
-              <Link href="/hardware" className="text-slate-500 transition-colors hover:text-slate-900">Hardware</Link>
+              <Link href="/devices" className="text-slate-500 transition-colors hover:text-slate-900">Devices</Link>
               <Link href="/pricing" className="text-slate-500 transition-colors hover:text-slate-900">Pricing</Link>
               <Link href="/request-demo" className="text-slate-500 transition-colors hover:text-slate-900">Request Demo</Link>
             </div>
@@ -220,7 +220,7 @@ export default function AboutPage() {
 
             <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-slate-500 sm:text-lg md:text-xl">
               Technology platform built exclusively for the
-              gastronomy industry. We bring software, hardware and digital
+              gastronomy industry. We bring software, devices and digital
               solutions together in one connected ecosystem — helping
               restaurants streamline operations, connect every part of
               their business and deliver exceptional guest experiences.
@@ -239,10 +239,10 @@ export default function AboutPage() {
               </Link>
 
               <Link
-                href="/hardware"
+                href="/devices"
                 className="rounded-full border border-[#88d21a] px-7 py-3 text-center text-sm font-medium text-[#26351a] transition duration-300 hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
               >
-                Hardware Shop
+                Devices Shop
               </Link>
             </div>
           </motion.div>

@@ -43,7 +43,7 @@ export default function OrderSuccessPage() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-xl text-base leading-7 text-slate-500 sm:text-lg">
-              Your HOXXES Hardware request has been submitted successfully.
+              Your HOXXES Device request has been submitted successfully.
               Our Sales Team will review your request and contact you
               regarding availability and the next steps.
             </p>
@@ -162,7 +162,7 @@ export default function OrderSuccessPage() {
           {/* Actions */}
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
             <Link
-              href="/hardware"
+              href="/devices"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-[#88d21a] px-8 py-4 font-medium text-[#26351a] transition hover:bg-[#88d21a] hover:text-[#17210c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
             >
               Continue Shopping

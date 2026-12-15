@@ -14,7 +14,7 @@ const BACKOFFICE_URL = "https://backoffice.hoxxes.app/#/login";
 
 const navLinks = [
   { href: "/software", label: "Software" },
-  { href: "/hardware", label: "Hardware" },
+  { href: "/devices", label: "Devices" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about-us", label: "About Us" },
   { href: "/contact-sales", label: "Contact Sales" },

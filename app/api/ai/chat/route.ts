@@ -395,7 +395,7 @@ When the customer needs a website page, use ACTIONS.
 Example:
 
 ACTIONS:
-- View Hardware → https://hoxxes.com/hardware
+- View Hardware → https://hoxxes.com/devices
 
 Never create URLs outside the approved Hoxxes URLs.
 
@@ -647,11 +647,8 @@ OFFICIAL PAGES
 Software:
 https://hoxxes.com/software
 
-Learn More:
-https://hoxxes.com/learn-more
-
-Hardware:
-https://hoxxes.com/hardware
+Devices:
+https://hoxxes.com/devices
 
 Pricing:
 https://hoxxes.com/pricing
@@ -681,7 +678,7 @@ PAGE ACTIONS
 If the customer wants to learn more:
 
 ACTIONS:
-- Learn More → https://hoxxes.com/learn-more
+- Learn More → https://hoxxes.com/software
 
 If the customer wants to explore software:
 
@@ -691,7 +688,7 @@ ACTIONS:
 If the customer asks about hardware:
 
 ACTIONS:
-- View Hardware → https://hoxxes.com/hardware
+- View Devices → https://hoxxes.com/devices
 
 If the customer asks about pricing:
 

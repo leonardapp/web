@@ -268,11 +268,11 @@ export async function POST(req: Request) {
 
     const html = `
       <div style="font-family:Arial,sans-serif;color:#17210c;max-width:900px;margin:auto">
-        <h2 style="color:#52820f">New HOXXES Hardware Order</h2>
-        <p>A new hardware order has been submitted.</p>
+        <h2 style="color:#52820f">New HOXXES Device Order</h2>
+        <p>A new device order has been submitted.</p>
 
         <h3>Order Information</h3>
-        <p><strong>Order Type:</strong> Hardware Order</p>
+        <p><strong>Order Type:</strong> Device Order</p>
         <p><strong>Payment Method:</strong> ${escapeHtml(paymentMethod)}</p>
 
         <hr/>
@@ -339,7 +339,7 @@ export async function POST(req: Request) {
         from: "HOXXES <info@hoxxes.com>",
         to: ["info@hoxxes.com"],
         reply_to: email,
-        subject: `New Hardware Order - ${orderItems.length} Product(s)`,
+        subject: `New Device Order - ${orderItems.length} Product(s)`,
         html,
       }),
     });
@@ -357,10 +357,10 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       success: true,
-      message: "Hardware order submitted successfully.",
+      message: "Device order submitted successfully.",
     });
   } catch (error) {
-    console.error("Hardware order error:", error);
+    console.error("Device order error:", error);
     return NextResponse.json(
       { error: "Internal Server Error" },
       { status: 500 }

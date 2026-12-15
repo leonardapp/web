@@ -7,14 +7,14 @@ import { useMemo, useState } from "react";
 import Header from "@/components/Header";
 import { Ruler } from "lucide-react";
 
-type HardwareCategory =
-  | "All Hardware"
+type DeviceCategory =
+  | "All Devices"
   | "Kiosks"
   | "POS Systems"
   | "Kitchen & Display"
   | "Interactive Displays";
 
-type HardwareItem = {
+type DeviceItem = {
   id: number;
   slug: string;
   anchor: string;
@@ -25,11 +25,11 @@ type HardwareItem = {
   leadTime?: string;
   image: string;
   description: string;
-  category: Exclude<HardwareCategory, "All Hardware">;
+  category: Exclude<DeviceCategory, "All Devices">;
   highlights: string[];
 };
 
-const hardware: HardwareItem[] = [
+const devices: DeviceItem[] = [
   {
     id: 1,
     slug: "kiosk-slim",
@@ -109,7 +109,7 @@ const hardware: HardwareItem[] = [
     id: 5,
     slug: "holo",
     anchor: "holo",
-    title: 'HoloBox"',
+    title: 'HoloBox',
     subtitle: '86" Windows Touchscreen Interactive Holographic Display',
     price: 10000,
     availability: "in-stock",
@@ -125,8 +125,8 @@ const hardware: HardwareItem[] = [
   },
 ];
 
-const categories: HardwareCategory[] = [
-  "All Hardware",
+const categories: DeviceCategory[] = [
+  "All Devices",
   "Kiosks",
   "POS Systems",
   "Kitchen & Display",
@@ -141,7 +141,7 @@ function formatPrice(price: number) {
   }).format(price);
 }
 
-function StockStatus({ item }: { item: HardwareItem }) {
+function StockStatus({ item }: { item: DeviceItem }) {
   const available = item.availability === "in-stock";
 
   return (
@@ -161,24 +161,24 @@ function StockStatus({ item }: { item: HardwareItem }) {
   );
 }
 
-export default function HardwarePage() {
+export default function DevicesPage() {
   const [activeCategory, setActiveCategory] =
-    useState<HardwareCategory>("All Hardware");
+    useState<DeviceCategory>("All Devices");
 
   const [search, setSearch] = useState("");
 
   const [selectedProduct, setSelectedProduct] =
-    useState<HardwareItem | null>(null);
+    useState<DeviceItem | null>(null);
 
   const [dimensionsProduct, setDimensionsProduct] =
-    useState<HardwareItem | null>(null);
+    useState<DeviceItem | null>(null);
 
-  const filteredHardware = useMemo(() => {
+  const filteredDevices = useMemo(() => {
     const term = search.trim().toLowerCase();
 
-    return hardware.filter((item) => {
+    return devices.filter((item) => {
       const matchesCategory =
-        activeCategory === "All Hardware" ||
+        activeCategory === "All Devices" ||
         item.category === activeCategory;
 
       const matchesSearch =
@@ -200,7 +200,7 @@ export default function HardwarePage() {
         <div className="absolute inset-0 -z-10">
           <img
             src="https://hoxxes.app/images/hero.png"
-            alt="HOXXES restaurant POS terminals, self-service kiosks and kitchen hardware"
+            alt="HOXXES restaurant POS terminals, self-service kiosks and kitchen devices"
             className="h-full w-full scale-[1.04] object-cover"
             style={{ objectPosition: "75% 20%" }}
           />
@@ -219,11 +219,11 @@ export default function HardwarePage() {
           >
             
               <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
-              HOXXES HARDWARE COLLECTION
+              HOXXES DEVICE COLLECTION
             </div>
 
             <h1 className="mt-7 text-center text-5xl font-semibold leading-[1.03] tracking-[-0.055em] sm:text-6xl md:text-7xl lg:text-left">
-              The hardware
+              The devices
               <span className="block text-[#88d21a]">
                 Built for Gastronomy.
               </span>
@@ -241,7 +241,7 @@ pizzerias and bakeries.
                 href="#products"
                 className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-7 font-semibold text-[#17210c] transition hover:bg-[#9be62c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               >
-                Explore Hardware
+                Explore Devices
                 <span aria-hidden="true">↓</span>
               </a>
             </div>
@@ -262,7 +262,7 @@ pizzerias and bakeries.
         <div className="mx-auto grid max-w-7xl gap-5 px-6 py-7 sm:grid-cols-3 sm:px-10 lg:px-12">
           {[
             [
-              "Purpose-built hardware",
+              "Purpose-built devices",
               "Technology designed for front-of-house and kitchen operations.",
             ],
             [
@@ -271,7 +271,7 @@ pizzerias and bakeries.
             ],
             [
               "Sales assistance",
-              "Talk to our team about hardware configuration and availability.",
+              "Talk to our team about device configuration and availability.",
             ],
           ].map(([title, text]) => (
             <div
@@ -302,15 +302,15 @@ pizzerias and bakeries.
           <div className="flex flex-col justify-between gap-6 text-center lg:flex-row lg:items-end lg:text-left">
             <div className="max-w-3xl">
               <p className="text-xs font-bold tracking-[0.2em] text-[#5e9210]">
-                PROFESSIONAL GASTRONOMY HARDWARE
+                PROFESSIONAL GASTRONOMY DEVICES
               </p>
 
               <h2 className="mt-4 text-center text-4xl font-semibold tracking-[-0.05em] sm:text-5xl lg:text-left">
-                The Right Hardware for Your Business.
+                The Right Devices for Your Business.
               </h2>
 
               <p className="mx-auto mt-4 max-w-2xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
-                Explore our hardware collection, compare available options
+                Explore our device collection, compare available options
 and choose the right technology for your restaurant, café,
 fast food business, pizzeria or bakery.
               </p>
@@ -318,7 +318,7 @@ fast food business, pizzeria or bakery.
 
             <div className="mx-auto w-full max-w-xl lg:mx-0 lg:max-w-xs">
               <label
-                htmlFor="hardware-search"
+                htmlFor="devices-search"
                 className="mb-2 block text-center text-xs font-semibold text-black/60 sm:text-sm lg:text-left"
               >
                 Search products
@@ -347,10 +347,10 @@ fast food business, pizzeria or bakery.
                 </svg>
 
                 <input
-                  id="hardware-search"
+                  id="devices-search"
                   value={search}
                   onChange={(event) => setSearch(event.target.value)}
-                  placeholder="Search hardware..."
+                  placeholder="Search devices..."
                   className="h-12 w-full rounded-xl border border-black/10 bg-white pl-11 pr-4 text-sm outline-none transition placeholder:text-black/35 focus:border-[#88d21a] focus:ring-2 focus:ring-[#88d21a]/20"
                 />
               </div>
@@ -360,7 +360,7 @@ fast food business, pizzeria or bakery.
           {/* FILTERS */}
           <div
             className="mt-9 flex flex-wrap items-center justify-center gap-2"
-            aria-label="Filter hardware by category"
+            aria-label="Filter devices by category"
           >
             {categories.map((category) => {
               const selected = activeCategory === category;
@@ -386,9 +386,9 @@ fast food business, pizzeria or bakery.
           <div className="mt-7 flex items-center justify-between border-b border-black/[0.08] pb-4">
             <p className="text-xs text-black/50">
               <span className="font-semibold text-black">
-                {filteredHardware.length}
+                {filteredDevices.length}
               </span>{" "}
-              {filteredHardware.length === 1 ? "product" : "products"}
+              {filteredDevices.length === 1 ? "device" : "devices"}
             </p>
 
             <p className="hidden text-xs text-black/40 sm:block">
@@ -397,13 +397,13 @@ fast food business, pizzeria or bakery.
           </div>
 
           {/* PRODUCT GRID */}
-          {filteredHardware.length > 0 ? (
+          {filteredDevices.length > 0 ? (
             <motion.div
               layout
               className="mt-7 grid gap-5 sm:grid-cols-2 xl:grid-cols-3"
             >
               <AnimatePresence mode="popLayout">
-                {filteredHardware.map((item) => (
+                {filteredDevices.map((item) => (
                   <motion.article
                     layout
                     key={item.id}
@@ -504,7 +504,7 @@ fast food business, pizzeria or bakery.
                         <div className="flex flex-col gap-2 sm:flex-row">
                           {item.slug !== "holo" ? (
                             <Link
-                              href={`/hardware/${item.slug}`}
+                              href={`/devices/${item.slug}`}
                               className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full bg-[#88d21a] px-4 text-sm font-semibold text-[#17210c] transition hover:bg-[#9be62c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
                             >
                               {item.availability === "in-stock"
@@ -548,7 +548,7 @@ fast food business, pizzeria or bakery.
                 type="button"
                 onClick={() => {
                   setSearch("");
-                  setActiveCategory("All Hardware");
+                  setActiveCategory("All Devices");
                 }}
                 className="mt-5 rounded-full bg-[#88d21a] px-5 py-2.5 text-sm font-semibold text-black"
               >
@@ -574,12 +574,12 @@ fast food business, pizzeria or bakery.
             </p>
 
             <h2 className="mt-4 text-center text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-5xl lg:text-left">
-              Not sure which hardware is right for you?
+              Not sure which devices are right for you?
             </h2>
 
             <p className="mx-auto mt-5 max-w-xl text-center text-sm leading-7 text-black/55 sm:text-base lg:mx-0 lg:text-left">
               Tell us about your restaurant, order volume and daily workflow.
-Our team will help you identify the right hardware
+Our team will help you identify the right device
 configuration for your gastronomy business.
             </p>
 
@@ -611,7 +611,7 @@ configuration for your gastronomy business.
               [
                 "04",
                 "Your configuration",
-                "Hardware options and integration needs.",
+                "Device options and integration needs.",
               ],
             ].map(([num, title, body]) => (
               <div
@@ -640,7 +640,7 @@ configuration for your gastronomy business.
 
           <div className="relative mx-auto max-w-3xl">
             <p className="text-xs font-bold tracking-[0.2em] text-[#88d21a]">
-              LET'S TALK HARDWARE
+              LET'S TALK DeVICES
             </p>
 
             <h2 className="mt-5 text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-6xl">
@@ -757,7 +757,7 @@ configuration for your gastronomy business.
                 <div className="mt-7 flex flex-col gap-3">
                   {selectedProduct.slug !== "holo" ? (
                     <Link
-                      href={`/hardware/${selectedProduct.slug}`}
+                      href={`/devices/${selectedProduct.slug}`}
                       className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#88d21a] px-5 text-sm font-semibold text-[#17210c] transition hover:bg-[#9be62c]"
                     >
                       Continue to product

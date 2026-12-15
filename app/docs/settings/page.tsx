@@ -28,7 +28,7 @@ const settingsGroups = [
     description: "External systems and API connections.",
     items: [
       "Payment providers",
-      "Printers & hardware",
+      "Printers & devices",
       "POS sync",
       "Third-party APIs",
     ],

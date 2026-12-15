@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: siteUrl, changeFrequency: "weekly", priority: 1 },
     { url: `${siteUrl}/software`, changeFrequency: "weekly", priority: 0.95 },
-    { url: `${siteUrl}/hardware`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${siteUrl}/devices`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${siteUrl}/pricing`, changeFrequency: "monthly", priority: 0.85 },
     { url: `${siteUrl}/about-us`, changeFrequency: "monthly", priority: 0.75 },
     { url: `${siteUrl}/request-demo`, changeFrequency: "monthly", priority: 0.8 },
@@ -22,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const productPages: MetadataRoute.Sitemap = products.map((product) => ({
-    url: `${siteUrl}/hardware/${product.slug}`,
+    url: `${siteUrl}/devices/${product.slug}`,
     changeFrequency: "monthly",
     priority: 0.7,
   }));

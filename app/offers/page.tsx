@@ -20,7 +20,7 @@ const OFFER = {
   start: "November 2, 2026",
   end: "December 31, 2026",
   period: "November – December 31, 2026",
-  hardwareUrl: "/hardware",
+  devicesUrl: "/devices",
   contactPhone: "+38348106060",
   productImage: "https://hoxxes.app/images/kiosk1.png",
 };
@@ -85,8 +85,8 @@ export default function OffersPage() {
             {/* CTA */}
             <div className="mx-auto mt-8 flex w-full max-w-md flex-col items-stretch justify-center gap-3 sm:mt-10 sm:max-w-none sm:flex-row sm:items-center">
               <div className="w-full sm:w-auto">
-                <Button href={OFFER.hardwareUrl}>
-                  Shop Hardware Online
+                <Button href={OFFER.devicesUrl}>
+                  Shop Devices Online
                 </Button>
               </div>
 
@@ -230,7 +230,7 @@ export default function OffersPage() {
                 <p className="mt-2 text-sm leading-relaxed text-gray-600">
                   Enjoy an additional 10% online discount
                   on eligible kiosk purchases through
-                  the HOXXES Hardware store.
+                  the HOXXES Devices store.
                 </p>
               </div>
             </div>
@@ -253,7 +253,7 @@ export default function OffersPage() {
 
             {/* CTA */}
             <div className="mt-7 w-full sm:w-auto">
-              <Button href={OFFER.hardwareUrl}>
+              <Button href={OFFER.devicesUrl}>
                 Shop Now &amp; Save 10%
               </Button>
             </div>
@@ -304,8 +304,8 @@ export default function OffersPage() {
           </div>
 
           <div className="mx-auto mt-9 w-full max-w-md text-center sm:mt-10 sm:max-w-none">
-            <Button href={OFFER.hardwareUrl}>
-              Explore HOXXES Hardware
+            <Button href={OFFER.devicesUrl}>
+              Explore HOXXES Devices
             </Button>
           </div>
         </div>
@@ -324,7 +324,7 @@ export default function OffersPage() {
           </p>
 
           <div className="mt-7">
-            <Button href={OFFER.hardwareUrl}>
+            <Button href={OFFER.devicesUrl}>
               Buy Your Kiosk Online
             </Button>
           </div>

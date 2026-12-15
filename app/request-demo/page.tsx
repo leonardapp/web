@@ -195,7 +195,7 @@ export default function RequestDemoPage() {
 <select id="interest" name="interest" defaultValue="" className={inputClass}>
   <option value="" disabled>Select a solution</option>
   <option value="software-platform">HOXXES Software Platform</option>
-  <option value="software-hardware">Software & Android Hardware Solution</option>
+  <option value="software-device">Software & Android Device Solution</option>
   <option value="multi-location">Multi-Location & Enterprise Solutions</option>
 </select>
                 </div>
@@ -259,7 +259,7 @@ export default function RequestDemoPage() {
                   {[
                     ["01", "Personalised consultation", "Discuss your operation, goals and current setup."],
                     ["02", "Live platform walkthrough", "Explore the tools and workflows relevant to your business."],
-                    ["03", "Deployment planning", "Review software, hardware and implementation requirements."],
+                    ["03", "Deployment planning", "Review software, devices and implementation requirements."],
                   ].map(([number, title, description]) => (
                     <div key={number} className="flex gap-4 border-t border-white/10 pt-5">
                       <span className="pt-0.5 text-xs font-semibold text-[#A9E65A]">{number}</span>

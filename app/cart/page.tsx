@@ -100,14 +100,14 @@ export default function CartPage() {
             </h1>
 
             <p className="mt-5 text-base text-slate-500 md:text-lg">
-              You haven't added any hardware to your cart yet.
+              You haven't added any devices to your cart yet.
             </p>
 
             <Link
-              href="/hardware"
+              href="/devices"
               className="mt-9 inline-flex items-center gap-2 rounded-full bg-[#88d21a] px-8 py-4 font-semibold text-[#17210c] transition hover:bg-[#76b915] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a] focus-visible:ring-offset-2"
             >
-              Browse Hardware
+              Browse Devices
               <ArrowRight size={18} />
             </Link>
           </div>
@@ -130,7 +130,7 @@ export default function CartPage() {
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <div className="text-xs font-semibold uppercase tracking-[0.25em] text-[#6cab12]">
-              HOXXES Hardware
+              HOXXES Devices
             </div>
 
             <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
@@ -263,7 +263,7 @@ export default function CartPage() {
             {/* CONTINUE SHOPPING */}
             <div className="pt-3">
               <Link
-                href="/hardware"
+                href="/devices"
                 className="inline-flex items-center gap-2 text-sm font-medium text-slate-500 transition hover:text-[#52820f]"
               >
                 <span>←</span>

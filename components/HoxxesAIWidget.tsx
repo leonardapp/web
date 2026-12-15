@@ -24,7 +24,7 @@ type ChatAction = {
 
 const starterQuestions = [
   "What can HOXXES do for my business?",
-  "Which hardware and solutions do I need?",
+  "Which devices and solutions do I need?",
   "How does HOXXES pricing work?",
 ];
 
