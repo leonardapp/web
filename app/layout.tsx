@@ -1,7 +1,7 @@
 
 import "./globals.css";
 
-import Footer from "@/components/Footer";
+import SiteFooter from "@/components/SiteFooter";
 import Background from "@/components/Background";
 import HoxxesAIWidget from "@/components/HoxxesAIWidget";
 import CookieConsent from "@/components/CookieConsent";
@@ -128,7 +128,7 @@ export default function RootLayout({
             {children}
           </main>
 
-          <Footer />
+          <SiteFooter />
         </div>
 
         {/* Floating UI */}

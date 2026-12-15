@@ -5,7 +5,7 @@ import { FaInstagram, FaFacebookF } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-slate-200 bg-white/80 backdrop-blur-xl overflow-hidden">
+    <footer className="relative border-t border-slate-200 bg-white backdrop-blur-xl overflow-hidden">
       {/* ambient glow */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute -bottom-40 left-1/2 -translate-x-1/2 w-[900px] h-[400px] bg-emerald-400/10 blur-[120px]" />
@@ -21,6 +21,10 @@ export default function Footer() {
             <h3 className="text-xl font-semibold tracking-tight text-slate-900">
               Hoxxes
             </h3>
+            <p className="mt-3 max-w-xs text-sm leading-6 text-slate-500">
+              
+              One ecosystem, built exclusively for gastronomy.
+            </p>
 
            <div className="mt-6 flex items-center gap-3">
               <div className="h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
