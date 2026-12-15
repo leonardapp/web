@@ -71,7 +71,7 @@ export default function PricingPage() {
           >
             
               <div className="text-[10px] sm:text-xs tracking-[0.35em] text-slate-400 uppercase">
-              HOXXES / Pricing
+              HOXXES / Kosovo Pricing
             </div>
             <h1 className="max-w-4xl mx-auto max-w-4xl text-[clamp(3.2rem,7vw,6.8rem)] font-semibold sm:mx-0 leading-[0.94] tracking-[-0.065em]">
               One industry.
