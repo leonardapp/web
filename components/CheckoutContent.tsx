@@ -153,7 +153,7 @@ export default function CheckoutContent({
 
     setLoading(true);
     try {
-      const response = await fetch("/api/device-order", {
+      const response = await fetch("/api/devices-order", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
