@@ -126,26 +126,16 @@ Back Office and HQ Management.
   className="mt-10 flex flex-col items-center w-full"
 >
   <div className="mb-4 text-center">
-    <div className="text-xs uppercase tracking-[0.3em] text-emerald-600 font-semibold">
-      30 Days Free
-    </div>
-
-    <div className="mt-1 text-sm text-slate-500">
-      Full platform access. Devices sold separately.
-    </div>
+  <div className="text-xs uppercase tracking-[0.3em] text-emerald-600 font-semibold">
+    30 Days Free
   </div>
 
-  <div className="flex flex-col sm:flex-row gap-3 justify-center w-full sm:w-auto">
-    
-
-    <Button href="/software" variant="outline">
-      Explore Platform
-    </Button>
-
-    <Button href="/devices" variant="outline">
-      Devices Shop
-    </Button>
+  <div className="mt-1 text-sm text-slate-500">
+    Full access to the HOXXES ecosystem. No limitations.
   </div>
+</div>
+
+  
   {/* CUSTOMER LOGOS */}
 <motion.div
   variants={fadeUp}
