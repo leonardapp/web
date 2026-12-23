@@ -8,7 +8,7 @@ import {
   MessageSquare,
   MessageCircle,
   Send,
-  ChevronDown,
+  X,
   Bot,
 } from "lucide-react";
 
@@ -24,7 +24,7 @@ type ChatAction = {
 
 const starterQuestions = [
   "What can HOXXES do for my business?",
-  "Which devices and solutions do I need?",
+  "Which solutions and devices does HOXXES offer?",
   "How does HOXXES pricing work?",
 ];
 
@@ -97,10 +97,9 @@ export default function HoxxesAIWidget() {
     const timer = setTimeout(() => {
       setMessages([
         {
-          role: "assistant",
-          content:
-            "👋 Hi! How can I help your business today?",
-        },
+  role: "assistant",
+  content: "Welcome to HOXXES. How can I assist you?",
+},
       ]);
 
       setLoading(false);
@@ -293,7 +292,7 @@ export default function HoxxesAIWidget() {
                 </div>
 
                 <p className="mt-1 text-xs text-white/40">
-                  Restaurant operating system assistant
+                  Your Gastronomy Technology Assistant
                 </p>
               </div>
 
@@ -318,7 +317,7 @@ export default function HoxxesAIWidget() {
                   hover:text-white
                 "
               >
-                <ChevronDown className="h-5 w-5" />
+                <X className="h-5 w-5" />
               </button>
             </div>
 
@@ -505,32 +504,6 @@ export default function HoxxesAIWidget() {
                   "
                 >
                   <Send className="h-4 w-4" />
-                </button>
-              </div>
-
-              {/* Close Chat */}
-              <div className="flex justify-center py-2">
-                <button
-                  type="button"
-                  onClick={() => setOpen(false)}
-                  aria-label="Minimize Hoxxes AI"
-                  className="
-                    flex
-                    h-11
-                    w-11
-                    items-center
-                    justify-center
-                    rounded-full
-                    border
-                    border-white/20
-                    bg-white/5
-                    text-white/80
-                    transition
-                    hover:bg-white/10
-                    hover:text-white
-                  "
-                >
-                  <ChevronDown className="h-6 w-6" />
                 </button>
               </div>
 
