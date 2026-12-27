@@ -74,7 +74,7 @@ export default function HomePage() {
     preload="metadata"
     aria-hidden="true"
     tabIndex={-1}
-    className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40"
+    className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-55"
   >
     <source src="https://hoxxes.app/images/hero-video.mp4" type="video/mp4" />
   </video>

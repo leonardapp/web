@@ -30,12 +30,14 @@ const featureTargets: Record<string, string> = {
   "qr-ordering": "qr-ordering",
   kiosk: "kiosk",
   "delivery-integrations": "delivery-integrations",
+  "inventory-management": "inventory-management",
   marketing: "promotions",
   "analytics-dashboard": "analytics-dashboard",
   "hq-control-center": "hq-control-center",
   ods: "ods",
   "kitchen-printer": "kitchen-printer",
   fiscalization: "fiscalization",
+  "payment-integration": "payment-integration",
   "kiosk-payment-integration": "kiosk-payment-integration",
 };
 
@@ -185,25 +187,25 @@ features: [
   imageAlt: "HOXXES third-party order management",
   features: [
     {
-      title: "Integrated Delivery Platforms",
-      description:
-        "Activate available delivery platform integrations and receive orders automatically and directly in HOXXES.",
-    },
+  title: "Integrated Delivery Platforms",
+  description:
+    "Receive orders automatically from connected platforms such as Wolt. All integrated platform orders are recorded under Online Orders.",
+},
     {
-      title: "Manual Third-Party Orders",
-      description:
-        "Add other delivery channels manually, specify the recipient and enter the products included in each order.",
-    },
+  title: "Manual Third-Party Orders",
+  description:
+    "Manually register orders received through non-integrated delivery platforms. These orders are recorded separately under Third-Party Orders.",
+},
     {
-      title: "Dedicated Order Workflow",
-      description:
-        "Process third-party orders without going through the standard POS checkout and cash register closing process.",
-    },
+  title: "Dedicated Order Workflow",
+  description:
+    "Process third-party orders without going through the standard POS checkout and cash register closing process.",
+},
     {
-      title: "Separate Sales Reporting",
-      description:
-        "Track third-party orders in dedicated reports, separately from regular POS sales and daily shift reports.",
-    },
+  title: "Separate Sales Reporting",
+  description:
+    "Track Online Orders and Third-Party Orders separately from regular POS sales in dedicated sales reports.",
+},
   ],
 },
 
@@ -515,23 +517,53 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
         </p>
 
         <div className="mt-6 space-y-4 border-t border-slate-100 pt-5">
-          {module.features.map((feature, index) => (
-            <div key={feature.title} className="flex items-start gap-3">
-              <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#f1f9e6] text-[11px] font-semibold text-[#568611]">
-                {String(index + 1).padStart(2, "0")}
-              </span>
+  {module.features.map((feature, index) => (
+    <div key={feature.title} className="flex items-start gap-3">
+      <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#f1f9e6] text-[11px] font-semibold text-[#568611]">
+        {String(index + 1).padStart(2, "0")}
+      </span>
 
-              <div>
-                <h3 className="text-sm font-semibold leading-5 text-slate-900">
-                  {feature.title}
-                </h3>
-                <p className="mt-1 text-[13px] leading-5 text-slate-500 sm:text-sm sm:leading-6">
-                  {feature.description}
-                </p>
-              </div>
-            </div>
-          ))}
+      <div className="min-w-0 flex-1">
+        <h3 className="text-sm font-semibold leading-5 text-slate-900">
+          {feature.title}
+        </h3>
+
+        <p className="mt-1 text-[13px] leading-5 text-slate-500 sm:text-sm sm:leading-6">
+          {feature.description}
+        </p>
+
+        {module.id === "delivery-integrations" && index === 0 && (
+  <div className="mt-4 space-y-4">
+    <div className="rounded-xl border border-[#88d21a]/30 bg-[#f9fdf3] p-4">
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex items-center gap-4">
+          <img
+            src="https://hoxxes.app/images/wolt-logo.png"
+            alt="Wolt"
+            className="h-11 w-auto object-contain"
+          />
+          <div>
+            <h4 className="text-base font-semibold text-slate-900">
+              Wolt
+            </h4>
+            <p className="mt-1 text-xs font-medium text-green-700">
+              Integrated Platform
+            </p>
+          </div>
         </div>
+
+        <span className="rounded-full bg-green-100 px-3 py-1.5 text-xs font-semibold text-green-700">
+          Available
+        </span>
+      </div>
+    </div>
+
+  </div>
+)}
+      </div>
+    </div>
+  ))}
+</div>
 
         {module.link && (
           <div className="mt-auto flex flex-col items-stretch gap-2.5 border-t border-slate-100 pt-6 sm:flex-row sm:flex-wrap lg:items-center lg:justify-center">
@@ -570,35 +602,6 @@ function ModuleCard({ module }: { module: SoftwareModule }) {
         )}
 
         
-{module.id === "delivery-integrations" && (
-  <div className="mt-auto flex flex-col items-center border-t border-slate-100 pt-6">
-    <button
-      type="button"
-      onClick={() => setShowIntegrations((prev) => !prev)}
-      aria-expanded={showIntegrations}
-      className={getExternalLinkClasses("outline")}
-    >
-      {showIntegrations
-        ? "Hide Integrated Platforms"
-        : "Check Integrated Platforms"}
-    </button>
-
-    {showIntegrations && (
-      <div className="mt-4 flex w-full flex-col items-center justify-center gap-3 rounded-2xl border border-slate-100 bg-white p-5">
-        <img
-          src="https://hoxxes.app/images/wolt-logo.png"
-          alt="Wolt"
-          className="h-10 w-auto object-contain"
-        />
-
-        <span className="inline-flex items-center gap-2 rounded-full bg-green-50 px-3 py-1.5 text-xs font-medium text-green-700">
-          <span className="h-2 w-2 rounded-full bg-green-500" />
-          Integration Available
-        </span>
-      </div>
-    )}
-  </div>
-)}
 
            
       </div>

@@ -11,78 +11,80 @@ const features = [
     description:
       "Manage sales and orders online on Windows, or online and offline on Android.",
     image: "https://hoxxes.app/images/pos2.png",
-    href: "/software",
+    href: "/software?feature=pos",
   },
   {
     title: "Back Office",
     description:
       "Manage your business, reports and settings from one central platform.",
     image: "https://hoxxes.app/images/backoffice.png",
-    href: "/software",
+    href: "/software?feature=analytics-dashboard",
   },
+  {
+  
+  title: "Inventory Management",
+  description:
+    "Track inventory, monitor stock levels and receive low-stock alerts.",
+  image: "https://hoxxes.app/images/inventory-management2.png",
+  href: "/software?feature=inventory-management",
+},
   {
     title: "Operations Hub",
     description:
       "Streamline daily workflows, staff activities and business operations.",
-    image: "https://hoxxes.app/images/waiter2.png",
-    href: "/software",
+    image: "https://hoxxes.app/images/waiter6.png",
+    href: "/software?feature=mobile-applications",
   },
   {
     title: "Kitchen Display System",
     description:
       "Keep kitchen orders organized and service running smoothly.",
     image: "https://hoxxes.app/images/kds.png",
-    href: "/software",
+    href: "/software?feature=kds",
   },
   {
     title: "Online Ordering",
     description:
       "Accept online orders through your E-Shop link and Mini Apps for Delivery & Pickup.",
-    image: "https://hoxxes.app/images/delivery.png",
-    href: "/software",
+    image: "https://hoxxes.app/images/delivery2.png",
+    href: "/software?feature=online-ordering",
   },
   {
     title: "QR Ordering",
     description:
       "Let customers scan a QR code at their table and order directly from their phones.",
     image: "https://hoxxes.app/images/qr3.png",
-    href: "/software",
+    href: "/software?feature=qr-ordering",
   },
   {
     title: "Kiosk Ordering",
     description:
       "Let customers place orders quickly and independently.",
     image: "https://hoxxes.app/images/kiosk-ordering3.png",
-    href: "/software",
+    href: "/software?feature=kiosk",
   },
   {
     title: "Order Display System",
     description:
       "Display order statuses in real time, keeping customers informed.",
     image: "https://hoxxes.app/images/ods.png",
-    href: "/software",
+    href: "/software?feature=ods",
   },
   {
     title: "Delivery Integrations",
     description:
       "Connect delivery platforms and manage incoming orders in one place.",
-    image: "https://hoxxes.app/images/integrations.png",
-    href: "/software",
+    image: "https://hoxxes.app/images/integrations3.png",
+    href: "/software?feature=delivery-integrations",
   },
   {
     title: "Payment Integration",
     description:
       "Connect supported payment terminals to your Kiosk for seamless payments.",
     image: "https://hoxxes.app/images/payment.png",
-    href: "/software",
+    href: "/software?feature=payment-integration",
   },
-  {
-    title: "Marketing",
-    description:
-      "Build customer loyalty with promotions, rewards and gift cards.",
-    image: "https://hoxxes.app/images/marketing.png",
-    href: "/software",
-  },
+  
   {
     title: "Devices",
     description:
