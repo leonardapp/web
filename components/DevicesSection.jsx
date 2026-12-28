@@ -79,7 +79,7 @@ export default function DevicesSection() {
     <section
       id="devices"
       aria-labelledby="devices-title"
-      className="relative isolate overflow-hidden bg-[#f8faf6] py-16 sm:py-24 lg:py-32"
+      className="relative isolate overflow-hidden bg-[#f8faf6] py-12 sm:py-24 lg:py-32"
     >
       {/* BACKGROUND */}
       <div
@@ -100,16 +100,16 @@ export default function DevicesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={animation}
-          className="mb-9 grid gap-6 sm:mb-14 lg:grid-cols-[1.2fr_0.8fr] lg:items-end"
+          className="mb-7 grid gap-3 sm:mb-14 sm:gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end"
         >
           <div>
-            <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.3em] text-[#52820f] sm:text-xs">
+            <p className="mb-3 text-[9px] font-bold uppercase tracking-[0.3em] text-[#52820f] sm:mb-4 sm:text-xs">
               HOXXES Devices
             </p>
 
             <h2
               id="devices-title"
-              className="max-w-3xl text-4xl font-semibold leading-[1.04] tracking-tight text-[#17210c] sm:text-5xl lg:text-7xl"
+              className="max-w-3xl text-[2.15rem] font-semibold leading-[1.04] tracking-tight text-[#17210c] sm:text-5xl lg:text-7xl"
             >
               Technology beyond
               <span className="block text-[#88b82b]">
@@ -118,7 +118,7 @@ export default function DevicesSection() {
             </h2>
           </div>
 
-          <p className="max-w-md text-sm leading-7 text-slate-500 sm:text-lg">
+          <p className="max-w-md text-xs leading-6 text-slate-500 sm:text-lg sm:leading-7">
             Professional devices designed to work seamlessly with
             HOXXES — connecting every part of your restaurant,
             from the guest to the kitchen.
@@ -133,10 +133,10 @@ export default function DevicesSection() {
           transition={{ ...animation, delay: 0.08 }}
           className="relative overflow-hidden rounded-[24px] border border-[#e5ebdf] bg-white shadow-[0_25px_80px_rgba(23,33,12,0.045)] sm:rounded-[32px]"
         >
-          <div className="grid lg:min-h-[440px] lg:grid-cols-[0.85fr_1.15fr]">
+          <div className="grid grid-cols-[0.9fr_1.1fr] sm:grid-cols-1 lg:min-h-[440px] lg:grid-cols-[0.85fr_1.15fr]">
 
             {/* PRODUCT INFORMATION */}
-            <div className="relative z-10 flex flex-col justify-center p-6 sm:p-10 lg:p-12">
+            <div className="relative z-10 order-2 flex min-w-0 flex-col justify-center p-3 sm:order-1 sm:p-10 lg:p-12">
 
               <AnimatePresence mode="wait">
                 <motion.div
@@ -154,12 +154,12 @@ export default function DevicesSection() {
                   }
                   transition={animation}
                 >
-                  <div className="mb-7 flex flex-wrap items-center gap-3">
-                    <span className="rounded-full border border-[#e5ebdf] bg-[#f8faf6] px-3 py-2 text-[9px] font-bold tracking-[0.2em] text-[#52820f] sm:text-[10px]">
+                  <div className="mb-2 flex flex-col items-start gap-1.5 sm:mb-7 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
+                    <span className="rounded-full border border-[#e5ebdf] bg-[#f8faf6] px-2 py-1 text-[7px] font-bold tracking-[0.12em] text-[#52820f] sm:px-3 sm:py-2 sm:text-[10px] sm:tracking-[0.2em]">
                       {activeDevice.category}
                     </span>
 
-                    <span className="flex items-center gap-2 text-[10px] font-medium text-slate-500">
+                    <span className="flex items-center gap-1.5 text-[8px] font-medium leading-4 text-slate-500 sm:gap-2 sm:text-[10px]">
                       <span
                         className={`h-2 w-2 rounded-full ${
                           activeDevice.available
@@ -171,26 +171,26 @@ export default function DevicesSection() {
                     </span>
                   </div>
 
-                  <p className="mb-3 text-xs font-semibold tracking-[0.2em] text-slate-300">
+                  <p className="mb-1.5 text-[8px] font-semibold tracking-[0.16em] text-slate-300 sm:mb-3 sm:text-xs sm:tracking-[0.2em]">
                     DEVICE {activeDevice.number}
                   </p>
 
-                  <h3 className="max-w-lg text-3xl font-semibold leading-tight tracking-tight text-[#17210c] sm:text-4xl lg:text-5xl">
+                  <h3 className="text-[1.15rem] font-semibold leading-[1.12] tracking-tight text-[#17210c] sm:max-w-lg sm:text-4xl sm:leading-tight lg:text-5xl">
                     {activeDevice.name}
                   </h3>
 
-                  <p className="mt-3 text-sm font-medium text-slate-500 sm:text-base">
+                  <p className="mt-1.5 text-[9px] font-medium leading-4 text-slate-500 sm:mt-3 sm:text-base sm:leading-normal">
                     {activeDevice.subtitle}
                   </p>
 
-                  <p className="mt-5 max-w-md text-sm leading-7 text-slate-500">
+                  <p className="mt-2 line-clamp-3 text-[9px] leading-[1.45] text-slate-500 sm:mt-5 sm:line-clamp-none sm:max-w-md sm:text-sm sm:leading-7">
                     {activeDevice.description}
                   </p>
 
-                  <div className="mt-8">
+                  <div className="mt-3 sm:mt-8">
                     <Link
                       href={activeDevice.href}
-                      className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#88d21a] px-7 text-sm font-bold text-[#17210c] transition duration-300 hover:-translate-y-0.5 hover:bg-[#9be52b] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#52820f]"
+                      className="inline-flex min-h-8 items-center justify-center gap-1.5 rounded-full bg-[#88d21a] px-3 text-[9px] font-bold text-[#17210c] transition duration-300 hover:-translate-y-0.5 hover:bg-[#9be52b] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#52820f] sm:min-h-12 sm:gap-3 sm:px-7 sm:text-sm"
                     >
                       Explore device
                       <span aria-hidden="true">↗</span>
@@ -201,11 +201,11 @@ export default function DevicesSection() {
             </div>
 
             {/* PRODUCT IMAGE */}
-            <div className="relative flex min-h-[260px] items-center justify-center overflow-hidden bg-gradient-to-br from-[#fbfcf9] via-[#f7f9f4] to-[#edf2e8] px-5 py-8 sm:min-h-[360px] sm:px-10 lg:min-h-[440px]">
+            <div className="relative order-1 flex min-h-[190px] items-center justify-center overflow-hidden bg-gradient-to-br from-[#fbfcf9] via-[#f7f9f4] to-[#edf2e8] px-2 py-4 sm:order-2 sm:min-h-[360px] sm:px-10 sm:py-8 lg:min-h-[440px]">
 
               <div
                 aria-hidden="true"
-                className="absolute left-1/2 top-1/2 h-[220px] w-[220px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/80 blur-2xl sm:h-[340px] sm:w-[340px]"
+                className="absolute left-1/2 top-1/2 h-[150px] w-[150px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/80 blur-2xl sm:h-[340px] sm:w-[340px]"
               />
 
               <div
@@ -232,7 +232,7 @@ export default function DevicesSection() {
                       : { opacity: 0, scale: 0.96 }
                   }
                   transition={animation}
-                  className="relative z-10 flex h-[230px] w-full items-center justify-center sm:h-[330px] lg:h-[380px]"
+                  className="relative z-10 flex h-[165px] w-full items-center justify-center sm:h-[330px] lg:h-[380px]"
                 >
                   <img
                     src={activeDevice.image}
@@ -251,7 +251,7 @@ export default function DevicesSection() {
 
        
         {/* PRODUCT SELECTOR */}
-        <div className="mt-5 grid grid-cols-2 gap-3 sm:mt-7 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
+        <div className="mt-3 grid grid-cols-2 gap-2.5 sm:mt-7 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
           {devices.map((device, index) => {
             const selected = active === index;
 
@@ -260,32 +260,33 @@ export default function DevicesSection() {
                 key={device.id}
                 type="button"
                 onClick={() => {
-  const isMobile = window.matchMedia("(max-width: 767px)").matches;
+                  const isMobile = window.matchMedia(
+                    "(hover: none) and (pointer: coarse)"
+                  ).matches;
 
-  if (isMobile && !selected) {
-    setActive(index);
-    return;
-  }
-
-  window.location.href = device.href;
-}}
-onPointerEnter={(event) => {
-  if (event.pointerType === "mouse") {
-    setActive(index);
-  }
-}}
-onFocus={(event) => {
-  if (event.currentTarget.matches(":focus-visible")) {
-    setActive(index);
-  }
-}}
+                  if (isMobile) {
+                    if (selected) {
+                      window.location.href = device.href;
+                    } else {
+                      setActive(index);
+                    }
+                  } else {
+                    window.location.href = device.href;
+                  }
+                }}
+                onPointerEnter={(event) => {
+                  if (event.pointerType === "mouse") setActive(index);
+                }}
+                onFocus={(event) => {
+                  if (event.currentTarget.matches(":focus-visible")) setActive(index);
+                }}
                 aria-pressed={selected}
                 aria-label={
                   selected
                     ? `Explore ${device.name}`
                     : `Select ${device.name}`
                 }
-                className={`group relative flex min-h-[160px] w-full flex-col overflow-hidden rounded-2xl border p-4 text-left transition-all duration-300 sm:min-h-[190px] sm:p-5 ${
+                className={`group relative flex min-h-[125px] w-full flex-col overflow-hidden rounded-xl border p-3 text-left transition-all duration-300 sm:min-h-[190px] sm:rounded-2xl sm:p-5 ${
                   selected
                     ? "border-[#b8d98e] bg-white shadow-[0_12px_35px_rgba(23,33,12,0.06)]"
                     : "border-[#e5ebdf] bg-white/60 hover:border-[#c8dcb1] hover:bg-white"
@@ -302,9 +303,9 @@ onFocus={(event) => {
                   className="absolute inset-x-0 top-0 h-[3px] origin-left bg-[#88d21a]"
                 />
 
-                <div className="mb-3 flex items-center justify-between">
+                <div className="mb-2 flex items-center justify-between sm:mb-3">
                   <span
-                    className={`text-[10px] font-bold tracking-[0.2em] ${
+                    className={`text-[9px] font-bold tracking-[0.2em] sm:text-[10px] ${
                       selected
                         ? "text-[#52820f]"
                         : "text-slate-300"
@@ -327,7 +328,7 @@ onFocus={(event) => {
 
                 <div className="mt-auto">
                   <h4
-                    className={`text-sm font-semibold leading-5 sm:text-base ${
+                    className={`text-xs font-semibold leading-4 sm:text-base sm:leading-5 ${
                       selected
                         ? "text-[#17210c]"
                         : "text-slate-600"
@@ -336,7 +337,7 @@ onFocus={(event) => {
                     {device.name}
                   </h4>
 
-                  <p className="mt-2 text-[11px] leading-5 text-slate-400 sm:text-xs">
+                  <p className="mt-1.5 text-[9px] leading-4 text-slate-400 sm:mt-2 sm:text-xs sm:leading-5">
                     {device.subtitle}
                   </p>
                 </div>
@@ -347,10 +348,10 @@ onFocus={(event) => {
 
 
         {/* BOTTOM LABEL */}
-        <div className="mt-8 flex items-center justify-center gap-3 sm:mt-10">
+        <div className="mt-6 flex items-center justify-center gap-3 sm:mt-10">
           <span className="h-px w-8 bg-[#dce5d5]" />
 
-          <span className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[#819078] sm:text-[10px]">
+          <span className="text-[8px] font-semibold uppercase tracking-[0.22em] text-[#819078] sm:text-[10px]">
             One connected ecosystem
           </span>
 
