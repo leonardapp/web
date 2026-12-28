@@ -260,22 +260,25 @@ export default function DevicesSection() {
                 key={device.id}
                 type="button"
                 onClick={() => {
-                  const isMobile = window.matchMedia(
-                    "(hover: none) and (pointer: coarse)"
-                  ).matches;
+  const isMobile = window.matchMedia("(max-width: 767px)").matches;
 
-                  if (isMobile) {
-                    if (selected) {
-                      window.location.href = device.href;
-                    } else {
-                      setActive(index);
-                    }
-                  } else {
-                    window.location.href = device.href;
-                  }
-                }}
-                onMouseEnter={() => setActive(index)}
-                onFocus={() => setActive(index)}
+  if (isMobile && !selected) {
+    setActive(index);
+    return;
+  }
+
+  window.location.href = device.href;
+}}
+onPointerEnter={(event) => {
+  if (event.pointerType === "mouse") {
+    setActive(index);
+  }
+}}
+onFocus={(event) => {
+  if (event.currentTarget.matches(":focus-visible")) {
+    setActive(index);
+  }
+}}
                 aria-pressed={selected}
                 aria-label={
                   selected
