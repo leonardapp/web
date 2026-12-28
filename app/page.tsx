@@ -7,7 +7,7 @@ import LogoMarquee from "@/components/LogoMarquee";
 import FeaturesGrid from "@/components/FeaturesGrid";
 import { QRCodeSVG } from "qrcode.react";
 import CustomerSuccess from "@/components/CustomerSuccess";
-
+import DevicesSection from "@/components/DevicesSection";
 
 
 const OFFER_END_DATE = "2027-01-01";
@@ -539,7 +539,7 @@ Back Office and HQ Management.
     </div>
   </div>
 </section>
-
+ <DevicesSection />
 
 {/* UNIFIED INFRASTRUCTURE */}
 
@@ -872,7 +872,6 @@ Back Office and HQ Management.
   </div>
 </section>
 
-  
 
 {/* CITY PARTNER — BRAND CTA */}
 <section className="px-4 py-12 sm:px-6 sm:py-16">

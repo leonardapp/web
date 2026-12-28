@@ -3,7 +3,8 @@
 
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import Header from "@/components/Header";
 import { Ruler } from "lucide-react";
 
@@ -161,9 +162,28 @@ function StockStatus({ item }: { item: DeviceItem }) {
   );
 }
 
-export default function DevicesPage() {
+const validCategories: Exclude<DeviceCategory, "All Devices">[] = [
+  "Kiosks",
+  "POS Systems",
+  "Kitchen & Display",
+  "Interactive Displays",
+];
+
+function DevicesPageContent() {
+  const searchParams = useSearchParams();
+  const categoryParam = searchParams.get("category");
+
   const [activeCategory, setActiveCategory] =
     useState<DeviceCategory>("All Devices");
+
+  useEffect(() => {
+    const nextCategory: DeviceCategory =
+      validCategories.includes(categoryParam as Exclude<DeviceCategory, "All Devices">)
+        ? (categoryParam as Exclude<DeviceCategory, "All Devices">)
+        : "All Devices";
+
+    setActiveCategory(nextCategory);
+  }, [categoryParam]);
 
   const [search, setSearch] = useState("");
 
@@ -411,9 +431,19 @@ fast food business, pizzeria or bakery.
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.98 }}
                     transition={{ duration: 0.22 }}
-                    className="group flex flex-col overflow-hidden rounded-[24px] border border-black/[0.08] bg-white transition duration-300 hover:-translate-y-1 hover:border-[#88d21a]/50 hover:shadow-[0_20px_60px_rgba(0,0,0,0.07)]"
+                    className="group relative flex flex-col overflow-hidden rounded-[24px] border border-black/[0.08] bg-white transition duration-300 hover:-translate-y-1 hover:border-[#88d21a]/50 hover:shadow-[0_20px_60px_rgba(0,0,0,0.07)]"
                   >
-                    <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-transparent p-6 sm:p-8">
+                    <Link
+                      href={item.slug === "holo" ? "/contact-sales" : `/devices/${item.slug}`}
+                      aria-label={
+                        item.slug === "holo"
+                          ? "Enquire about HoloBox"
+                          : `View ${item.title}`
+                      }
+                      className="absolute inset-0 z-0 rounded-[24px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#88d21a]"
+                    />
+
+                    <div className="pointer-events-none relative z-10 flex aspect-[4/3] items-center justify-center overflow-hidden bg-transparent p-6 sm:p-8">
                       <span className="absolute left-4 top-4 rounded-full border border-black/[0.06] bg-white/90 px-3 py-1.5 text-[9px] font-bold tracking-[0.14em] text-black/55">
                         {item.category.toUpperCase()}
                       </span>
@@ -434,7 +464,7 @@ fast food business, pizzeria or bakery.
                       />
                     </div>
 
-                    <div className="flex flex-1 flex-col p-5 sm:p-6">
+                    <div className="pointer-events-none relative z-10 flex flex-1 flex-col p-5 sm:p-6">
                       <StockStatus item={item} />
 
                       <h3 className="mt-3 text-xl font-semibold tracking-tight">
@@ -459,11 +489,11 @@ fast food business, pizzeria or bakery.
                           </p>
                         </div>
 
-                        <div className="mb-0.5 flex shrink-0 items-center gap-2">
+                        <div className="pointer-events-auto relative z-20 mb-0.5 flex shrink-0 items-center gap-2">
                           <button
                             type="button"
                             onClick={() => setSelectedProduct(item)}
-                            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/10 text-[#171914] transition hover:border-[#88d21a] hover:bg-[#88d21a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
+                            className="pointer-events-auto relative z-20 inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/10 text-[#171914] transition hover:border-[#88d21a] hover:bg-[#88d21a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#88d21a]"
                             aria-label={`View details for ${item.title} ${item.subtitle}`}
                             title="View product details"
                           >
@@ -500,7 +530,7 @@ fast food business, pizzeria or bakery.
                         </div>
                       </div>
 
-                      <div className="mt-5 border-t border-black/[0.07] pt-4">
+                      <div className="pointer-events-auto relative z-20 mt-5 border-t border-black/[0.07] pt-4">
                         <div className="flex flex-col gap-2 sm:flex-row">
                           {item.slug !== "holo" ? (
                             <Link
@@ -827,5 +857,19 @@ configuration for your gastronomy business.
         )}
       </AnimatePresence>
     </main>
+  );
+}
+
+export default function DevicesPage() {
+  return (
+    <Suspense
+      fallback={
+        <main className="min-h-screen bg-white text-[#171914]">
+          <Header />
+        </main>
+      }
+    >
+      <DevicesPageContent />
+    </Suspense>
   );
 }

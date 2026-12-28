@@ -67,19 +67,19 @@ export default function ProductClient({ product }: Props) {
                 HOXXES Devices
               </div>
 
-              <h1 className="mt-4 text-4xl md:text-5xl xl:text-6xl font-semibold tracking-tight">
+              <h1 className="mt-4 text-4xl md:text-5xl xl:text-5xl font-semibold tracking-tight">
 
                 {product.title}
 
               </h1>
 
-              <p className="mt-3 text-xl text-slate-500">
+              <p className="mt-3 text-lg md:text-xl text-slate-500">
 
                 {product.subtitle}
 
               </p>
 
-              <p className="mt-8 max-w-xl text-base md:text-lg leading-8 text-slate-500">
+              <p className="mt-8 max-w-xl text-base md:text-[17px] leading-7 text-slate-500">
 
                 {product.description}
 
@@ -167,7 +167,7 @@ export default function ProductClient({ product }: Props) {
         Total
       </p>
 
-      <h2 className="mt-2 text-4xl font-semibold tracking-tight text-slate-900">
+      <h2 className="mt-2 text-3xl md:text-4xl font-semibold tracking-tight text-slate-900">
   €{currency.format(qty * product.price)}
 </h2>
 
