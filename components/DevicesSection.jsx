@@ -102,14 +102,14 @@ export default function DevicesSection() {
           transition={animation}
           className="mb-7 grid gap-3 sm:mb-14 sm:gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end"
         >
-          <div>
+          <div className="text-center lg:text-left">
             <p className="mb-3 text-[9px] font-bold uppercase tracking-[0.3em] text-[#52820f] sm:mb-4 sm:text-xs">
               HOXXES Devices
             </p>
 
             <h2
               id="devices-title"
-              className="max-w-3xl text-[2.15rem] font-semibold leading-[1.04] tracking-tight text-[#17210c] sm:text-5xl lg:text-7xl"
+              className="max-w-3xl text-[2.15rem] font-semibold leading-[1.04] tracking-tight text-[#17210c] sm:text-5xl lg:text-5xl"
             >
               Technology beyond
               <span className="block text-[#88b82b]">
@@ -118,7 +118,7 @@ export default function DevicesSection() {
             </h2>
           </div>
 
-          <p className="max-w-md text-xs leading-6 text-slate-500 sm:text-lg sm:leading-7">
+          <p className="max-w-md text-xs leading-6 text-slate-500 sm:text-base sm:leading-7">
             Professional devices designed to work seamlessly with
             HOXXES — connecting every part of your restaurant,
             from the guest to the kitchen.
@@ -175,7 +175,7 @@ export default function DevicesSection() {
                     DEVICE {activeDevice.number}
                   </p>
 
-                  <h3 className="text-[1.15rem] font-semibold leading-[1.12] tracking-tight text-[#17210c] sm:max-w-lg sm:text-4xl sm:leading-tight lg:text-5xl">
+                  <h3 className="text-[1.15rem] font-semibold leading-[1.12] tracking-tight text-[#17210c] sm:max-w-lg sm:text-3xl sm:leading-tight lg:text-4xl">
                     {activeDevice.name}
                   </h3>
 
