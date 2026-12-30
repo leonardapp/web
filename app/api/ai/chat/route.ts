@@ -657,16 +657,16 @@ All HOXXES hardware prices are UNIVERSAL.
 The universal hardware prices are:
 
 Kiosk Slim:
-1,185€ excl. VAT.
+1,395€ excl. VAT.
 
 POS Terminal – Dual Screen:
-677€ excl. VAT.
+777€ excl. VAT.
 
 POS Terminal – Single Screen:
-507€ excl. VAT.
+577€ excl. VAT.
 
 Kitchen Display System:
-550€ excl. VAT.
+579€ excl. VAT.
 
 Android Stick:
 Contact the Hoxxes sales team for pricing.
